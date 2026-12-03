@@ -79,7 +79,7 @@ Kronium-Data-Field/
 
 ---
 
-## ⚖️ License at a glance
+## 📜 License at a glance
 
 | | |
 |---|---|
