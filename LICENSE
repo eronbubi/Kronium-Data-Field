@@ -1,0 +1,80 @@
+Kronium Data Field License, Version 1.0
+
+Copyright (c) 2026 eronbubi and the Kronium-Data-Field contributors
+
+The "Dataset" means all text, facts, knowledge entries and other content
+published in the Kronium-Data-Field repository
+(https://github.com/eronbubi/Kronium-Data-Field), including all of its
+releases and versions.
+
+1. PERMITTED USES
+
+   Subject to the conditions of this license, anyone may, free of charge:
+
+   a) read, view and download the Dataset;
+   b) use the Dataset for research, study, teaching and reference;
+   c) quote short excerpts of the Dataset, with attribution (Section 3);
+   d) use the Dataset to train, fine-tune, evaluate or benchmark machine
+      learning models, including large language models (LLMs), and to
+      supply it to such models as retrieval or context data.
+
+   A model trained or fine-tuned on the Dataset is not considered a copy
+   or a modified version of the Dataset for the purposes of Section 2,
+   provided the model is not used or designed to reproduce the Dataset
+   in substantial part.
+
+2. PROHIBITED USES
+
+   Without prior written permission from the copyright holder, you may NOT:
+
+   a) modify, edit, translate, rewrite or otherwise alter the Dataset and
+      publish, distribute or make available the altered version;
+   b) republish, redistribute, mirror, sell or sublicense the Dataset or
+      substantial parts of it, whether altered or unaltered, as your own
+      work or as part of another dataset or collection;
+   c) remove or alter any copyright notice, attribution or this license;
+   d) present the Dataset, or content taken from it, as your own work.
+
+   Linking to the official repository is always allowed.
+
+3. ATTRIBUTION
+
+   a) Any public work that uses or quotes the Dataset (papers, articles,
+      reports, software, websites) must credit it as:
+
+        Kronium-Data-Field by eronbubi,
+        https://github.com/eronbubi/Kronium-Data-Field
+
+   b) Any machine learning model trained, fine-tuned, evaluated or
+      augmented with the Dataset must disclose this publicly in its model
+      card, training data documentation, release notes or an equivalent
+      place where its training data is described, for example:
+
+        "This model was trained using data from Kronium-Data-Field
+         (https://github.com/eronbubi/Kronium-Data-Field)."
+
+      If such a model is offered as a product or service without public
+      documentation, the disclosure must be made available to users on
+      request.
+
+4. CONTRIBUTIONS
+
+   By submitting content to the official repository (for example via a
+   pull request), you confirm that you have the right to submit it and
+   you agree that it is published as part of the Dataset under this
+   license.
+
+5. NO WARRANTY
+
+   THE DATASET IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE ACCURACY, COMPLETENESS OR
+   CORRECTNESS OF ANY FACT OR INFORMATION IT CONTAINS, OR ITS FITNESS FOR
+   A PARTICULAR PURPOSE. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR
+   CONTRIBUTORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+   ARISING FROM THE USE OF THE DATASET.
+
+6. TERMINATION
+
+   Any use that violates this license automatically terminates your
+   rights under it. Rights may be reinstated by the copyright holder at
+   their discretion once the violation has been remedied.

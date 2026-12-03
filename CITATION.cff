@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below. AI models trained with it must disclose this in their model card or training data documentation."
+type: dataset
+title: "Kronium-Data-Field"
+authors:
+  - alias: eronbubi
+repository-code: "https://github.com/eronbubi/Kronium-Data-Field"
+url: "https://github.com/eronbubi/Kronium-Data-Field"
+license-url: "https://github.com/eronbubi/Kronium-Data-Field/blob/main/LICENSE"
+keywords:
+  - dataset
+  - knowledge
+  - facts
+  - text
+  - llm
+  - ai-training
