@@ -14,6 +14,7 @@
 [![AI Training](https://img.shields.io/badge/AI%20training-allowed%20with%20attribution-34d399?style=for-the-badge)](#-license-at-a-glance)
 
 [What's inside](#-whats-inside) ·
+[Written by](#-data-written-by) ·
 [Structure](#-repository-structure) ·
 [License](#-license-at-a-glance) ·
 [Attribution](#-attribution) ·
@@ -60,6 +61,23 @@
 </table>
 
 **Language:** English 🇬🇧
+
+---
+
+## 📝 Data written by
+
+<div align="center">
+
+![Developer](https://img.shields.io/badge/Developer-1f2937?style=for-the-badge&logo=github&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen-615ced?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-d97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![GPT](https://img.shields.io/badge/GPT-10a37f?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini-4285f4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Scientists](https://img.shields.io/badge/Scientists-0ea5e9?style=for-the-badge)
+
+</div>
+
+The dataset is written by the project developer, by AI models (Qwen, Claude, GPT and Gemini) and by scientists.
 
 ---
 
