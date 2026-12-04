@@ -8,7 +8,7 @@
 
 <br>
 
-[![Status](https://img.shields.io/badge/release-v0.5-a78bfa?style=for-the-badge)](#-roadmap)
+[![Status](https://img.shields.io/badge/release-v1.0-a78bfa?style=for-the-badge)](#-roadmap)
 [![Language](https://img.shields.io/badge/language-English-7dd3fc?style=for-the-badge)](#-whats-inside)
 [![License](https://img.shields.io/badge/license-Kronium%20Data%20Field%201.0-f0abfc?style=for-the-badge)](LICENSE)
 [![AI Training](https://img.shields.io/badge/AI%20training-allowed%20with%20attribution-34d399?style=for-the-badge)](#-license-at-a-glance)
@@ -34,7 +34,7 @@
 - 🔒 **Protected:** the dataset may not be edited and republished
 
 > [!NOTE]
-> **v0.5 is out:** 7,185 facts files and 4,374 knowledge files (11,559 files in total). All v0.5 entries were written by Claude Haiku agents and have not yet been fully fact-checked. Chats are not included yet.
+> **v1.0 is out:** 7,185 facts files, 4,375 knowledge files and 115,234 chess games (126,794 files in total). The chess games are Stockfish 18 self-play games at depth 3. The facts and knowledge entries were written by Claude Haiku agents and have not yet been fully fact-checked. Chats are not included yet.
 
 ---
 
@@ -42,20 +42,25 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <h3>🧩 Facts</h3>
       <p>Short, self-contained factual statements.</p>
       <a href="data/facts"><code>data/facts/</code></a>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <h3>💬 Chats</h3>
       <p>Conversations where people and AIs talk with each other.</p>
       <a href="data/chats"><code>data/chats/</code></a>
     </td>
-    <td align="center" width="33%">
+    <td align="center" width="25%">
       <h3>🧠 Knowledge</h3>
       <p>Longer explanations, how-tos and background knowledge.</p>
       <a href="data/knowledge"><code>data/knowledge/</code></a>
+    </td>
+    <td align="center" width="25%">
+      <h3>♟️ Chess</h3>
+      <p>Engine self-play games in PGN notation.</p>
+      <a href="data/chess"><code>data/chess/</code></a>
     </td>
   </tr>
 </table>
@@ -74,10 +79,11 @@
 ![GPT](https://img.shields.io/badge/GPT-10a37f?style=for-the-badge)
 ![Gemini](https://img.shields.io/badge/Gemini-4285f4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Scientists](https://img.shields.io/badge/Scientists-0ea5e9?style=for-the-badge)
+![Stockfish](https://img.shields.io/badge/Stockfish-6b7280?style=for-the-badge)
 
 </div>
 
-The dataset is written by the project developer, by AI models (Qwen, Claude, GPT and Gemini) and by scientists.
+The dataset is written by the project developer, by AI models (Qwen, Claude, GPT and Gemini) and by scientists. The chess games are played by the Stockfish chess engine.
 
 ---
 
@@ -88,7 +94,8 @@ Kronium-Data-Field/
 ├── data/
 │   ├── facts/        # Short factual statements
 │   ├── chats/        # Conversations between people and AIs
-│   └── knowledge/    # Explanations and background knowledge
+│   ├── knowledge/    # Explanations and background knowledge
+│   └── chess/        # Chess games in PGN notation
 ├── assets/           # Images used by this page
 ├── CITATION.cff      # Citation metadata
 ├── LICENSE           # Kronium Data Field License 1.0
@@ -138,6 +145,7 @@ Citation metadata is available in [CITATION.cff](CITATION.cff). GitHub also show
 
 - [x] Repository, license and structure
 - [x] v0.5: facts and knowledge
+- [x] v1.0: chess games
 - [ ] Chats
 - [ ] Fact-checking pass
 - [ ] Contribution guidelines for humans and AIs

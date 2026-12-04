@@ -1,0 +1,11 @@
+[Event "Kronium Data Field Stockfish self-play"]
+[Site "Local"]
+[Date "2026.12.04"]
+[Round "-"]
+[White "Stockfish 18 (depth 3)"]
+[Black "Stockfish 18 (depth 3)"]
+[Result "0-1"]
+[PlyCount "124"]
+[Termination "Checkmate"]
+
+1. Nf3 c6 2. e3 d6 3. Nc3 Nf6 4. d4 Nbd7 5. Bd3 e5 6. O-O Be7 7. a4 a5 8. Qe2 O-O 9. e4 Re8 10. Be3 exd4 11. Bxd4 Nf8 12. Rfe1 Bg4 13. Qe3 N6d7 14. Ne2 Ne6 15. Bc4 Bf8 16. h3 Nxd4 17. Nfxd4 d5 18. hxg4 Rxe4 19. Qh3 dxc4 20. Rad1 Qf6 21. g5 Qe7 22. f3 Re5 23. f4 Re4 24. Rf1 Qc5 25. Qxd7 Re7 26. Qg4 Rd8 27. c3 Qb6 28. Qf3 Rde8 29. Ng3 Qxb2 30. Ndf5 Re6 31. Kh1 b5 32. Nh5 b4 33. Nh6+ gxh6 34. Nf6+ Rxf6 35. gxf6 Qxc3 36. Qxc6 Re6 37. Qc8 Qxf6 38. Qxc4 Rc6 39. Qd3 Rc3 40. Qd8 Kg7 41. Rf3 Bc5 42. Rxc3 bxc3 43. Qxf6+ Kxf6 44. Rc1 Bb4 45. g4 Ke6 46. Kg2 h5 47. gxh5 Kd5 48. Rd1+ Kc4 49. Rd7 c2 50. f5 c1=Q 51. h6 Qc2+ 52. Kf1 Kb3 53. Rxf7 Qc1+ 54. Kg2 Qc2+ 55. Kh1 Qe4+ 56. Kh2 Qe2+ 57. Kg3 Be1+ 58. Kh3 Bb4 59. Rxh7 Qf3+ 60. Kh4 Qf4+ 61. Kh5 Qxf5+ 62. Kh4 Be1# 0-1

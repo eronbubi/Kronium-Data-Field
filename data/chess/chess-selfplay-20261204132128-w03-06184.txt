@@ -1,0 +1,11 @@
+[Event "Kronium Data Field Stockfish self-play"]
+[Site "Local"]
+[Date "2026.12.04"]
+[Round "-"]
+[White "Stockfish 18 (depth 3)"]
+[Black "Stockfish 18 (depth 3)"]
+[Result "1/2-1/2"]
+[PlyCount "30"]
+[Termination "Threefold repetition"]
+
+1. Nc3 Nc6 2. Nf3 a6 3. e4 e6 4. d4 Bb4 5. Bd3 Nge7 6. h4 O-O 7. e5 d6 8. Bxh7+ Kxh7 9. Ng5+ Kg8 10. Qh5 Bxc3+ 11. bxc3 Re8 12. Qxf7+ Kh8 13. Qh5+ Kg8 14. Qf7+ Kh8 15. Qh5+ Kg8 1/2-1/2

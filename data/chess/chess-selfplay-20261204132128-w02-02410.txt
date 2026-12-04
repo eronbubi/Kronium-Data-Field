@@ -1,0 +1,11 @@
+[Event "Kronium Data Field Stockfish self-play"]
+[Site "Local"]
+[Date "2026.12.04"]
+[Round "-"]
+[White "Stockfish 18 (depth 3)"]
+[Black "Stockfish 18 (depth 3)"]
+[Result "0-1"]
+[PlyCount "64"]
+[Termination "Checkmate"]
+
+1. Nf3 e6 2. g3 c5 3. c4 Nf6 4. Bg2 Be7 5. d4 cxd4 6. Nxd4 O-O 7. Nc3 Qc7 8. Qd3 Nc6 9. Ndb5 Qa5 10. Bd2 a6 11. Nd5 Bb4 12. Nxf6+ gxf6 13. Nc3 Rd8 14. O-O Qh5 15. Rfd1 Kg7 16. a3 Be7 17. g4 Qxg4 18. Ne4 d5 19. cxd5 exd5 20. Ng3 Be6 21. Qb3 Rab8 22. Bf4 Rbc8 23. Qxb7 Bc5 24. Bc7 Nd4 25. Bxd8 Nxe2+ 26. Kh1 Nxg3+ 27. fxg3 Qf5 28. Bxf6+ Qxf6 29. Bxd5 Rb8 30. Qxb8 Qf1+ 31. Rxf1 Bxd5+ 32. Rf3 Bxf3# 0-1
