@@ -1,0 +1,11 @@
+What is an inductor?
+
+An inductor is an electrical component that stores energy in a magnetic field. In its simplest form, it is a coil of wire. When current flows through the coil, a magnetic field forms around it. When the current changes, the field changes too, and this change induces a voltage in the coil itself.
+
+This self-induced voltage is the key property of an inductor. According to Lenz's law, the induced voltage acts in the direction that opposes the change in current. If the current tries to rise, the inductor pushes back. If the current tries to fall, the inductor tries to keep it flowing. As a result, an inductor resists sudden changes in current, much as a capacitor resists sudden changes in voltage.
+
+The strength of this effect is called inductance and is measured in henries. Inductance depends on the number of turns in the coil, the size and shape of the coil, and the material at its core. An iron or ferrite core concentrates the magnetic field and greatly increases the inductance of a given coil.
+
+In a steady direct current, an ideal inductor has no effect after the current settles, because nothing is changing. The effect appears when current is switched on or off, or when the current varies over time. This makes inductors important in circuits that deal with alternating current.
+
+Inductors are used in radio tuning circuits, in power supplies that smooth electrical output, and in filters that separate different frequencies. They are also a key part of transformers and electric motors.

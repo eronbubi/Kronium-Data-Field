@@ -1,0 +1,9 @@
+Why Calendars Need Leap Days
+
+A calendar that uses whole days must somehow account for the fact that the Earth does not complete an orbit of the Sun in an exact number of days. The tropical year, which measures the cycle of the seasons, lasts about 365.2422 days. If a calendar used exactly 365 days every year, it would fall behind the seasons by about one day every four years.
+
+To solve this, calendars add extra days at irregular intervals. The Julian calendar, introduced under Julius Caesar, added one leap day every four years. This was simple but slightly too generous, because it added 365.25 days per year on average. Over centuries the error accumulated, and by the 1500s the calendar was about ten days out of step with the equinoxes.
+
+The Gregorian calendar corrected this by skipping the leap day in century years unless they are divisible by 400. Under this rule, 1900 was not a leap year but 2000 was. The average year length becomes 365.2425 days, which is far closer to the tropical year and only drifts by about one day every few thousand years.
+
+Leap rules are a good example of how a calendar balances simplicity against accuracy. Even the Gregorian system is not perfect, but its error is small enough that few people will ever notice it in practice.

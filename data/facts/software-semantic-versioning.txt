@@ -1,0 +1,10 @@
+Semantic Versioning
+
+Semantic versioning is a numbering scheme written as MAJOR.MINOR.PATCH, such as 2.4.1.
+The major version number increases when a release contains changes that break existing users.
+The minor version number increases when a release adds features in a backward compatible way.
+The patch version number increases when a release fixes bugs without changing the public interface.
+When one number increases, the numbers to its right are usually reset to zero.
+Versions before 1.0.0 are commonly used during early development, when almost anything may change.
+The scheme is described in a public specification that anyone can read on the web.
+Package managers use these version numbers to decide which releases of a dependency are compatible with each other.

@@ -1,0 +1,13 @@
+Truth tables basics
+
+A truth table lists every possible combination of truth values for the statements in a compound expression.
+Each simple statement in a truth table can be either true or false.
+With two statements there are four possible combinations of truth values.
+With three statements there are eight possible combinations of truth values.
+In general, n statements produce 2 to the power of n rows.
+The conjunction of two statements is true only when both statements are true.
+The disjunction of two statements is false only when both statements are false.
+A conditional statement is false only when its antecedent is true and its consequent is false.
+A tautology is a statement that is true in every row of its truth table.
+A contradiction is a statement that is false in every row of its truth table.
+Truth tables provide a mechanical way to test whether an argument form is valid.

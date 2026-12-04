@@ -1,0 +1,11 @@
+How an Operating System Kernel Works
+
+The kernel is the core part of an operating system. It runs with full access to the hardware and manages the resources that all other programs share. These resources include the processor, memory, storage devices, and network interfaces. Applications never talk to the hardware directly; they ask the kernel to act on their behalf.
+
+Among its most important jobs, the kernel decides which process or thread runs on each processor core and for how long. It keeps a record of every process, including its state and the resources it holds. When a process must wait for something, such as input from a keyboard or data from a disk, the kernel moves it out of the run queue until the event occurs.
+
+Memory management is another central task. The kernel assigns physical memory frames to processes, maintains the page tables that map virtual addresses to physical ones, and decides which pages to keep in RAM when memory is scarce.
+
+The kernel also handles interrupts. Hardware devices signal the processor when they need attention, such as when a network packet arrives or a disk read finishes. The processor then jumps to a handler in the kernel, which records the event and wakes any process that was waiting for it.
+
+Finally, the kernel provides system calls, which form the controlled interface through which programs request services. Each system call checks the caller's permissions and arguments before carrying out the action, which keeps one program from damaging another or the system as a whole.

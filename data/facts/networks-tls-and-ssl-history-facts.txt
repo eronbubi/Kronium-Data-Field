@@ -1,0 +1,9 @@
+The History of SSL and TLS
+
+SSL, the Secure Sockets Layer, was developed by Netscape in the mid-1990s to protect web traffic.
+SSL version 3 was published in 1996, and it was later found to have serious weaknesses and was retired.
+TLS, Transport Layer Security, is the successor to SSL and was standardized by the IETF in 1999.
+Modern browsers and servers use TLS, and the older SSL name is still often used informally to describe it.
+TLS version 1.3 was published as an official standard in 2018 and removed several older, weaker options.
+TLS protects many kinds of traffic beyond web pages, including email delivery and some messaging systems.
+The HTTPS padlock icon in a browser shows that the connection to the site is encrypted and authenticated.

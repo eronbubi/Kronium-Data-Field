@@ -1,0 +1,13 @@
+How stimulated emission works
+
+Atoms and molecules have discrete energy levels. An electron in a higher energy level will eventually drop to a lower one and release the difference in energy as a photon. This process is called spontaneous emission, and the photon it produces has no fixed relationship to other photons.
+
+Stimulated emission is different. When a photon passes an excited atom whose energy matches the photon's energy, it can trigger the atom to drop to a lower level and emit a second photon. The new photon has the same frequency, phase, and direction as the photon that caused it. Two identical photons leave the atom together.
+
+This copying process is the physical heart of a laser. Ordinary light sources rely mostly on spontaneous emission, so their photons travel in random directions and with random phases. Stimulated emission produces light that is far more orderly.
+
+For stimulated emission to dominate, most atoms must be in an excited state rather than a ground state. This condition is called population inversion. Without it, photons are more likely to be absorbed than to trigger new emissions. Creating population inversion requires an external energy source, known as pumping, which can be electrical current, another light source, or a chemical reaction.
+
+Once population inversion exists, photons bounce between mirrors placed at each end of the gain medium. Each pass through the medium can amplify the light. One mirror is usually partly transparent, allowing a portion of the amplified beam to escape as the useful laser output.
+
+The term amplification in the name refers to this growth of light intensity through stimulated emission as the beam travels through the gain medium.

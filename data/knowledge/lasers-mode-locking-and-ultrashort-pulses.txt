@@ -1,0 +1,11 @@
+Mode locking and ultrashort pulses
+
+A laser cavity supports many resonant frequencies, called longitudinal modes. Normally these modes oscillate with random relative phases, and the output is a steady or irregular mix of them. Mode locking is a technique that forces the modes to hold a fixed phase relationship with each other.
+
+When the modes are locked, their waves add together constructively at regular intervals and cancel elsewhere. The result is a train of very short pulses, with the time between pulses set by the length of the cavity. A round trip through the cavity takes a fixed time, and the pulse circulates once per round trip.
+
+Pulse durations from mode-locked lasers can reach picoseconds and even femtoseconds. The shortness of these pulses makes them useful for studying fast chemical reactions, for precise micromachining, and for some forms of eye surgery.
+
+Mode locking can be active, where an external modulator drives the modes in step, or passive, where a saturable absorber favors the strongest pulses. Passive methods are common in compact ultrafast lasers.
+
+Very short pulses also have a broad range of wavelengths, which is a consequence of their short duration. Careful dispersion management is needed to keep such pulses intact as they travel through optical components.

@@ -1,0 +1,10 @@
+Kernel and user space
+
+The kernel is the central part of an operating system that runs with the highest privileges.
+User programs run in a separate area called user space with restricted privileges.
+A program that needs a hardware service must ask the kernel through a system call.
+A fault in user space usually crashes only that program, not the whole system.
+A serious fault inside the kernel can bring down the entire computer.
+Many modern kernels are monolithic, meaning most core services run inside one large kernel program.
+Microkernels keep only the smallest set of services in the kernel and run the rest as separate processes.
+Hybrid kernels combine ideas from both monolithic and microkernel designs.

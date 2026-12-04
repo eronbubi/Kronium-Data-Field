@@ -1,0 +1,11 @@
+How a computer stores information
+
+A computer stores information as patterns of binary digits, or bits, each of which is either 0 or 1. Electronic memory holds these bits as tiny electrical states, such as whether a small capacitor is charged or whether a transistor is switched on or off. Eight bits together form a byte, which can represent a single character of text or a small number.
+
+Early computers often used magnetic core memory, which stored bits in small rings of magnetic material. Core memory was reliable and could keep data when power was removed, but it was costly and bulky. Later semiconductor memory replaced it, first with dynamic random access memory, which needs to be refreshed regularly, and later with static memory and flash memory.
+
+Random access memory, or RAM, is used for the data and programs a computer is working on at the moment. Its contents disappear when the power is turned off. Long term storage devices keep information even without power. Magnetic hard disk drives, introduced in the 1950s, were an important early example. Floppy disks, which were common in the 1970s and 1980s, were a cheap portable form of storage.
+
+Programs and data are stored in the same memory in most modern computers, an arrangement that was described in a 1945 report by John von Neumann and is often called the von Neumann architecture.
+
+The amount of storage a computer could hold grew very quickly during the late twentieth century, which made it possible to store large programs, pictures, and eventually video.

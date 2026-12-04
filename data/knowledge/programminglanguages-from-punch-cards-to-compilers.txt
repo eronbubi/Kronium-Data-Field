@@ -1,0 +1,9 @@
+From Punch Cards to Compilers
+
+The earliest programmable computers required programmers to enter instructions in machine code, the binary patterns a processor executes directly. Early programs were often prepared on punched cards or paper tape, and a single error could mean a long wait for a rerun. Because machine code depends on the design of a particular processor, programs were rarely portable between machines.
+
+To reduce this burden, programmers developed assembly language, which uses short symbolic names for machine instructions. An assembler translated those names into binary code. Assembly was a large step forward, but it still reflected the details of each processor's hardware.
+
+The next major change was the compiler. A compiler reads code written in a higher-level language and produces machine instructions automatically. Early compilers were demanding projects in their own right, and their success convinced many people that programs could be written in terms closer to the problem being solved.
+
+This shift opened the door to languages designed for specific audiences. Scientific users, business users and researchers each pushed the field in different directions. Over the following decades, the idea of translating human-readable code into machine instructions became the foundation of nearly all modern software development.

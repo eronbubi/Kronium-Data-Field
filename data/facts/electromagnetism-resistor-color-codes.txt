@@ -1,0 +1,8 @@
+Resistor color codes - reading resistance values
+Many resistors are marked with colored bands that show their resistance value.
+The first two bands give the first two significant digits of the resistance.
+The third band in a four-band code is a multiplier that sets the power of ten.
+The fourth band indicates the tolerance, which describes how far the true value may differ from the marked value.
+Black, brown, red, orange, yellow, green, blue, violet, grey and white represent the digits from zero to nine.
+Gold and silver bands are used for multipliers of one tenth and one hundredth, and for tolerance values.
+A resistor with brown, black, red and gold bands has a value of 1000 ohms with a tolerance of 5 percent.

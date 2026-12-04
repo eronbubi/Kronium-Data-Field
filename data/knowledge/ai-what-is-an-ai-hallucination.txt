@@ -1,0 +1,11 @@
+What Is an AI Hallucination?
+
+In artificial intelligence, a hallucination is an output that sounds fluent and confident but is not supported by facts, by the input, or by any source material. The term is most often used for large language models, which can generate invented names, dates, citations or events that look plausible.
+
+Hallucinations happen partly because of how these models are trained. A language model learns to produce text that is statistically likely to follow the prompt. Likelihood is not the same as truth. When the model has little reliable information about a topic, it can still produce a continuation that reads well, since its training objective rewards plausible text.
+
+Several factors make hallucinations more likely. Questions about obscure topics, requests for precise details such as exact numbers or quotations, and prompts that presuppose false information all increase the risk. Gaps or errors in the training data also contribute.
+
+Hallucinations can be reduced in several ways. Systems can be connected to search tools or document collections so that answers are grounded in retrieved sources. Training can reward models for stating uncertainty when they lack reliable knowledge. Users can ask for sources and verify important claims independently.
+
+Hallucinations are not limited to text. Image models can generate objects or details that do not match a prompt or that are physically impossible. Because outputs can look convincing, careful checking is a necessary part of using generative AI responsibly.

@@ -1,0 +1,11 @@
+The Memory Hierarchy
+
+A computer does not use one kind of memory for everything. Instead, it arranges storage in a hierarchy, with a small amount of very fast memory at the top and larger, slower memory further down.
+
+At the top are the processor registers, which hold the values used by the instructions being executed. Just below them are the cache levels, built from fast static memory and placed on or near the processor. Main memory, made from dynamic RAM, comes next, followed by solid-state or hard disk storage. Further down, slower archival media may hold data that is rarely needed.
+
+The reason for this structure is a trade-off between speed, cost, and capacity. Fast memory is expensive and takes more space per bit, so it must be kept small. Slower memory is cheaper and denser, so it can hold far more data.
+
+The hierarchy works because programs tend to reuse nearby data and instructions. This pattern is known as locality of reference. A cache holding a small portion of recently used data can therefore satisfy most requests. When it cannot, the processor fetches a block of data from the next level down and keeps a copy nearby for future use.
+
+Operating systems and programmers also take this structure into account when deciding what stays in memory and what is stored on disk. Good performance depends largely on keeping frequently used data near the top of the hierarchy.

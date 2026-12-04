@@ -1,0 +1,11 @@
+How SQL Queries Are Executed
+
+When a program sends a SQL query to a database, the query does not run directly as written. The database first parses the text into an internal tree that represents its structure. The parser checks the syntax and confirms that the named tables and columns exist.
+
+The query then goes through the query planner, also called the optimizer. The planner considers different ways to answer the same question. It may choose to use an index or to scan the whole table, and it decides the order in which to join tables and which join method to use. To make these choices, it relies on statistics about how many rows each table holds and how values are distributed.
+
+The result is an execution plan, which is a tree of operations such as scans, filters, joins, sorts, and aggregations. Each operation pulls rows from the operations below it. Many databases let users request the plan with a command such as EXPLAIN, which shows the chosen strategy and estimated costs.
+
+During execution, the database reads pages from memory or disk, applies conditions to filter rows, and passes the surviving rows upward. Rows are often processed in a streaming fashion, so the final result can begin to be returned before every operation has finished.
+
+The plan depends on the statistics. If the statistics are outdated, the planner may estimate row counts badly and choose a slow plan. Periodic statistics updates and careful index design are common ways to keep query performance predictable.

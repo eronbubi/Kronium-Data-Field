@@ -1,0 +1,9 @@
+How the Konigsberg bridge problem led to graph theory
+
+In the eighteenth century the city of Konigsberg, then in East Prussia, was divided by the Pregel River into four land areas. Seven bridges connected these areas. Local residents asked whether it was possible to walk through the city crossing each bridge exactly once.
+
+Leonhard Euler took up the question and presented his solution to the Saint Petersburg Academy in 1736. He realized that the physical details of the city did not matter. Only the land areas and the bridges between them mattered for the answer.
+
+Euler represented each land area as a point and each bridge as a line connecting two points. This simple diagram is now called a graph. Euler then counted how many lines met at each point. A walk that uses every line exactly once can start and end at different points only if there are at most two points with an odd number of lines. In Konigsberg all four points had an odd number of lines, so no such walk exists.
+
+Euler's argument showed that the layout of connections could be studied without measuring distances or shapes. This idea became the foundation of graph theory, which is used today in areas such as network design, route planning and computer science.

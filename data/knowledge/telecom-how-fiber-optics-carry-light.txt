@@ -1,0 +1,9 @@
+How Fiber Optics Carry Light
+
+A fiber optic cable sends information as pulses of light through a strand of extremely pure glass. Each strand is only a fraction of a millimeter thick, and it has a central core surrounded by a cladding layer with a slightly lower refractive index. Refractive index describes how much a material slows light down, so the difference between the two layers controls how light behaves at their boundary.
+
+When light enters the core at a shallow angle, it strikes the boundary with the cladding and reflects back into the core rather than escaping. This effect is called total internal reflection. Because the reflection repeats along the length of the fiber, the light can travel many kilometers while staying confined to the core.
+
+Transmitters turn electrical data into light pulses, usually from a laser or a light-emitting diode. The pulses are sent through the fiber, and a receiver at the far end converts them back into electrical signals. Engineers can send many signals through one fiber at once by using different wavelengths of light, a method called wavelength division multiplexing.
+
+Light does lose some strength as it travels, so long links need amplifiers or regenerators at intervals. Modern amplifiers often boost the light directly without converting it back into electricity. Fiber is widely used for internet backbones and undersea links because it carries enormous amounts of data over long distances and is not disturbed by electrical interference.

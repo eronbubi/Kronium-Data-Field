@@ -1,0 +1,11 @@
+How divisibility by 11 works
+
+The rule for divisibility by 11 looks strange at first, but it follows from the way place values behave when divided by 11. The rule says that a whole number is divisible by 11 exactly when the alternating sum of its digits is divisible by 11. The alternating sum is found by adding the digits in odd positions and subtracting the digits in even positions, counting from the right.
+
+The reason lies in the number 10. When 10 is divided by 11, the remainder is 10, which is the same as negative 1. Since 10 is congruent to negative 1 modulo 11, each power of 10 alternates between 1 and negative 1 modulo 11. A number written as a sum of its digits times powers of 10 therefore leaves the same remainder as the alternating sum of its digits.
+
+Take the number 121. Its digits from the right are 1, 2 and 1. The alternating sum is 1 minus 2 plus 1, which equals 0. Since 0 is divisible by 11, the number 121 is divisible by 11, and indeed 121 equals 11 times 11.
+
+Take the number 1342. Its digits from the right are 2, 4, 3 and 1. The alternating sum is 2 minus 4 plus 3 minus 1, which equals 0. Since 0 is divisible by 11, the number 1342 is also divisible by 11, and 1342 equals 11 times 122.
+
+The rule can be used for any size of number. The result of the alternating sum can be negative, but divisibility is unaffected, because a number is divisible by 11 exactly when its alternating sum is a multiple of 11, positive or negative.

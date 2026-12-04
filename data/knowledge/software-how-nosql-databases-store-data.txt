@@ -1,0 +1,11 @@
+How NoSQL Databases Store Data
+
+NoSQL databases are a family of systems that store data in forms other than the fixed tables of relational databases. Many of them were designed to handle very large volumes of data and high write rates across many machines. Their storage models differ, but they share a general aim of trading some features of relational databases for flexibility and scale.
+
+Document databases store each record as a self contained document, often in a format similar to JSON. Documents in the same collection do not need identical fields, so the structure can change as an application evolves. Related data is often embedded in the same document, which allows a single read to return everything needed for a screen.
+
+Key value stores treat the database as a very large dictionary. A program fetches or stores a value by its key, and the store does not interpret the value itself. This simplicity makes such systems fast and easy to spread across many servers, but it leaves most of the logic to the application.
+
+Wide column stores organize data into rows that can contain different sets of columns, grouped into families. Graph databases store nodes and edges as first class items, which makes traversing relationships efficient.
+
+To scale out, many NoSQL systems split data into partitions and place each partition on a different server, a method called sharding. They often copy each partition to several servers as well, so the system can continue operating when a machine fails. Keeping those copies consistent is one of the central design challenges of these systems.

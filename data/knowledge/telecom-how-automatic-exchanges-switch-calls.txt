@@ -1,0 +1,9 @@
+How Automatic Telephone Exchanges Switch Calls
+
+Early telephone calls were connected by human operators who plugged cords into switchboards. As networks grew, this manual method became too slow and costly for large numbers of subscribers. The automatic telephone exchange solved the problem by letting the network connect calls with electromechanical switches controlled by the caller's dialed digits.
+
+Almon Strowger patented an early automatic switching system in 1891. In his design, each digit a caller dialed moved a switch step by step until it reached the correct line. Later exchanges used relays, then electronic circuits, and eventually digital switching systems that process calls as data.
+
+Each subscriber's line connects to a local exchange. When you dial a number, the exchange reads the digits, decides which path the call should take, and reserves a connection through its switching equipment. If the other party is on the same exchange, the call is completed locally. If not, the exchange passes the request to a trunk line leading to another exchange, and the process repeats until the call reaches its destination.
+
+Once the connection is set up, the exchange keeps it open for the duration of the call and releases the switching path when either party hangs up. Modern networks perform the same tasks using software and digital routing, but the basic idea of setting up a path from the dialed digits remains the same.

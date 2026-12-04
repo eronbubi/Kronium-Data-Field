@@ -1,0 +1,11 @@
+How Fiber Optics Carry Signals
+
+A fiber optic cable is a thin strand of glass or plastic that guides light over long distances. Most fibers used in telecommunications are made of very pure silica glass and are only a fraction of a millimeter thick. Information is sent by switching light on and off or by modulating its properties, and the light pulses travel along the fiber to a receiver at the other end.
+
+The fiber works through total internal reflection. The core of the fiber has a slightly higher refractive index than the surrounding cladding. When light enters the core at a shallow angle, it strikes the boundary with the cladding at an angle larger than the critical angle. Instead of escaping, the light reflects back into the core and continues forward. Repeated reflections keep the signal confined to the fiber.
+
+Light entering the fiber must be launched within a certain range of angles, called the acceptance cone. Light that enters outside this range leaks out of the core and is lost. Engineers design fibers carefully so that most light stays inside over many kilometers.
+
+Fiber optic cables carry very large amounts of data because light has a very high frequency. A single fiber can transmit many channels at once by using different wavelengths of light, a method called wavelength-division multiplexing.
+
+Because signals in fiber travel at close to the speed of light in glass, long-distance communication with fiber is fast and has much lower loss than traditional copper cables for many applications.

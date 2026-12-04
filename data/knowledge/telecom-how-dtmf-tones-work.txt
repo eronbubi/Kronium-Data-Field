@@ -1,0 +1,9 @@
+How DTMF Tones Work
+
+Dual-tone multi-frequency signaling, known as DTMF, is the system behind the sounds a touch-tone telephone makes when you press a key. Each key produces two tones at the same time, one from a low group of frequencies and one from a high group. Because each key uses a different pair, the network can tell which key was pressed even when the tones are mixed with voice or background noise.
+
+The keypad is arranged in a grid of four rows and four columns. Each row is assigned a low frequency, and each column is assigned a high frequency. Pressing the digit 5, for example, sends the tone for its row together with the tone for its column. The pairs are chosen so that they are distinct and easy for a receiver to separate.
+
+At the receiving end, a decoder uses filters to pick out the two frequencies and identify the pressed key. Because the tones are short and well defined, the decoder can work quickly and reliably. This made DTMF practical for automated systems such as voicemail menus, banking telephone lines, and automated answering services, where the caller interacts by pressing keys.
+
+DTMF tones are sent in the same channel as voice on many phone lines, which is why they can be heard during a call. Modern systems can also send these signals as digital messages, but the tone method remains widely used for compatibility.

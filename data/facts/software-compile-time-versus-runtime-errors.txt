@@ -1,0 +1,10 @@
+Compile Time Versus Runtime Errors
+
+A compile time error is a mistake that a compiler detects before the program is run, such as a missing semicolon or an undefined variable.
+A runtime error is a mistake that appears only while the program is executing, such as dividing by zero or opening a file that does not exist.
+A logic error is a mistake in the program's reasoning that produces wrong results without causing any error message.
+Compile time checks cost nothing at run time, so they make a program faster to run and safer to deploy.
+Languages with strong static type systems catch many type mistakes at compile time that other languages would only report while running.
+Runtime errors are often caught with exception handling, which lets a program respond to an unexpected condition in a controlled way.
+Unhandled runtime errors usually terminate the program and may show a stack trace that records the chain of calls leading to the failure.
+Tests are one of the main ways to find logic errors, because a compiler cannot know what the program is supposed to do.

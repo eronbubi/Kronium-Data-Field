@@ -1,0 +1,11 @@
+What Is a Large Language Model?
+
+A large language model is a neural network trained on very large amounts of text to work with human language. Most modern examples use the transformer architecture and contain billions of parameters, which are the adjustable weights learned during training.
+
+The core training objective is usually simple. The model is shown a sequence of text and learns to predict the next token, where a token is a piece of text such as a word, part of a word or a punctuation mark. Text is first split into tokens, and the model assigns a probability to each possible next token. By repeating this prediction across an enormous amount of text, the model learns grammar, facts about the world and many patterns of reasoning, because these help it predict what comes next.
+
+After this pretraining stage, models are often refined with additional training. One common step is fine-tuning on examples of instructions and good responses. Another is training with human feedback, in which people compare candidate answers and the model is adjusted to prefer the answers people rate highly.
+
+When a model generates text, it produces one token at a time. Each new token is chosen from the predicted probabilities, and the chosen token is added to the input for the next step. The output therefore depends on both the training data and the prompt the user provides.
+
+Large language models can make factual errors and can state incorrect information with confidence. Their outputs should be checked when accuracy matters. They are used for translation, summarization, coding assistance and many other tasks.

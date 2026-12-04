@@ -1,0 +1,9 @@
+Why time zones need coordination
+
+Time zones are useful only if people agree on how they are defined. When each town set its clock by the sun, travel and communication across regions became harder to manage. Coordinated timekeeping allows trains, airplanes, broadcasts, and financial markets to operate on a shared schedule.
+
+International agreements help to link local zones to a common reference. The most widely used reference is Coordinated Universal Time, which is kept very close to atomic time. Each local zone is expressed as an offset from this reference, such as a number of hours ahead or behind.
+
+Because local governments decide their own time rules, offsets can change. Some countries adopt daylight saving time, while others change their offset permanently. Such decisions must be published so that software and travel systems can adjust their records.
+
+Computer systems rely heavily on these definitions. Databases and networks usually store times in a single reference scale and convert to local time only when displaying them to users.

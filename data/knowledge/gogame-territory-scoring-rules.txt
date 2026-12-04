@@ -1,0 +1,15 @@
+Territory scoring in Go
+
+At the end of a game of Go, each player's score depends on the territory they control.
+Territory is made up of empty intersections that are fully surrounded by one player's stones.
+Under Japanese scoring, the count includes the empty points inside a player's territory and the stones captured from the opponent.
+Stones captured during the game are placed in the opponent's territory to help the count.
+Dame, which are neutral empty points between groups, do not count for either side.
+Before scoring, both players agree on which groups are dead and should be removed from the board.
+Dead stones are treated as captured, which simplifies the final count.
+The winner is the player with more points after komi is added to White's total.
+
+Territory scoring rewards careful play in the final phase of the game.
+Players often fill in small gaps, reduce the opponent's space and secure their own borders.
+Because the count depends on accurate agreement about dead stones, players usually confirm the position together before the score is recorded.
+Careful counting is an important skill in competitive play.

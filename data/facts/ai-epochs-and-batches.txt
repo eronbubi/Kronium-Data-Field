@@ -1,0 +1,7 @@
+An epoch is one complete pass through the entire training dataset during model training.
+A mini-batch is a small group of training examples that is processed together before the model's weights are updated.
+The batch size is the number of examples in each mini-batch.
+Processing mini-batches makes good use of parallel hardware such as graphics processing units.
+Stochastic gradient descent is a variant of gradient descent that estimates the gradient from a single example or a small mini-batch.
+Training usually runs for many epochs, and the number of epochs is often chosen by watching validation performance.
+Shuffling the training examples between epochs helps prevent the model from learning the order of the data.

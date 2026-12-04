@@ -1,0 +1,11 @@
+Quantum tunneling in devices
+
+Quantum tunneling is a phenomenon in which a particle can pass through an energy barrier that it could not overcome by classical physics alone. It plays a real role in modern semiconductor devices, especially as dimensions become very small.
+
+In a thin insulating layer, electrons have a finite probability of appearing on the other side. The probability drops off rapidly as the layer becomes thicker. For a gate oxide that is only a few atoms thick, this effect can allow a measurable leakage current.
+
+Leakage through tunneling wastes power, even when a transistor is meant to be off. Designers must balance thinner insulators, which give better control of the channel, against the increasing leakage that comes with them.
+
+Tunneling is also used on purpose. Some flash memory cells use tunneling to move electrons onto or off a floating gate, which changes the stored state of the cell.
+
+Diodes known as tunnel diodes exploit the effect directly. In heavily doped junctions, electrons can tunnel across the barrier, which produces a region of negative resistance in the current voltage curve. Such devices were studied for high speed use in the early days of semiconductor research.

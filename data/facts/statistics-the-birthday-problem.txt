@@ -1,0 +1,10 @@
+The Birthday Problem
+
+The birthday problem asks how many people must be in a room before two of them are likely to share a birthday.
+Most people guess a number near 180 or 365, but the answer is much smaller.
+With just 23 people, the chance that at least two share a birthday is about 50.7 percent.
+With 57 people, the chance rises to about 99 percent.
+With 70 people, the chance is about 99.9 percent.
+The calculation assumes 365 equally likely birthdays and ignores leap years.
+The problem is counterintuitive because the number of possible pairs grows much faster than the number of people.
+With 23 people there are 253 different pairs, and each pair has a small chance of matching.

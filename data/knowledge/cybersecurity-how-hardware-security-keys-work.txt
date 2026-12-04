@@ -1,0 +1,11 @@
+How Hardware Security Keys Work
+
+A hardware security key is a physical device that stores cryptographic keys and uses them to prove possession during a login. Unlike a password, the key's secret never leaves the device, and the authentication process is designed so that a stolen login page cannot collect a usable response.
+
+When an account is registered with a key, the key creates a new pair of keys for that website. The private key stays inside the hardware, and the public key is sent to the service and stored with the account. Each key pair is tied to the specific domain where it was created.
+
+During a later login, the service sends a random challenge to the browser. The browser passes the challenge to the key, which signs it with the private key for that domain. The service verifies the signature using the stored public key. Because the browser includes the website's origin in the process, a signature made for a fake domain will not match the one the real service expects.
+
+The user usually confirms the action by touching a button or sensor on the key. This step makes it harder for malicious software on the computer to perform authentication silently.
+
+Security keys are most effective when more than one is registered, so that a lost key does not lock the owner out. Keys are also not a complete defense against all attacks. They do not protect a computer that is already compromised in ways that allow it to act while the user is signed in, and they do not replace good account recovery planning.

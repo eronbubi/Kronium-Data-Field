@@ -1,0 +1,8 @@
+The one-time pad concept
+
+A one-time pad combines each letter of a message with a random key letter of the same length.
+The key must be truly random and used only once.
+When the key is as long as the message and kept secret, the ciphertext reveals no information about the plaintext.
+Claude Shannon proved this property of the one-time pad in the 1940s.
+Reusing a one-time pad key allows attackers to combine two ciphertexts and learn about both messages.
+Key distribution is the main practical difficulty of the one-time pad.

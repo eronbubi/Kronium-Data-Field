@@ -1,0 +1,10 @@
+Hash Tables
+
+A hash table stores key and value pairs and uses a hash function to compute an array position for each key.
+In a well designed hash table, looking up, inserting, or deleting a key takes constant time on average.
+When two different keys produce the same array position, the table has a collision that must be resolved.
+Chaining resolves collisions by keeping a short list of entries at each array position.
+Open addressing resolves collisions by probing other array positions until a free slot is found.
+A hash table grows its array and rehashes its entries when the load factor becomes too high.
+In the worst case, when many keys collide, a lookup can degrade to linear time.
+Python dictionaries and JavaScript Map objects are both built on hash table techniques.

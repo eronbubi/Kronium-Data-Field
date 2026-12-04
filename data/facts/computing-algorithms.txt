@@ -1,0 +1,13 @@
+Algorithm Facts
+
+An algorithm is a finite, well-defined sequence of steps for solving a problem.
+Big-O notation describes how an algorithm's running time grows as its input size grows.
+Binary search finds an item in a sorted list of n items using at most about log base 2 of n comparisons.
+Linear search checks items one at a time and has a worst-case running time of O(n).
+Bubble sort has a worst-case running time of O(n squared).
+Merge sort has a worst-case running time of O(n log n).
+Quicksort has an average running time of O(n log n) but a worst-case running time of O(n squared).
+Dijkstra's algorithm finds shortest paths in a graph whose edge weights are non-negative.
+Euclid's algorithm computes the greatest common divisor of two integers.
+Hash tables offer average-case constant time lookups, written O(1).
+A recursive algorithm solves a problem by calling itself on smaller instances of the same problem.

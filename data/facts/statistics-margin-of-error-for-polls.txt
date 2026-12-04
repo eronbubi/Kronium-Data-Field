@@ -1,0 +1,10 @@
+Margin of Error for Polls
+
+The margin of error describes how far a poll result might differ from the true population value because only a sample was surveyed.
+For a simple random sample, the approximate 95 percent margin of error for a proportion is 1.96 times the square root of p times one minus p, divided by n.
+Here p is the observed proportion and n is the sample size. The product p times one minus p is largest when p equals 0.5.
+With 1,000 randomly selected people and p equal to 0.5, the margin of error is about 3.1 percentage points.
+With 400 people, the margin of error grows to about 4.9 percentage points.
+Because of the square root, a poll must have roughly four times as many people to halve the margin of error.
+The margin of error covers only random sampling error and does not include bias from poor question wording or nonresponse.
+A margin of error of plus or minus 3 points means the true value is likely within 3 points of the estimate, not that it is certainly inside that range.

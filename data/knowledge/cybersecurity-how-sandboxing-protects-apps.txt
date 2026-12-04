@@ -1,0 +1,11 @@
+How Sandboxing Protects Apps
+
+Sandboxing is a security technique that runs a program in a restricted environment, so that it can access only the resources it has been explicitly allowed to use. The name comes from the idea that the program plays in a confined area, with fences that keep it from affecting the rest of the system.
+
+A sandbox limits access to files, network connections, hardware, and other programs. If a program contains a flaw that an attacker tries to exploit, the damage is contained within the restricted space. The attacker may gain control of the program itself but still be unable to read private files or change system settings.
+
+Modern operating systems use sandboxing in many places. Mobile apps typically run in separate sandboxes and must request permission to use sensitive features such as the camera or contacts. Web browsers isolate each tab, and sometimes each website, into its own process so that a problem in one page does not easily spread to others.
+
+Sandboxing does not eliminate every risk. Programs with broad permissions can still cause harm, and flaws in the sandbox itself can occasionally be exploited. For this reason, sandboxes are usually combined with updates, permission reviews, and the principle of least privilege.
+
+For everyday users, sandboxing explains why apps ask for specific permissions and why browsers keep tabs separate. Those prompts and boundaries are visible parts of a protection that works behind the scenes.

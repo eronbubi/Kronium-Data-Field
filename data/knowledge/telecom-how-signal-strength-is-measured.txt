@@ -1,0 +1,9 @@
+How Signal Strength Is Measured
+
+Signal strength describes how powerful a radio, microwave, or optical signal is when it reaches a receiver. Because the powers involved can range over many orders of magnitude, engineers usually express them on a logarithmic scale. The most common unit for radio signals is the decibel, which compares a power level with a reference value. A change of ten decibels corresponds to a tenfold change in power, and three decibels roughly corresponds to a doubling.
+
+When a phone or receiver reports signal strength, it often uses dBm, which is decibels relative to one milliwatt. In this scale, a stronger signal has a value closer to zero, and weaker signals have increasingly negative values. A signal of minus 60 dBm is much stronger than one of minus 100 dBm.
+
+Signal strength is affected by distance, obstacles, and interference. A radio wave spreads out as it travels, so its power drops with distance. Walls, hills, and buildings absorb or reflect part of the energy, and nearby sources of noise can make a signal harder to decode even if it is strong.
+
+Receivers also measure signal quality, which compares the wanted signal with the background noise. A signal can be strong but still unusable if the noise is equally strong. Network operators combine both measures when deciding which cell a phone should use.

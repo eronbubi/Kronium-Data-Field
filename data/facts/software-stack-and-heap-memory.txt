@@ -1,0 +1,10 @@
+Stack and Heap Memory
+
+Stack memory stores local variables and call information in a last in, first out order.
+Each function call pushes a new frame onto the stack, and returning from the function removes that frame.
+Stack allocation is fast because it mainly moves a pointer, and the memory is reclaimed when the function returns.
+The stack has a fixed maximum size, and exceeding it causes a stack overflow.
+Heap memory holds data whose lifetime is not tied to a single function call.
+Heap allocation requests a block of memory from an allocator, which must track free and used regions.
+In languages such as C, the programmer must free heap memory manually to avoid memory leaks.
+Many modern languages use garbage collection to reclaim heap memory that the program can no longer reach.

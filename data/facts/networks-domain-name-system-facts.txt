@@ -1,0 +1,10 @@
+The Domain Name System
+
+The Domain Name System translates human-readable names such as example.com into numeric IP addresses.
+The DNS was designed in the early 1980s to replace a single shared text file that mapped host names to addresses.
+Most computers ask a recursive resolver, often run by an internet provider, to perform the lookup for them.
+A DNS record stores one specific kind of information, such as an address record for IPv4 or a mail exchanger record for email.
+Every DNS answer carries a time to live value that tells caches how long they may keep the answer.
+The DNS root zone is served by 13 named root server identities, each operated by a different organization.
+Top-level domains such as .com, .org and .uk sit directly below the root of the DNS tree.
+Ordinary DNS queries are usually sent over UDP port 53, and larger responses can be sent over TCP.

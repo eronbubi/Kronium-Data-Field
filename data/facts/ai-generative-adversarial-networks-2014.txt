@@ -1,0 +1,6 @@
+A generative adversarial network, or GAN, was introduced by Ian Goodfellow and colleagues in 2014.
+A GAN consists of two neural networks, a generator and a discriminator, that are trained against each other.
+The generator tries to produce samples that look like real data, such as photographs.
+The discriminator tries to tell apart real samples from samples produced by the generator.
+Training a GAN is often described as a two-player game in which each network improves in response to the other.
+GANs became widely known for producing highly realistic synthetic images.

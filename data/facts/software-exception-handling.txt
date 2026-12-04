@@ -1,0 +1,10 @@
+Exception Handling
+
+Exception handling is a language mechanism for responding to errors that occur during execution without filling the code with checks after every operation.
+When an error occurs, the program raises an exception, which is an object or value that describes the problem.
+Control then jumps to the nearest handler that is prepared to deal with that kind of exception, often written as a try block followed by a catch block.
+If no handler is found, the exception propagates up the call stack until a handler is found or the program terminates.
+A finally block, where a language provides one, runs whether or not an exception occurred, which is useful for releasing files or locks.
+Some languages, such as Java, distinguish checked exceptions, which a method must declare, from unchecked exceptions, which need not be declared.
+Go and Rust are examples of languages that prefer returning error values explicitly instead of using exceptions for ordinary failures.
+Catching an exception too broadly can hide bugs, so handlers are usually written to catch only the errors they can actually handle.

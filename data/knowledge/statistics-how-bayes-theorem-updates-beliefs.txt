@@ -1,0 +1,11 @@
+How Bayes' Theorem Updates Beliefs
+
+Bayes' theorem is a formula that describes how to revise the probability of a claim after new evidence appears. It combines three pieces of information: the prior probability, which is the starting belief before the evidence; the likelihood, which describes how probable the evidence is if the claim is true; and the overall probability of the evidence.
+
+The theorem can be written in words as follows. The updated probability of a hypothesis given the evidence equals the likelihood of the evidence given the hypothesis, multiplied by the prior probability of the hypothesis, divided by the total probability of the evidence.
+
+A medical example shows how this works. Suppose a condition affects 1 in 1,000 people, and a test detects 99 percent of true cases while falsely flagging 1 percent of healthy people. The prior probability is 0.1 percent. After a positive test, the updated probability is about 9 percent, because false positives from the large healthy group outnumber the true cases from the small sick group.
+
+Bayesian reasoning is useful because it makes the role of prior information explicit. A rare condition with a strong test may still produce a low updated probability after a single positive result. A second independent positive test would update the probability again, using the first result as the new prior.
+
+Critics note that the prior is sometimes subjective and difficult to choose. Supporters argue that an explicit prior is more honest than ignoring prior information altogether, and that the influence of the prior fades as more data is collected.

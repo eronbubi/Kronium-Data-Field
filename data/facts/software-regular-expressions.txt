@@ -1,0 +1,10 @@
+Regular Expressions
+
+A regular expression is a compact pattern language used to search for text that matches a particular form.
+The simplest patterns match literal characters, so the pattern cat matches the letters c, a, and t in that order.
+A dot matches any single character except a line break in most flavors of the language.
+Square brackets define a set of allowed characters, so the pattern [0-9] matches any single digit.
+Quantifiers such as star, plus, and question mark control how many times the preceding element may repeat.
+Parentheses group parts of a pattern together and can capture the text that they match for later use.
+Anchors such as caret and dollar sign match positions at the start or end of a line or a string.
+Regular expressions are supported by most programming languages, text editors, and command line tools such as grep.

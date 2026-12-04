@@ -1,0 +1,11 @@
+Euler's Formula and Complex Exponentials
+
+Euler's formula states that e raised to the power i times x equals cos x plus i times sin x, where x is a real number. It links the exponential function, which describes growth, with the sine and cosine functions, which describe oscillation. Through this formula, complex numbers gain a natural connection to rotation.
+
+The formula can be understood by comparing power series. The series for e to the power x, cos x, and sin x are all infinite sums built from powers of x. When x is replaced by i times x, the powers of i cycle through one, i, negative one and negative i. Grouping the resulting terms produces the real cosine series and the imaginary sine series.
+
+Geometrically, the expression e to the power i x describes a point moving around the unit circle in the complex plane as x changes. The value x is the angle in radians, so the formula gives a compact way to describe rotation.
+
+Setting x equal to pi produces Euler's identity, e to the power i pi plus one equals zero. This single equation combines e, i, pi, 1 and 0, and it is often cited as a striking result in mathematics.
+
+In practice, the formula makes many calculations simpler. Engineers and physicists use complex exponentials to analyze alternating current, vibrations, and waves, because multiplying exponentials is much easier than working with trigonometric identities directly.

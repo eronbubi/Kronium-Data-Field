@@ -1,0 +1,10 @@
+HTTP Status Codes
+
+HTTP status codes are three-digit numbers that a web server returns to describe the result of a request.
+Codes in the 200 range mean the request succeeded, and 200 OK is the most common of them.
+Codes in the 300 range tell the client that the content has moved or needs another request.
+A 301 code means the resource has moved permanently to a new address.
+Codes in the 400 range mean the client made an error, such as asking for a page that does not exist.
+A 404 code, Not Found, is returned when the server cannot find the requested resource.
+Codes in the 500 range mean the server failed while trying to handle a valid request.
+A 500 code, Internal Server Error, is a general message that a server failure occurred.

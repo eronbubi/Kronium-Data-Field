@@ -1,0 +1,9 @@
+What Is a Hohmann Transfer
+
+A Hohmann transfer is an efficient way to move a spacecraft from one circular orbit to another, such as from a low orbit around Earth to a higher one, or from one planet's orbit around the Sun to another. It is named after the German engineer Walter Hohmann, who described the method in 1925. The maneuver uses an elliptical path that just touches both orbits.
+
+The transfer requires two engine burns. The first burn is made at the starting orbit and raises the spacecraft onto the ellipse. The spacecraft then coasts along the ellipse, moving more slowly as it climbs away from the central body. When it reaches the far end of the ellipse, a second burn adjusts its speed so that it stays in the new circular orbit.
+
+The Hohmann transfer is considered one of the most fuel-efficient two-burn methods for moving between circular orbits, at least when the orbits are not too different in size. It is widely used in mission planning, although it takes a long time to complete because the spacecraft spends half of an ellipse traveling between the two points.
+
+Many real missions adjust the basic method to fit timing and other constraints. Transfers to geostationary orbit, for example, often start from an elliptical orbit called a geostationary transfer orbit, and then use a burn at the high point to circularize into the final orbit.

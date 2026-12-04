@@ -1,0 +1,8 @@
+Corners in Reversi and Othello
+
+Reversi, also known as Othello, is played on an eight by eight board with discs that are dark on one side and light on the other.
+A move places a disc so that it flips opposing discs lying between it and another disc of the same color.
+Corner squares are considered very valuable because discs placed there cannot be flipped.
+The game begins with four discs placed in the center of the board.
+A game ends when neither player can make a legal move.
+Reversi was developed in the late nineteenth century in England.

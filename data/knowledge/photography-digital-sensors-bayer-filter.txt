@@ -1,0 +1,9 @@
+How digital sensors record color
+
+A digital camera sensor is a grid of tiny light sensitive cells called photosites. Each photosite collects photons and converts them into an electrical charge, and the amount of charge depends on how much light arrived. Because the cells only measure brightness, a color filter is placed over each one to determine which part of the spectrum it records.
+
+Most sensors use a Bayer filter, a pattern of red, green and blue filters arranged in a repeating grid. Green appears twice as often as red or blue, which roughly matches the sensitivity of human vision. Each photosite therefore records only one color, and the missing colors at each location must be estimated from neighboring cells. This estimation is called demosaicing.
+
+After demosaicing, the camera processor applies white balance, color correction, sharpening and noise reduction. The result is stored as a digital file, often in JPEG format for compressed images or in raw format for unprocessed sensor data. Raw files retain more information and allow greater control when editing later.
+
+Sensor size affects image quality in several ways. Larger photosites generally gather more light, which can reduce noise in low light conditions. The number of photosites determines the resolution of the image.

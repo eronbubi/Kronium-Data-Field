@@ -1,0 +1,11 @@
+How Colors Mix on a Screen
+
+A color screen forms its images by adding light. Each pixel contains three small light sources that emit red, green and blue light. The eye cannot see the individual parts at normal distance, so the three colors blend into a single perceived color. This is called additive color mixing.
+
+The brightness of each subpixel is controlled electronically. Turning all three fully on produces white, while turning all three off produces black. Setting red and green to full and blue to zero produces yellow. Varying each channel between these extremes allows a screen to produce a very large range of colors, though no screen can reproduce every color that the human eye can perceive.
+
+Screens are built around three primaries because human vision uses three types of cone cells. Each primary stimulates the cones in a different balance, and the combination produces a color that matches a natural color in the brain's response. A screen does not need to reproduce the exact wavelengths of a natural scene to look right.
+
+The range of colors a display can show is called its color gamut. Different display technologies achieve different gamuts, and the primaries are chosen to give as wide a range as possible within practical limits.
+
+Image files usually store color values as numbers for each channel. Common formats store red, green and blue values with 8 bits each, giving 256 levels per channel and more than 16 million combinations in total.

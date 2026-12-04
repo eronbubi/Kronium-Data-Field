@@ -1,0 +1,11 @@
+Binary Search Trees
+
+A binary search tree is a data structure in which each node has at most two children, and the values follow an ordering rule. Every value in the left subtree of a node is smaller than the node's value, and every value in the right subtree is larger. Because of this rule, a search can skip about half of the remaining nodes at each step.
+
+To search for a value, the program starts at the root and compares the value with the current node. If the value matches, the search ends. If the value is smaller, the search moves to the left child, and if it is larger, the search moves to the right child. The search continues until it finds the value or reaches an empty position.
+
+Insertion follows the same path that a search would take and places the new value at the empty position where the search ends. Deletion is more involved, because a node with two children must be replaced by its in order successor or predecessor so that the ordering rule still holds.
+
+The speed of these operations depends on the shape of the tree. When the tree is balanced, its height grows with the logarithm of the number of nodes, and searches are fast. If values are inserted in sorted order, however, the tree can degenerate into a chain that behaves like a linked list.
+
+To avoid this problem, many libraries use self balancing variants such as AVL trees and red black trees. These structures perform rotations after insertions and deletions to keep the height small. Balanced trees of this kind are often used to implement sorted maps and sets in standard libraries.

@@ -1,0 +1,11 @@
+Optical amplifiers and erbium doping
+
+Optical amplifiers boost a light signal directly, without first converting it into an electrical form. In long-distance fiber networks, this capability saves cost and avoids the delays of electronic repeaters.
+
+One widely used amplifier is the erbium-doped fiber amplifier. The core of a standard silica fiber is doped with erbium ions. When pump light at a suitable wavelength enters the fiber, it raises the erbium ions into an excited state. A weak signal at around 1550 nanometers passing through the fiber then triggers stimulated emission, and the signal grows.
+
+This amplifier works in the same basic way as a laser gain medium. The essential ingredient is population inversion, created here by the pump. The fiber itself acts as both the gain medium and the waveguide, which keeps the signal confined.
+
+The 1550 nanometer region is valuable because silica fiber loses relatively little light there. Erbium amplifiers therefore fit well with the wavelengths used for long-distance transmission.
+
+Amplifiers can be spaced along a route at regular intervals, allowing signals to travel many thousands of kilometers before conversion is needed.

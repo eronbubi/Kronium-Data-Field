@@ -1,0 +1,11 @@
+What are vectors
+
+A vector is a quantity that has both a size, called its magnitude, and a direction. Many physical quantities are vectors, such as velocity, force and displacement. A quantity with only a size and no direction, such as temperature or mass, is called a scalar.
+
+In a coordinate plane, a vector can be written as a pair of numbers, such as (3, 4). These numbers describe the horizontal and vertical components of the vector, meaning how far the vector moves in each direction. The vector (3, 4) moves 3 units to the right and 4 units up.
+
+The magnitude of a vector is found with the Pythagorean theorem. For (3, 4), the magnitude equals the square root of 9 plus 16, which is 5. This is the same as the distance formula applied from the origin to the point (3, 4).
+
+Vectors can be added by adding their components. Adding (3, 4) and (1, negative 2) gives (4, 2). Geometrically, this corresponds to placing the vectors head to tail and drawing the resultant from start to finish. Multiplying a vector by a scalar stretches or shrinks it, and reverses its direction if the scalar is negative.
+
+Vectors are used in physics to combine forces, in navigation to describe headings and speeds, and in computer graphics to position and move objects on screen.

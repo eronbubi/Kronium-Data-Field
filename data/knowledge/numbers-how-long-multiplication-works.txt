@@ -1,0 +1,13 @@
+How long multiplication works
+
+Long multiplication is a method for multiplying large numbers by breaking the problem into smaller, simpler steps. It relies on the distributive property, which says that a number times a sum equals the sum of the products. Instead of multiplying two big numbers all at once, the method multiplies one number by each digit of the other and then adds the results.
+
+Consider 23 times 14. Start with the ones digit of 14, which is 4. Multiply 23 by 4 to get 92. Next, multiply 23 by the tens digit, 1, but shift the result one place to the left because that digit is worth ten. This gives 230. Adding the two partial products, 92 and 230, gives 322, which is the answer.
+
+The same idea works for any size of number. Each digit of the second number produces a partial product, and each partial product is shifted left by the place value of its digit. The partial products are then added column by column, carrying values when a column sums to ten or more.
+
+The method is a direct use of place value. Shifting a number one place to the left multiplies it by 10, which is why the tens digit's partial product is written one column further left.
+
+Another approach is the grid method, which draws a table with one row for each digit of one number and one column for each digit of the other. Each cell holds the product of its row and column digits, and the cells are added along diagonals. Both methods give the same answer because they rely on the same rules of multiplication.
+
+Knowing long multiplication also helps with estimation. Rounding 23 to 20 and 14 to 10 gives 200 as a quick check, and the exact answer of 322 should be close to that estimate.

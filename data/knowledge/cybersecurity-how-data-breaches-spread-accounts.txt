@@ -1,0 +1,11 @@
+How Data Breaches Spread to Other Accounts
+
+A data breach happens when information held by an organization is accessed or disclosed without permission. Breached data often includes email addresses, usernames, and password records. Even when passwords are stored in hashed form, some services leave weaker data exposed, and the stolen material can later be used against other services.
+
+The main risk after a breach is credential reuse. Many people use the same password, or small variations of it, on several websites. If an attacker obtains a list of email and password pairs from one service, they can automate login attempts against many other services. This technique is commonly called credential stuffing. Because the attempts are automated, it can affect large numbers of accounts quickly.
+
+Breaches can also enable more targeted attacks. Leaked details such as phone numbers, dates of birth, or employer names help attackers write convincing phishing messages or answer security questions. Information that seems harmless on its own can become useful when combined with other leaked data.
+
+Several practical steps reduce this risk. A unique password for each account prevents one breach from opening others. Multi-factor authentication blocks many logins that rely only on a stolen password. Breach notification services and password managers that flag reused or exposed passwords can alert users when action is needed.
+
+When an organization announces a breach, the appropriate response is usually to change the password on the affected account, change it anywhere else it was used, and enable an additional verification method.

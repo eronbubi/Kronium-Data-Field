@@ -1,0 +1,9 @@
+How Fax Machines Scan Pages
+
+A fax machine turns a printed page into a signal that can be sent over a telephone line and printed again at the other end. The process depends on scanning the page in a fixed order and representing each small area of the page as data. A sensor moves across the page, and a light shines on the paper. The amount of light reflected from each point depends on whether it is dark ink or light paper.
+
+The page is divided into a grid of tiny points, with each horizontal line containing a fixed number of them. The scanner reads the lines one at a time, from top to bottom. For each point, the machine decides whether it is black or white, which gives a simple sequence of ones and zeros. Because most pages are mostly white, the data can be compressed by describing long runs of white points in a short form.
+
+The sending machine transmits the data using a modem, which converts digital information into tones that travel over an analog line. The receiving machine demodulates the tones, decompresses the data, and uses a printhead to mark each point on paper in the same order.
+
+Fax machines also exchange a short handshake at the start of each transmission. The two machines agree on resolution, speed, and compression so that both can understand the data.

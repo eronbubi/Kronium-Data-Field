@@ -1,0 +1,7 @@
+The transformer is a neural network architecture introduced in a 2017 paper titled Attention Is All You Need.
+The paper was written by a team of researchers at Google.
+Transformers rely on a mechanism called self-attention, which lets each position in a sequence weigh the relevance of every other position.
+Unlike recurrent networks, transformers can process all positions of a sequence in parallel during training.
+The original transformer was evaluated on machine translation tasks.
+Transformers became the foundation of most large language models.
+The same architecture has also been adapted for image, audio and protein-structure models.

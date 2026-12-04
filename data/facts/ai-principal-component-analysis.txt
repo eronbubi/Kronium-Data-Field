@@ -1,0 +1,6 @@
+Principal component analysis is a method for reducing the number of variables in a dataset while keeping as much of its variation as possible.
+Karl Pearson introduced the method in 1901.
+The principal components are new directions, each perpendicular to the others, ordered by how much of the data's variance they capture.
+Principal component analysis is an unsupervised method that can be computed from the eigenvectors of the data's covariance matrix.
+The method is often used to visualize high-dimensional data in two or three dimensions.
+Because the method is sensitive to the scale of the variables, the data is usually standardized first.

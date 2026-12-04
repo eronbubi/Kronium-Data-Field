@@ -1,0 +1,11 @@
+How Cable Internet Works
+
+Cable internet uses the wiring that was originally built to carry television channels. Those cables are made of a copper conductor surrounded by insulation and a metal shield, which together form a coaxial cable. Because the shield blocks much outside interference, the cable can carry high frequencies with fair reliability.
+
+To carry data, cable operators divide the available frequencies into channels. Some channels carry signals from the network toward homes, which is the downstream direction, and others carry signals from homes back toward the network, which is the upstream direction. Downstream channels are usually wider, so most cable plans offer faster downloads than uploads.
+
+The cable network is organized as a tree. Fiber-optic lines run from the operator's facilities to neighborhood hubs, and coaxial cable branches from there to individual homes. Amplifiers along the way keep the signals strong. Because many homes share the same branch, the capacity is divided among the users who are online at a given moment.
+
+In the home, a cable modem connects to the coaxial line and communicates with the operator's equipment using the DOCSIS standard. The modem handles the negotiation of frequencies and the timing of transmissions. It then passes data to a router, which shares the connection with the devices in the house.
+
+Cable internet and television can share the same wiring because they use different frequency ranges. The arrangement is efficient, but it means that the speed experienced in one home depends on how heavily the local branch is being used.

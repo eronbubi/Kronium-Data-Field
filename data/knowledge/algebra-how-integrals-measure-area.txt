@@ -1,0 +1,11 @@
+How integrals measure area
+
+An integral is a tool from calculus that adds up infinitely many tiny quantities to find a total. The most familiar use is finding the area between a curve and the horizontal axis. If a function is positive over an interval, the definite integral of that function over the interval equals the area under the curve between those two points.
+
+The idea starts with approximation. The interval is split into many thin vertical strips, and each strip is approximated by a rectangle. Adding the areas of the rectangles gives an estimate. As the strips become thinner and more numerous, the estimate approaches a single value, which is the integral.
+
+A simple example is the function y equals x between 0 and 2. The region under this line is a triangle with base 2 and height 2, so its area is one half times 2 times 2, which equals 2. The integral gives the same answer, because the antiderivative of x is x squared over 2, and evaluating it from 0 to 2 gives 2.
+
+The fundamental theorem of calculus links integrals and derivatives. It states that differentiating an integral with respect to its upper limit returns the original function, and that the definite integral can be computed by subtracting the antiderivative evaluated at the two endpoints.
+
+Integrals are used to calculate distances from velocity, volumes of irregular solids, and total quantities such as the amount of water that flows through a pipe over time.

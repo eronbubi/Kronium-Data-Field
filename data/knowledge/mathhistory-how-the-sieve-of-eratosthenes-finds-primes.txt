@@ -1,0 +1,11 @@
+How the Sieve of Eratosthenes finds primes
+
+The Sieve of Eratosthenes is a simple method for listing all prime numbers up to a chosen limit. It is attributed to the Greek scholar Eratosthenes of Cyrene, who lived in the third century BCE.
+
+The method starts with a list of all whole numbers from two up to the limit. The first number, two, is prime. Every multiple of two greater than two is crossed out, because it has two as a divisor and cannot be prime. The next number that is not crossed out, which is three, is prime. All multiples of three are then crossed out.
+
+The procedure continues in this way. Each time a new prime is found, its multiples are crossed out. Numbers that remain uncrossed when the process ends are the primes up to the limit.
+
+The method works because every composite number has a prime factor no greater than its square root. This means that crossing out multiples of primes up to the square root of the limit is enough to remove every composite number.
+
+The sieve is still used in computing and teaching, and variants of it are among the fastest ways to generate large lists of primes.

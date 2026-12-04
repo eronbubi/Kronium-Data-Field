@@ -1,0 +1,13 @@
+How modular arithmetic works
+
+Modular arithmetic is a way of doing arithmetic with remainders. Instead of asking what a number is, it asks what remainder the number leaves when divided by a fixed value called the modulus. The expression a mod n gives the remainder when a is divided by n.
+
+A clock is the most familiar example. A 12-hour clock works modulo 12. If it is 3 o'clock and 15 hours pass, the time is not 18 o'clock on the dial. Instead, 3 plus 15 equals 18, and 18 mod 12 equals 6, so the clock shows 6 o'clock. The hours wrap around after reaching 12.
+
+Two numbers that leave the same remainder when divided by n are called congruent modulo n. For example, 17 and 5 are congruent modulo 6, because both leave a remainder of 5 when divided by 6. This is written as 17 is congruent to 5 modulo 6.
+
+Addition and multiplication behave well under this rule. If two numbers are congruent to each other modulo n, then their sums and products are also congruent. This makes it possible to simplify large calculations by reducing intermediate results at each step.
+
+Modular arithmetic has many practical uses. Check digits on credit cards and book identifiers use remainders to catch typing mistakes. Computer programs use it to wrap around array indices, and cryptographic systems such as RSA rely on modular exponentiation, where very large powers are calculated with remainders to keep the numbers small.
+
+Divisibility can also be described in this language. A number is divisible by 3 exactly when its remainder modulo 3 is 0, which is why the rule based on the sum of digits works, since each power of 10 leaves a remainder of 1 when divided by 3.

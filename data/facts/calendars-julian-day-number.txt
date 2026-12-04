@@ -1,0 +1,7 @@
+Julian day number counts the days elapsed since noon on January 1, 4713 BCE in the proleptic Julian calendar.
+Astronomers use Julian day numbers so that they can subtract dates without worrying about month lengths.
+The system was proposed by Joseph Scaliger in 1583 and is named after his father, Julius Caesar Scaliger.
+Julian day numbers should not be confused with the Julian calendar, which is a separate system.
+Julian dates are often written with a decimal fraction to show the time of day.
+The modified Julian date subtracts 2400000.5 from the Julian date to produce smaller numbers.
+Julian day numbers are used in computing and astronomy to convert between calendar dates quickly.

@@ -1,0 +1,9 @@
+Hardware Security Key Facts
+
+A hardware security key is a small physical device, often shaped like a USB stick, that proves a user's identity during login.
+Many hardware security keys follow the FIDO2 and WebAuthn standards, which are supported by major websites and browsers.
+A security key requires a physical action such as a touch, which makes remote misuse of a stolen password much harder.
+Because the key checks the website it is talking to, it does not respond to a copy of a login page on a different address.
+Owners commonly register two keys, with one kept as a backup in a secure place, to avoid lockout if the main key is lost.
+Security keys do not depend on phone networks, so they are not affected by SIM swapping.
+Some keys also connect over near-field communication or Bluetooth for use with phones.

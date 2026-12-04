@@ -1,0 +1,13 @@
+How the Euclidean algorithm works
+
+The greatest common divisor of two whole numbers is the largest whole number that divides both of them evenly. For example, the greatest common divisor of 48 and 18 is 6. The Euclidean algorithm is a method for finding this value quickly, and it has been used for more than two thousand years. It appears in Euclid's Elements.
+
+The method repeatedly applies division with remainder. Divide the larger number by the smaller number and keep the remainder. Then replace the larger number with the smaller number, and replace the smaller number with the remainder. Repeat this until the remainder is zero. The last nonzero remainder is the greatest common divisor.
+
+For 48 and 18, dividing 48 by 18 leaves a remainder of 12. Dividing 18 by 12 leaves a remainder of 6. Dividing 12 by 6 leaves a remainder of 0. The last nonzero remainder is 6, so the greatest common divisor is 6.
+
+The method works because of a simple fact: any number that divides both 48 and 18 also divides their remainder when one is divided by the other. Therefore the set of common divisors does not change when the numbers are replaced in this way, and the process ends when the numbers become a multiple of the remainder.
+
+The algorithm is fast even for very large numbers. The number of steps grows only logarithmically with the size of the inputs, so it can handle numbers with hundreds of digits in a short time.
+
+Once the greatest common divisor is known, the least common multiple of two numbers can be found by dividing their product by the greatest common divisor. For 48 and 18, the least common multiple is 48 times 18 divided by 6, which equals 144. This is useful for adding fractions with different denominators.

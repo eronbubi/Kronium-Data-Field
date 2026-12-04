@@ -1,0 +1,11 @@
+How Packet Switching Works
+
+Packet switching is the method that most modern computer networks use to move data. Instead of setting aside a dedicated line for the entire conversation, the sending computer divides its data into small pieces called packets. Each packet is sent independently across the network, and the pieces are reassembled at the destination.
+
+Each packet carries a header that contains the source address, the destination address and a sequence number or similar information. Routers read this header to decide where to send the packet next. Because the route is decided separately for each packet, the network does not need to reserve capacity for one conversation. Capacity is shared, and many conversations can use the same link at the same time.
+
+This approach was developed in the early 1960s by researchers including Paul Baran, Donald Davies and Leonard Kleinrock. Before it, many telephone networks used circuit switching, which reserved a complete path for the length of each call. Circuit switching works well for steady voice traffic but wastes capacity when a connection is idle, such as during a pause in a conversation.
+
+Packet switching has trade-offs. When many packets arrive at once, a router may hold them in a queue, which adds delay. If the queue fills, packets can be dropped. Protocols such as TCP detect missing packets and request them again, so the data still arrives correctly even when some packets are lost along the way.
+
+The destination computer collects the packets, places them in their correct order and checks that the data is complete. This combination of simple routers and smarter endpoints is one reason the internet has been able to grow and adapt to new uses.

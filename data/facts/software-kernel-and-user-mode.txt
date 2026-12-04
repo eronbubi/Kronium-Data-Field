@@ -1,0 +1,10 @@
+Kernel and User Mode
+
+Modern processors support at least two privilege levels, and operating systems use them to separate the kernel from ordinary programs.
+The kernel runs in privileged mode, where it can access all hardware and all memory.
+User programs run in unprivileged mode, where certain instructions and memory regions are off limits.
+When a user program needs a service such as reading a file, it makes a system call that transfers control to the kernel.
+The processor checks the privilege level during such transitions, which prevents ordinary programs from directly controlling hardware.
+A fault in a user program usually terminates only that program, while a serious fault in the kernel can crash the whole machine.
+Device drivers may run in the kernel, which gives them fast access to hardware but also makes driver bugs especially dangerous.
+Some systems move drivers and other services into user mode to improve isolation and make failures easier to recover from.

@@ -1,0 +1,10 @@
+ACID Transactions
+
+ACID stands for atomicity, consistency, isolation, and durability.
+Atomicity means that all operations in a transaction take effect together or none of them take effect.
+Consistency means that a transaction moves the database from one valid state to another valid state.
+Isolation means that concurrent transactions behave as if they ran one after another, at least at the chosen isolation level.
+Durability means that once a transaction commits, its changes survive a system crash.
+Many databases use a write ahead log so that committed changes can be recovered after a failure.
+Isolation levels such as read committed and serializable trade strictness against performance.
+Relational databases such as PostgreSQL, MySQL with the InnoDB engine, and SQL Server support ACID transactions.

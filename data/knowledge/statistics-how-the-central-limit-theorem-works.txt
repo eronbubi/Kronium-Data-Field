@@ -1,0 +1,11 @@
+How the Central Limit Theorem Works
+
+The central limit theorem describes what happens when many independent sample averages are combined. If you take repeated random samples of the same size from a population, the distribution of their means tends toward a normal, bell-shaped curve. This is true even when the original population is far from normal.
+
+Consider rolling a single fair die. Every face from 1 to 6 is equally likely, so the distribution is flat rather than bell-shaped. But if you roll five dice and record the average each time, the averages cluster around 3.5, and a histogram of many such averages looks increasingly like a bell curve.
+
+The theorem also says that the mean of the sample means equals the population mean. The spread of the sample means is smaller than the spread of the original data. Specifically, the standard deviation of the sample means, called the standard error, equals the population standard deviation divided by the square root of the sample size. Larger samples produce narrower distributions of averages.
+
+This result is powerful because it lets statisticians use the normal distribution to measure uncertainty about averages, even without knowing the exact shape of the original data. Many common methods, such as confidence intervals and many hypothesis tests, depend on this idea.
+
+The theorem works best with reasonably large samples and independent observations. Very skewed populations or heavy-tailed populations may need larger samples before the approximation becomes accurate. The rule of thumb that a sample size of about 30 is enough is only a rough guide and not a universal guarantee.

@@ -1,0 +1,11 @@
+How Firewalls Filter Network Traffic
+
+A firewall is a security tool that controls which network traffic is allowed to enter or leave a device or network. It works by examining each packet of data against a set of rules and then permitting or blocking it. Firewalls can be hardware appliances, features built into a router, or software running on a computer or phone.
+
+The simplest firewalls make decisions based on packet headers. They look at the source and destination addresses, the port numbers, and the protocol in use. A rule might allow web traffic on the standard secure port while blocking connections to other services that are not needed. This approach is fast and easy to configure, but it cannot see what a connection is actually doing.
+
+More advanced firewalls track the state of connections. They remember which connections were started from inside the network and allow only the replies that belong to them. Unsolicited incoming connections are usually refused, which is why a home router can protect devices that are not directly exposed to the internet.
+
+Some firewalls also inspect application-level content and apply rules to specific programs or services. These features can detect certain types of misuse, but they require more processing and careful configuration.
+
+A firewall is most useful when its default policy is to deny traffic that is not explicitly allowed. It does not protect against threats that arrive through allowed channels, such as a malicious email attachment opened by a user, so it works best together with updates, strong authentication, and safe browsing habits.

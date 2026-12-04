@@ -1,0 +1,11 @@
+How exponential growth works
+
+Exponential growth happens when a quantity increases by a fixed percentage of its current value over each equal time period. Unlike linear growth, which adds the same amount each period, exponential growth adds more and more as the quantity becomes larger. It is modelled by a function of the form a times b to the power of x, where a is the starting amount and b is the growth factor per period.
+
+A geometric sequence is a simple discrete example. Starting at 2 and multiplying by 3 each step gives 2, 6, 18, 54 and so on. The nth term equals the first term times the common ratio raised to the power of n minus 1. Each step triples the previous value, so the numbers grow very quickly.
+
+Exponential growth has an important property: the doubling time stays constant. If a quantity doubles every 3 years, it becomes 4 times as large after 6 years and 8 times as large after 9 years. Dividing the time needed to double into a total time gives the number of doublings, which is the exponent in the model.
+
+The same mathematics describes exponential decay, where a quantity shrinks by a fixed fraction each period. Radioactive decay and the cooling of a warm object in a room both follow this pattern, with the growth factor being less than 1.
+
+Exponential functions are inverted by logarithms. If the value of a quantity is known, the logarithm of that value gives the time required to reach it. This is why logarithms are used to solve problems involving compound interest, population models and the Richter scale for earthquakes.

@@ -1,0 +1,11 @@
+How Euclid proved there are infinitely many primes
+
+A prime number is a whole number greater than one whose only divisors are one and itself. The numbers two, three, five, seven and eleven are primes. Euclid asked whether the list of primes eventually ends, and he gave an argument around 300 BCE that shows it does not.
+
+Euclid's proof begins by assuming that there is only a finite list of primes, say p1, p2 and so on up to pn. He then forms a new number by multiplying all of these primes together and adding one.
+
+This new number is either prime itself or it is divisible by some prime. In either case, a prime appears that is not on the original list. If the new number is divisible by some prime from the list, that prime would also divide the difference, which is one. No prime divides one, so that is impossible.
+
+The conclusion is that no finite list can contain all the primes. Euclid's argument is a classic example of proof by contradiction, in which an assumption is shown to lead to an impossible result.
+
+The proof does not give a formula for the next prime. Mathematicians still study how primes are spread among the whole numbers, and many questions about them remain open.

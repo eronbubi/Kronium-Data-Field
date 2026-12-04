@@ -1,0 +1,14 @@
+Internet Protocol Facts
+
+The Internet protocol suite is commonly called TCP/IP.
+IP addresses identify devices on a network so that packets can be routed to them.
+IPv4 addresses are 32 bits long.
+IPv6 addresses are 128 bits long.
+TCP provides reliable, ordered delivery of data between two programs.
+UDP does not guarantee delivery or ordering of packets.
+The Domain Name System translates human-readable domain names into IP addresses.
+HTTP normally uses port 80 and HTTPS normally uses port 443.
+Data sent over the internet is divided into packets that may take different routes to the destination.
+ARPANET switched to TCP/IP on January 1, 1983.
+Tim Berners-Lee proposed the World Wide Web at CERN in 1989.
+Routers forward packets from one network to another based on their destination addresses.

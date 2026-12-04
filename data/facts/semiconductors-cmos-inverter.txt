@@ -1,0 +1,9 @@
+The CMOS inverter
+
+CMOS stands for complementary metal oxide semiconductor.
+A CMOS inverter pairs one NMOS transistor with one PMOS transistor.
+When the input is high, the NMOS transistor turns on and pulls the output low.
+When the input is low, the PMOS transistor turns on and pulls the output high.
+In steady states, one transistor of the pair is off, so little static current flows.
+Most power in CMOS circuits is consumed when signals switch from one state to the other.
+CMOS technology dominates modern microprocessors and memory chips.

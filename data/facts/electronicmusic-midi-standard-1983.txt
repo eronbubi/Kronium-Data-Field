@@ -1,0 +1,9 @@
+The MIDI standard
+
+MIDI stands for Musical Instrument Digital Interface.
+The MIDI 1.0 specification was published in 1983.
+MIDI sends messages that describe notes, not audio signals.
+A standard MIDI connection uses a five-pin DIN connector.
+MIDI messages include note on, note off and control change events.
+MIDI allows instruments from different manufacturers to communicate.
+MIDI data files are very small compared with recorded audio.

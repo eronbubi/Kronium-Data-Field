@@ -1,0 +1,10 @@
+Deadlocks
+
+A deadlock is a situation in which two or more processes wait forever for resources that the others hold.
+Four conditions must hold together for a deadlock to occur: mutual exclusion, hold and wait, no preemption, and circular wait.
+Mutual exclusion means that a resource can be held by only one process at a time.
+Hold and wait means that a process holds at least one resource while it waits to acquire another.
+No preemption means that the system cannot forcibly take a resource away from the process holding it.
+Circular wait means that a chain of processes exists in which each one waits for a resource held by the next.
+A common way to prevent deadlock is to acquire locks in the same global order everywhere in the program.
+Database management systems often detect deadlocks among transactions and resolve them by aborting one of the transactions.

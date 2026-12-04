@@ -1,0 +1,9 @@
+How Robots Sense and Act
+
+Most robots work in a loop of sensing, thinking, and acting. Sensors collect data about the world and about the robot itself. A controller, which is a computer program or electronic circuit, interprets that data and decides what to do next. Actuators, such as electric motors, hydraulic pistons, or pneumatic cylinders, then produce movement or force.
+
+Sensors fall into two broad groups. Exteroceptive sensors observe the environment, using cameras, lidar, sonar, or microphones. Proprioceptive sensors observe the robot's own state, using encoders that measure joint angles, or gyroscopes that measure orientation. A robot combines both kinds of information to estimate where it is and what is around it.
+
+The loop runs continuously. A robot arm may read its joint positions many times per second, compare them with a planned path, and correct small errors before they grow. This feedback control is what allows a robot to move smoothly and to stop accurately at a target point.
+
+Uncertainty is a central challenge. Sensors are noisy, and the real world changes. Engineers therefore use filtering methods that weigh new measurements against predictions, so the robot's estimate stays stable even when a single reading is wrong.

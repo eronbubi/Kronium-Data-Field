@@ -1,0 +1,13 @@
+How chess pieces move
+
+Each chess piece moves in its own way, and the rules for all six types apply on an 8 by 8 board. The king moves one square in any direction. A king may never move into a square where it would be under attack.
+
+The queen is the most flexible piece. It moves any number of empty squares in a straight line, along a rank, file or diagonal. The rook moves any number of empty squares along a rank or file. The bishop moves any number of empty squares diagonally, and it always stays on squares of the same colour.
+
+The knight moves in an L shape, two squares in one direction and then one square at a right angle. It is the only piece that can jump over other pieces.
+
+The pawn moves straight forward one square, or two squares from its starting position, but it captures one square diagonally forward. A pawn that reaches the far side of the board is promoted, usually to a queen, and this is the only way for a player to have more than one queen.
+
+Two special moves exist. Castling lets the king and a rook move together, once per game for each side and under certain conditions. En passant lets a pawn capture a pawn that has just moved two squares past it.
+
+A king under attack is in check. If it cannot escape, the position is checkmate and the game ends. If the player to move has no legal move and is not in check, the game is a stalemate and is drawn.

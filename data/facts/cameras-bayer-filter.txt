@@ -1,0 +1,9 @@
+The Bayer filter
+
+The Bayer filter is a mosaic of tiny color filters placed over the pixels of most digital image sensors.
+It was invented by Bryce Bayer at Eastman Kodak and patented in 1976.
+The pattern repeats a 2 by 2 block containing one red, one blue, and two green filters.
+Green appears twice as often because human vision is most sensitive to green detail.
+Each pixel records only one color, so the missing colors must be calculated from neighbors.
+This calculation is called demosaicing and is performed by the camera processor or by software.
+Sensors that stack color layers vertically, such as the Foveon design, avoid this mosaic approach.

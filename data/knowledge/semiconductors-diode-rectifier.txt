@@ -1,0 +1,11 @@
+The diode as a rectifier
+
+A rectifier converts alternating current, which reverses direction periodically, into direct current, which flows in one direction. The diode is the simplest component that can do this, because it conducts strongly in one direction and very weakly in the other.
+
+In a basic half wave rectifier, a single diode is placed in series with a transformer and a load. During the half cycle when the diode is forward biased, current passes through the load. During the opposite half cycle, the diode blocks the current, so the load sees no current at all.
+
+The output of a half wave rectifier is therefore pulsed rather than smooth. A full wave rectifier uses four diodes in a bridge, or two diodes with a center tapped transformer, so that both halves of the input cycle contribute to the output.
+
+To smooth the pulses further, a capacitor is often placed across the output. The capacitor stores charge when the voltage is high and releases it when the voltage drops, which reduces the ripple.
+
+Diode voltage drop is a practical concern. Silicon diodes typically drop around 0.6 to 0.7 volts when conducting, which reduces the usable output voltage in low voltage supplies. Schottky diodes are sometimes chosen because their drop is lower.

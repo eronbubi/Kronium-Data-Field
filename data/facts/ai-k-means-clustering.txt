@@ -1,0 +1,6 @@
+K-means is a clustering method that partitions data into k groups, where k is chosen before the algorithm runs.
+Each data point is assigned to the nearest cluster center, and each center is then recomputed as the mean of its assigned points.
+The assignment and update steps are repeated until the cluster assignments stop changing.
+The standard iterative procedure is often called Lloyd's algorithm.
+K-means converges to a local solution, and the result can depend on where the initial cluster centers were placed.
+The name k-means was used in a 1967 paper by James MacQueen.

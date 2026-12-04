@@ -1,0 +1,11 @@
+How Cellular Networks Work
+
+A cellular network divides a geographic area into overlapping zones called cells. Each cell is served by a base station, which is the tower or antenna that connects nearby phones to the wider network. Because each base station covers only a limited area, the same radio frequencies can be reused in cells that are far enough apart, which allows the network to serve many users at once.
+
+A phone maintains contact with the network by communicating with the nearest or strongest base station. As the user moves, the phone measures the signal from neighboring stations. When another station becomes a better choice, the network hands the connection over to it, usually without interrupting a call or data session.
+
+The base station connects to the core network of the mobile operator. The core handles tasks such as authenticating the subscriber, routing calls and data, and connecting traffic to the internet or to the public telephone network. Each phone has a subscriber identity stored on a SIM card, which the network uses to verify who is connecting.
+
+Radio access has changed over several generations. Early analog systems carried only voice. Digital systems from the 1990s added text messaging and slow data services, and later generations increased data rates greatly. Newer networks use more advanced antennas and wider frequency bands to support faster speeds and larger numbers of connected devices.
+
+Cellular coverage depends on terrain, buildings and the density of towers. Signals travel less well through thick walls and over long distances in open country, so operators place more base stations in areas with heavy demand.

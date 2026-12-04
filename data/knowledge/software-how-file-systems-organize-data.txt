@@ -1,0 +1,11 @@
+How File Systems Organize Data
+
+A file system is the part of an operating system that turns a raw storage device into named files and folders. A disk is simply a long sequence of numbered blocks. The file system decides which blocks belong to which file and keeps track of the free blocks that remain.
+
+Each file has metadata, which is information about the file rather than its contents. This typically includes the file size, timestamps, owner, permissions, and the locations of the blocks that hold the data. In many designs the metadata is stored in a structure called an inode on Unix like systems, or in a file record on Windows.
+
+Folders are implemented as special files that contain a list of names and the metadata locations of the entries they hold. A path such as a folder name followed by a file name is resolved by reading each folder in turn until the final entry is found.
+
+Data blocks may be allocated in several ways. Some systems store a file in one contiguous run of blocks, which is fast to read but makes growing a file difficult. Others use linked chains of blocks or index blocks that list where the pieces are, which allows files to grow and to be scattered across the disk.
+
+Many modern file systems use a journal. Before changing the structures on disk, the system writes a description of the intended change to a log. If power is lost in the middle of an update, the system can replay or discard the logged change at startup, which keeps the file system consistent without a full scan of the disk.

@@ -1,0 +1,9 @@
+The Rise of High-Level Languages
+
+High-level programming languages emerged in the 1950s to make software easier to write, read and maintain. Instead of describing every step in terms of processor registers and memory addresses, a high-level language lets a programmer express calculations and logic in a form closer to ordinary notation or mathematics.
+
+FORTRAN, developed for scientific and engineering work, is often cited as one of the first widely used examples. It allowed scientists to write formulas in a manner resembling mathematical expressions. COBOL, introduced for business data processing, pursued readability in a different way, using longer words and sentences that were intended to be understood by people outside the programming profession.
+
+Around the same time, researchers worked on languages for symbolic processing and for describing algorithms precisely. Lisp and ALGOL were influential in this area. Lisp emphasized lists and recursive functions, while ALGOL introduced block structure and a formal way of describing syntax. Many ideas first explored in these languages reappeared in later designs.
+
+The arrival of high-level languages did not remove the need for careful engineering. It did, however, let programmers think about problems at a higher level and reuse concepts across different machines. This change helped create the large and varied software ecosystem that exists today.

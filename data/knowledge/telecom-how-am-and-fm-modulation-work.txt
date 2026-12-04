@@ -1,0 +1,9 @@
+How AM and FM Modulation Work
+
+Radio waves on their own are simply a steady carrier wave, and they carry no information. To send sound, a transmitter must change some property of the carrier in step with the audio signal. This process is called modulation, and the two most familiar methods for broadcast radio are amplitude modulation and frequency modulation.
+
+In amplitude modulation, the strength of the carrier is adjusted up and down to follow the audio. The carrier frequency stays constant, while its height, or amplitude, carries the sound. A receiver recovers the audio by detecting the changing strength of the signal. Because electrical interference such as lightning or motors also changes signal strength, AM broadcasts tend to pick up more noise.
+
+In frequency modulation, the carrier keeps a constant strength while its frequency shifts slightly up and down to follow the audio. A receiver can detect these frequency changes and ignore most amplitude variations, which makes FM less sensitive to noise. This is why FM is often preferred for music.
+
+The frequency range that a modulated signal occupies is called its bandwidth. FM signals need a wider bandwidth than AM signals, which is one reason FM is usually broadcast on higher frequencies with more available space. Both methods are still used today, and each one balances range, sound quality, and the amount of spectrum it needs.

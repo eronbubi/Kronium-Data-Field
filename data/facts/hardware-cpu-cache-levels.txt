@@ -1,0 +1,10 @@
+CPU Cache Levels
+
+A CPU cache is a small, fast memory placed close to the processor core to hold frequently used data.
+Modern processors typically have several cache levels, labeled L1, L2, and L3.
+The L1 cache is the smallest and fastest level and is usually built into each core.
+The L2 cache is larger than L1 and somewhat slower, and it is often dedicated to a single core.
+The L3 cache is larger still and is generally shared among the cores of one processor.
+Caches are built from static RAM, which is fast but needs more transistors per bit than dynamic RAM.
+When requested data is found in a cache, it is delivered much faster than when it must come from main memory.
+A cache miss forces the processor to fetch the data from a lower level of the memory hierarchy.

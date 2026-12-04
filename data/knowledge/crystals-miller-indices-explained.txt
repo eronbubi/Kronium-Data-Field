@@ -1,0 +1,11 @@
+Miller Indices Explained
+
+Miller indices are a notation used by crystallographers to describe the orientation of planes and directions within a crystal. A plane is written as three integers inside parentheses, such as (100), (110) or (111). The notation is named after William Hallowes Miller, who introduced it in the 19th century.
+
+To find the Miller indices of a plane, one first identifies where the plane crosses the three crystal axes, measured in units of the unit cell edges. The reciprocals of these intercepts are then taken, cleared of fractions and reduced to the smallest set of integers. A plane parallel to an axis has an intercept of infinity, and its reciprocal is zero.
+
+For example, a plane that cuts the a axis at one unit and is parallel to the b and c axes has the index (100). Planes with higher index numbers are more closely spaced and are usually less important for describing the external shape of a crystal.
+
+Directions use square brackets, so a direction is written as [uvw]. Angle brackets are used for families of equivalent planes or directions that differ only by symmetry, such as the set of cube faces written as {100}.
+
+Miller indices are essential for X-ray diffraction work, because each diffraction peak corresponds to a set of planes with a particular index.

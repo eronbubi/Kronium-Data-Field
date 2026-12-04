@@ -1,0 +1,7 @@
+The Bayer filter pattern
+
+The Bayer filter is a mosaic of color filters placed over the photosites of most digital image sensors.
+It was patented by Bryce Bayer at Eastman Kodak in 1976.
+The pattern repeats red, green and blue filters in a two by two grid.
+Green filters make up half of the grid because human vision is most sensitive to green.
+Each photosite records only one color, so software estimates the other two colors for every pixel.

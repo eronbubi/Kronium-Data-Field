@@ -1,0 +1,11 @@
+What Is Cross-Validation?
+
+Cross-validation is a technique for estimating how well a machine learning model will perform on unseen data. Instead of relying on a single split between training and test data, it repeats the evaluation across several different splits. This gives a more reliable estimate, especially when data is limited.
+
+The most common form is k-fold cross-validation. The dataset is divided into k groups of roughly equal size, called folds. The model is trained k times. Each time, one fold is held out for evaluation and the remaining k minus one folds are used for training. The k scores are then averaged to produce a single performance estimate.
+
+Cross-validation is useful for comparing models and for tuning hyperparameters, which are settings chosen before training, such as the depth of a tree or the strength of a regularization term. Choosing hyperparameters based on the held-out folds helps a practitioner select settings that generalize well.
+
+Some care is needed. The data should be shuffled, and when examples are related in time or grouped by person or location, the splits should respect those structures. Otherwise, information can leak from the training folds into the evaluation fold and make the results look better than they really are.
+
+Cross-validation costs more computation, because the model must be trained several times. For very large datasets, a single validation split is often sufficient.

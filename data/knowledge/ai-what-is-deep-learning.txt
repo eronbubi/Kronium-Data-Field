@@ -1,0 +1,9 @@
+What Is Deep Learning?
+
+Deep learning is a subfield of machine learning that uses neural networks with many layers. The word deep refers to the number of layers through which data passes, not to any depth of understanding. Early neural networks often had only one or two layers of trainable weights, which limited the complexity of patterns they could represent. Modern networks can have dozens or even hundreds of layers.
+
+Each layer learns a representation of its input. In an image recognition network, the first layers tend to respond to simple features such as edges and changes in color. Later layers combine these features into textures, parts and eventually whole objects. Engineers do not program these features by hand; they emerge from training on data.
+
+Several developments made deep learning practical. Large labeled datasets became available, providing enough examples for networks with millions of parameters. Graphics processing units provided the parallel arithmetic needed to train such networks in reasonable time. Improved training techniques, including better activation functions and normalization methods, helped very deep networks train stably.
+
+Deep learning has produced strong results in speech recognition, image classification, machine translation and game playing. It also has limitations. Deep networks usually require large amounts of data and computing power, and their internal workings are often hard to interpret. For these reasons, deep learning is one tool within machine learning rather than a replacement for simpler methods, which may work better on small or structured datasets.

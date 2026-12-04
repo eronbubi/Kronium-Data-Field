@@ -1,0 +1,11 @@
+How Sampling Works
+
+Statistics often needs to describe a large group that is too big or too expensive to measure completely. Instead, a researcher measures a sample, which is a smaller subset of that group, and uses the sample to estimate the true value for the whole group. This group being studied is called the population.
+
+The central goal of sampling is to make the sample representative. A representative sample has roughly the same mix of characteristics as the population. The most reliable way to achieve this is random selection, where each member has a known, non-zero chance of being picked. Random selection protects against the personal choices of the researcher.
+
+Sample size matters a great deal. The uncertainty in a sample mean is measured by the standard error, which equals the standard deviation of the population divided by the square root of the sample size. Because of the square root, you must quadruple the sample size to halve the standard error. This is why very large surveys are needed to achieve small margins of error.
+
+Sampling is not perfect. Two honest samples from the same population will give slightly different answers. This natural variation is called sampling error. It is not a mistake, but it must be reported honestly, often as a margin of error or a confidence interval.
+
+Bias is a different problem from sampling error. Bias occurs when the sampling method systematically favors some members over others, such as surveying only people who answer phone calls. Increasing the sample size does not remove bias, which is why the design of the sample matters as much as its size.

@@ -1,0 +1,11 @@
+How Projectiles Move
+
+A projectile is any object that is launched and then moves only under the influence of gravity, ignoring any ongoing propulsion. A thrown ball, a fired cannonball, and a jumping athlete are all examples. The path a projectile follows can be understood by splitting its motion into two independent parts: horizontal and vertical.
+
+In the horizontal direction, nothing accelerates the object once it is launched. If air resistance is ignored, its horizontal velocity stays constant. In the vertical direction, gravity pulls the object downward with a constant acceleration of about 9.8 meters per second squared near the surface of Earth. The vertical velocity starts at some value, decreases as the object rises, becomes zero at the top of the path, and then increases as it falls.
+
+Combining these two motions produces a curved path shaped like a parabola. The height reached depends on the vertical component of the launch velocity. The total distance traveled, called the range, depends on both components. For a given launch speed on level ground, the range is greatest when the launch angle is 45 degrees.
+
+Because the horizontal and vertical motions are independent, an object dropped from rest and an object launched horizontally from the same height reach the ground at the same moment, provided air resistance is negligible.
+
+In practice, air resistance removes energy and slows the projectile, so real paths are shorter and less symmetrical than the ideal parabola. Spin can also cause curved paths, as seen in soccer free kicks and baseball pitches.

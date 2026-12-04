@@ -1,0 +1,11 @@
+Chip packaging
+
+After a semiconductor die has been fabricated and tested, it must be packaged before it can be used in a circuit board. Packaging protects the fragile silicon from moisture, dust and mechanical stress, and it provides the electrical connections to the outside world.
+
+The die is typically attached to a substrate or lead frame. Very fine wires or small metal bumps connect the pads on the chip to the package pins or contacts. The whole assembly is then sealed in plastic, ceramic or metal.
+
+Package types vary widely. Some have long pins that are inserted through holes in a board, while others have flat contacts that are soldered directly to the surface. Smaller packages allow more compact devices, while larger ones help remove heat.
+
+Heat is an important consideration. A chip that dissipates much power needs a package that conducts heat away efficiently, often through a metal lid or heat spreader. Designers pair the package with heat sinks or fans to keep the junction temperature in its safe range.
+
+Advanced packaging now places several chips side by side on a common base or stacks them vertically. These approaches connect the chips with very short wires, which can improve speed and reduce energy use.

@@ -1,0 +1,9 @@
+Map projections
+
+The Earth is a curved, nearly spherical surface, and a map is flat. Turning a curved surface into a flat sheet always introduces some distortion. Cartographers use map projections, which are mathematical rules for placing points from the globe onto a plane. No projection can preserve every property at once, so each one is designed to keep some features accurate while sacrificing others.
+
+Some projections preserve area, meaning that regions keep their correct relative size. Others preserve shape locally, so small figures look correct, though large regions may be stretched. A few projections try to balance distortion across the whole map, while others focus on preserving distances from one central point or keeping straight lines useful for navigation.
+
+Projections are often grouped by the surface they are imagined to touch. Cylindrical projections wrap a cylinder around the globe, conic projections use a cone, and azimuthal projections place a flat plane against one point. Each family has strengths for different purposes, such as aviation routes, national survey maps, or world wall charts.
+
+Choosing a projection depends on the task. A map of a small region may use a projection that keeps distances accurate in that area, while a world map meant for general viewing may prioritize a familiar appearance. Understanding that every flat map is a compromise helps readers interpret what they see.

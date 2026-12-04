@@ -1,0 +1,11 @@
+How to find the least common multiple with prime factors
+
+The least common multiple of two whole numbers is the smallest positive whole number that both numbers divide into evenly. One reliable way to find it is to break each number into its prime factors and then combine those factors. This method is especially useful when the numbers are too large to list their multiples comfortably.
+
+Take 12 and 18. The prime factorization of 12 is 2 times 2 times 3, which is written 2 squared times 3. The prime factorization of 18 is 2 times 3 squared. To find the least common multiple, take each prime that appears in either factorization, using the largest power that appears for that prime. The prime 2 appears with power 2 in the first number and power 1 in the second, so it contributes 2 squared. The prime 3 appears with power 1 in the first number and power 2 in the second, so it contributes 3 squared.
+
+Multiplying these together gives 4 times 9, which equals 36. The least common multiple of 12 and 18 is therefore 36. Each of the two original numbers divides evenly into 36, and no smaller positive number does.
+
+The same procedure works with more than two numbers. For 4, 6 and 10, the prime factorizations are 2 squared, 2 times 3 and 2 times 5. Taking the largest power of each prime gives 2 squared times 3 times 5, which equals 60.
+
+This method connects to the greatest common divisor. For any two numbers, multiplying them and dividing by their greatest common divisor gives their least common multiple. The prime factor method and the Euclidean algorithm therefore give the same answer by different routes.

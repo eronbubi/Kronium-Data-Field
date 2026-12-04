@@ -1,0 +1,11 @@
+What Is Variance
+
+Variance is a number that measures how far the values in a data set typically lie from their mean. It is one of the most common ways to describe spread. A data set with values close to the mean has a small variance, while a data set with widely scattered values has a large variance.
+
+To calculate the variance, a statistician first finds the mean of the data. Next, each value's distance from the mean is calculated, and that distance is squared so that positive and negative differences do not cancel out. The squared distances are then averaged. For a full population this average divides by the number of values, while for a sample many statisticians divide by one less than the number of values to correct for bias.
+
+Consider the values 1, 2, 3, 4 and 5. Their mean is 3. The squared distances from 3 are 4, 1, 0, 1 and 4, which sum to 10. Dividing by 5 gives a population variance of 2. Dividing by 4 gives a sample variance of 2.5.
+
+Variance has a drawback. Because the differences are squared, the result is measured in squared units, such as square centimeters rather than centimeters. For this reason, the square root of the variance, called the standard deviation, is often reported because it uses the same units as the original data.
+
+Variance is also important in many advanced methods. Analysts use it to compare sources of variation and to combine the spread of independent quantities. Variances of independent random variables add together, which is a key property used in the theory of errors and in statistical modeling.

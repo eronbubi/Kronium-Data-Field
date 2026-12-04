@@ -1,0 +1,11 @@
+How SSH Secures Remote Login
+
+Logging in to a computer across a network once meant sending a username and password as plain text. Anyone who could observe the traffic could read them. Secure Shell, usually called SSH, was designed to prevent this by encrypting the entire session from the first moment of connection.
+
+When a user connects, the client and the server first agree on the algorithms they will use. They then perform a key exchange that creates a shared secret, and that secret is used to encrypt everything that follows. The key exchange is designed so that an observer who records the traffic cannot derive the key from what was sent.
+
+The server proves its identity with a host key. On the first connection, the client shows a fingerprint of that key and asks the user to confirm it. The client stores the fingerprint, and on later connections it checks that the server still presents the same key. If the key changes unexpectedly, the client warns the user, which helps detect impersonation.
+
+The user can then authenticate in one of several ways. A password can be typed, but cryptographic keys are often preferred. A key pair consists of a private key kept on the user's computer and a public key placed on the server. The server asks the client to prove it holds the private key, without the private key ever being sent.
+
+Once authenticated, the user receives a shell or runs a command in an encrypted channel. SSH can also carry file transfers and forward network connections through the same protected link, which is why it has become a standard tool for managing servers.

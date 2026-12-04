@@ -1,0 +1,9 @@
+The First Compilers and Their Challenges
+
+A compiler translates a program written in a high-level language into machine code that a processor can run. The earliest compilers were built in the 1950s, when computers had very limited memory and processing power. Writing one was a major engineering task, and it required careful planning of every stage of translation.
+
+A typical compiler reads the source text, breaks it into meaningful tokens, checks that the structure follows the language's grammar, and then generates instructions. Each step introduces its own difficulties. Parsing rules must be precise, and the code generator must map high-level constructs onto the instructions of a particular machine.
+
+Optimization presented another challenge. Early compiled programs had to compete with careful hand-written assembly code, so compiler writers worked hard to produce efficient output. Choices about how to use registers and how to arrange loops could greatly affect speed, and these problems remain central to compiler design.
+
+Over the decades, compiler technology became more modular and sophisticated. Techniques developed in the early years, including formal descriptions of grammar, became standard tools. Today's compilers build on this foundation, performing many automated checks and transformations before a program ever runs.

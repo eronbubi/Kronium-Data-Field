@@ -1,0 +1,10 @@
+Core functions of an operating system
+
+An operating system manages the hardware of a computer and provides services to programs.
+It decides which program gets to use the processor and for how long.
+It allocates memory so that several programs can run at the same time.
+It controls access to storage devices through a file system.
+It handles input and output by coordinating with drivers for keyboards, displays and network cards.
+It enforces permissions so that one user cannot freely read another user's private files.
+It provides a user interface, either a command line or a graphical desktop.
+It offers system calls that let applications request services in a controlled way.

@@ -1,0 +1,11 @@
+How Software Updates Fix Security Flaws
+
+Software is written by people, and large programs almost always contain some mistakes. A security vulnerability is a mistake that, if discovered and misused, could let someone gain access they should not have, read private information, or disrupt a system. Security updates, often called patches, are changes that correct these mistakes once they become known.
+
+When a vulnerability is found, the vendor usually develops a fix, tests it, and publishes it. In many cases the flaw is disclosed only after a patch is available, so that users have a way to protect themselves. The period between public knowledge of a flaw and widespread installation of its fix is a window of risk, and it is the reason prompt updating matters.
+
+Patches work in several ways. Some correct a faulty check in the code, some close an unnecessary feature, and some change how data is handled in memory. Many updates bundle several fixes at once, which is why an update can be large even when the visible changes are small.
+
+Updates do not solve every problem. A device that is no longer supported will not receive new patches, and any flaw discovered after support ends will remain open. Users should also check that updates come from the official manufacturer or built-in update service, since fake update prompts are a common malware technique.
+
+Keeping software current works best together with other habits such as strong passwords, multi-factor authentication, and regular backups.

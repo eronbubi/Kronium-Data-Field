@@ -1,0 +1,11 @@
+What Is an API
+
+API stands for application programming interface. It is a defined set of rules that lets one piece of software request services or data from another. An API describes which operations are available, what inputs each operation expects, and what output it returns. The people who use an API do not need to know how the other software is built internally.
+
+APIs exist at many levels. A library exposes functions and classes that a program can call directly in the same process. An operating system exposes system calls that programs use to read files or create threads. Web services expose endpoints over a network, and clients send requests to them using a protocol such as HTTP.
+
+A good API hides complexity and offers a clear, stable contract. Changing the internal implementation should not force users to change their code. This is why API designers usually document their interfaces carefully and avoid breaking changes whenever they can. When a change is unavoidable, versioning schemes let old and new interfaces coexist for a time.
+
+Web APIs often exchange data in JSON or XML. A request names an operation, usually through a URL and a method, and supplies any parameters. The server validates the request, performs the work, and sends back a response with a status code and a body. Authentication tokens or keys are commonly included to show who is making the request.
+
+APIs make software reusable and allow different systems to cooperate. A map service, a payment processor, or a weather feed can be added to an application by calling its API rather than building that capability from scratch.

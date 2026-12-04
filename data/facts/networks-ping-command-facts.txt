@@ -1,0 +1,9 @@
+The Ping Command
+
+Ping is a network tool that sends a small test message to a device and measures how long the reply takes.
+Ping uses the Internet Control Message Protocol, which carries diagnostic and error messages between network devices.
+The name ping was chosen to echo the sound of sonar, which detects objects by timing the return of a sound pulse.
+Ping reports round-trip time in milliseconds, which shows the delay between sending a request and receiving the reply.
+If a reply never arrives, ping reports a lost packet, which can point to a failed link or a blocked connection.
+Many firewalls and servers are configured to ignore ping requests, so a lack of reply does not always mean a device is offline.
+Ping is commonly available on Windows, macOS and Linux, and each system offers slightly different options.

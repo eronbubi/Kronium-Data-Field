@@ -1,0 +1,10 @@
+Anscombe's Quartet
+
+Anscombe's quartet is a set of four small data sets published by the statistician Francis Anscombe in 1973.
+All four data sets have nearly identical means, variances and correlation coefficients.
+The shared correlation is about 0.816 for each set, and the fitted straight line is almost the same for all four.
+When plotted on a graph, however, the four data sets look completely different from one another.
+One set shows a clear linear pattern, one curves smoothly, and one is pulled sharply by a single outlying point.
+The quartet shows that summary numbers alone can hide important features of the data.
+Anscombe designed the example to persuade people to plot their data before relying on statistics.
+Each of the four sets contains eleven points, which keeps the example small enough to check by hand.

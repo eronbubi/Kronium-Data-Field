@@ -1,0 +1,9 @@
+What Is Machine Learning?
+
+Machine learning is a branch of artificial intelligence in which a computer system learns patterns from data instead of following rules that a programmer wrote out by hand. Traditional software is built around explicit instructions. A machine learning system is given examples, and an algorithm adjusts an internal model so that it performs a task well on those examples and, ideally, on new data it has not seen before.
+
+There are three broad categories. In supervised learning, every training example comes with a correct label, and the model learns to predict the label from the input. Spam filtering and house price prediction are common examples. In unsupervised learning, the data has no labels, and the algorithm searches for structure such as groups of similar items. In reinforcement learning, an agent takes actions in an environment, receives rewards or penalties, and learns a strategy that maximizes its total reward over time.
+
+The central question in any machine learning project is generalization. A model is only useful if it performs well on data it did not see during training. To check this, practitioners usually split their data into a training set, which the model learns from, and a test set, which is held back and used only for evaluation.
+
+Machine learning relies on a few shared ingredients: data, a model with adjustable parameters, a measure of error, and an optimization method such as gradient descent. Many modern systems, including neural networks, are built from these same components.

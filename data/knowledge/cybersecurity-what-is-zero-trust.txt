@@ -1,0 +1,11 @@
+What Is Zero Trust Security
+
+Zero trust is a security approach built on the idea that no user, device, or network location should be trusted automatically. Older designs often assumed that anything inside a corporate network was safe and focused defenses on the outer boundary. Zero trust rejects that assumption, because attackers who get past a boundary can otherwise move freely inside.
+
+Under this model, every request for access is checked. The system asks who is making the request, what device they are using, whether the device meets security requirements, and whether the requested resource is appropriate for that person. Access is granted for a specific purpose and is limited as much as practical, which connects closely with the principle of least privilege.
+
+Strong authentication is a central part of the approach. Multi-factor methods confirm identity more reliably than passwords alone. Continuous or repeated verification helps detect changes, such as a session that suddenly begins behaving unusually.
+
+Zero trust also requires good visibility. Logging and monitoring show who accessed what and when, which makes unusual activity easier to identify. Network segmentation divides resources into smaller zones so that a compromise in one area does not automatically extend to others.
+
+Adopting zero trust is usually gradual. Organizations begin by identifying their most sensitive data and the people and systems that use it, then add checks and limits step by step. The approach is most often discussed for businesses, but its principles, such as verifying each request and limiting access, also apply to individuals managing personal accounts.

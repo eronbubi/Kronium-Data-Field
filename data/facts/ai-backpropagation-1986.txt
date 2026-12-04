@@ -1,0 +1,7 @@
+Backpropagation is an algorithm for computing the gradient of a loss function with respect to the weights of a neural network.
+The method uses the chain rule of calculus to pass error information backward from the output layer toward the input layer.
+Ideas similar to backpropagation were developed by several researchers in the 1960s and 1970s.
+A 1986 paper by David Rumelhart, Geoffrey Hinton and Ronald Williams showed that backpropagation could train multi-layer networks effectively.
+That paper was published in the journal Nature.
+Backpropagation makes it practical to train networks with hidden layers, which single-layer perceptrons cannot do.
+Modern deep learning frameworks compute these gradients automatically, a process often called automatic differentiation.

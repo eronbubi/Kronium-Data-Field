@@ -1,0 +1,11 @@
+How Intrusion Detection Systems Work
+
+An intrusion detection system, usually called an IDS, is a tool that monitors computer systems or network traffic and raises an alert when activity looks suspicious. It does not usually block traffic by itself. Its purpose is to make attacks visible so that responders can investigate and act.
+
+There are two common approaches. Signature-based detection compares observed activity against a database of known patterns, such as specific malicious file contents or network packets associated with a known attack. This approach is accurate for known threats, but it can miss new ones that do not match any stored pattern.
+
+Anomaly-based detection builds a picture of normal behavior and flags activity that departs from it. For example, a server that suddenly sends large amounts of data at an unusual hour may trigger an alert. This approach can catch unfamiliar attacks, but it may also produce false alarms when legitimate behavior changes.
+
+Many systems are placed at key points in a network. A network-based IDS examines traffic passing through a segment, while a host-based IDS watches activity on a single computer, such as file changes, login attempts, and running processes.
+
+Alerts need careful handling. A large number of false positives can overwhelm staff and cause real warnings to be ignored. Good deployments tune rules, group related alerts, and define clear response steps. Logs from intrusion detection are also useful for reconstructing what happened after an incident.

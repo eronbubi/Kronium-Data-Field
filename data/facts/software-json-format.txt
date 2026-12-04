@@ -1,0 +1,10 @@
+JSON Format
+
+JSON stands for JavaScript Object Notation, a text format for storing and exchanging structured data.
+A JSON document is built from objects with string keys, arrays, strings, numbers, booleans, and the null value.
+JSON keys must be enclosed in double quotes, and trailing commas are not allowed in the format.
+The format is documented in the ECMA 404 standard and in RFC 8259 published by the IETF.
+Because JSON is plain text, nearly every modern programming language has libraries to read and write it.
+The standard form of JSON does not allow comments inside a document.
+JSON numbers have no separate integer and floating point types, which can cause precision problems in some languages.
+Many web APIs use JSON as the format for their requests and responses.

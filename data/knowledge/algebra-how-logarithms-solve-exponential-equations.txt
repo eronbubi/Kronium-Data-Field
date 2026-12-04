@@ -1,0 +1,11 @@
+How logarithms solve exponential equations
+
+An exponential equation is one in which the unknown appears in an exponent, such as 2 to the power of x equals 32. Many such equations cannot be solved by simple algebra alone, because the variable is not in the base. Logarithms provide the tool needed to bring the exponent down where it can be isolated.
+
+The key fact is that a logarithm undoes an exponential. If a to the power of x equals b, then x equals the logarithm base a of b. The equation 2 to the power of x equals 32 can therefore be solved by taking the logarithm base 2 of both sides, which gives x equals the logarithm base 2 of 32, and since 2 to the power of 5 is 32, x equals 5.
+
+When the base is not convenient, logarithms in any base can be used. Taking the common logarithm base 10 of both sides of 3 to the power of x equals 20 gives x times the logarithm of 3 equals the logarithm of 20. Dividing by the logarithm of 3 gives x equals the logarithm of 20 divided by the logarithm of 3, which is about 2.73.
+
+A simple check confirms the answer. Substituting x equals 2.73 into 3 to the power of x gives a value very close to 20. Calculators display these values to several decimal places, and checking the answer is an important habit.
+
+Exponential equations appear in finance, where the time needed for an investment to reach a target value depends on the growth rate, and in chemistry, where the pH of a solution is related to a logarithm of ion concentration.

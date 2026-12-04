@@ -1,0 +1,11 @@
+How proof by contradiction works
+
+Proof by contradiction, sometimes called reductio ad absurdum, is a powerful technique for establishing that a statement is true. Instead of proving the statement directly, the reasoner assumes its opposite and follows the consequences step by step. If those consequences lead to a clear contradiction, the assumption must be false, and the original statement must hold.
+
+The method depends on the law of non-contradiction, which says that a claim and its negation cannot both be true. Once a contradiction appears, the chain of reasoning has broken somewhere. Because each step is supposed to be valid, the flaw is usually traced back to the initial assumption.
+
+A famous example is the proof that the square root of two is irrational. Assume that it can be written as a fraction in lowest terms. Squaring both sides leads to the conclusion that both the numerator and denominator must be even, which contradicts the assumption that the fraction was in lowest terms. Therefore the square root of two cannot be written as such a fraction.
+
+Proof by contradiction is valued because it can establish existence or impossibility without constructing an explicit example. Some mathematicians prefer direct proofs, and certain schools of logic restrict the method, but it remains a standard tool in both mathematics and philosophy.
+
+Readers can use the same structure when evaluating claims. Assuming a position for the sake of argument and checking whether it produces absurd results is a way to test how well that position holds together.

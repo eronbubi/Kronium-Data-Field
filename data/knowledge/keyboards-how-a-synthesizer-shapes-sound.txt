@@ -1,0 +1,9 @@
+How a Synthesizer Shapes Sound
+
+A synthesizer creates sound through a chain of stages, each of which shapes the signal in a specific way. The basic stages are the oscillator, the filter, and the amplifier, and an envelope generator controls how these stages change over time.
+
+The oscillator produces the raw tone. It generates a repeating waveform such as a sine wave, a square wave, a triangle wave, or a sawtooth wave. Each waveform has a different harmonic content, which determines the character of the sound. A sine wave is smooth and pure, while a sawtooth wave contains many harmonics and sounds bright.
+
+The filter removes some frequencies from the signal. A low-pass filter, for example, allows low frequencies to pass while reducing higher ones. Musicians often change the filter cutoff while playing to make a sound move from dark to bright.
+
+The envelope generator defines how the volume or filter changes after a key is pressed and released. Its settings are usually called attack, decay, sustain, and release. Together, these stages allow a single oscillator to produce a wide range of sounds, from short plucks to long pads.

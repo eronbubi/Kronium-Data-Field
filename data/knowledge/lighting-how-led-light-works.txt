@@ -1,0 +1,11 @@
+How LED lighting works
+
+A light-emitting diode, or LED, is a semiconductor device that produces light when electric current passes through it. Its core is a p-n junction, where a material rich in electrons meets a material with gaps where electrons are missing, called holes.
+
+When voltage is applied in the forward direction, electrons and holes move toward the junction and recombine. Each recombination releases energy as a photon of light. The colour depends on the energy gap of the semiconductor material, so different compounds produce red, green, blue or other colours.
+
+Early LEDs in the 1960s emitted mainly red and infrared light and were used as indicator lamps on electronic equipment. Later work on gallium nitride made blue LEDs practical. Combining blue light with a yellow phosphor coating produces white light, and this method is the most common way white LEDs are built today.
+
+LEDs are efficient because much less of their energy is wasted as heat compared with an incandescent filament. They switch on almost instantly, tolerate frequent switching well and can operate for tens of thousands of hours. Their small size lets designers build lamps in many shapes.
+
+LEDs need a driver circuit to regulate the current, and their light output falls as they heat up, so managing heat is important. Today LEDs have replaced most older lamp types in homes, vehicles and displays.

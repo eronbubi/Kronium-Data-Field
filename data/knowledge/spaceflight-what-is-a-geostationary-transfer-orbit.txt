@@ -1,0 +1,9 @@
+What Is a Geostationary Transfer Orbit
+
+A geostationary transfer orbit is an elliptical path used to carry a satellite from a low launch orbit to its final position in geostationary orbit. Geostationary orbit is a circular orbit about 35,786 kilometers above the equator, where a satellite keeps pace with Earth's rotation and stays over the same point on the ground. Many communication and weather satellites operate in this orbit.
+
+Rockets usually cannot reach geostationary orbit directly. Instead, they place the satellite into an elliptical orbit whose low point, called perigee, is near Earth, and whose high point, called apogee, is at about the altitude of geostationary orbit. Reaching this orbit requires less energy than a direct climb to the final altitude.
+
+Once the satellite reaches apogee, its own engine fires to raise the low point of the orbit and make the path nearly circular. This burn places the satellite in geostationary orbit. Operators then fine-tune its position and orientation so that it stays at the correct longitude.
+
+The transfer can take several hours, because the spacecraft travels a long path between its perigee and apogee. Operators plan the burn carefully, since errors in timing or direction would leave the satellite in the wrong orbit.

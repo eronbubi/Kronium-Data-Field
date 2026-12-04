@@ -1,0 +1,11 @@
+How DHCP Assigns Addresses
+
+The Dynamic Host Configuration Protocol, known as DHCP, allows devices to receive network settings automatically when they join a network. Without it, every computer, phone and printer would need its IP address, subnet mask, gateway and name server entered by hand. DHCP removes that work and reduces the chance of two devices being given the same address.
+
+A DHCP server holds a pool of addresses that it may hand out. In a home network, this server is usually built into the router. Each address in the pool is leased for a set period, which is called the lease time. When the lease runs low, the device asks to renew it, and if the device leaves the network, the address eventually returns to the pool for someone else.
+
+The process begins when a new device sends a broadcast message asking for configuration. The DHCP server replies with an offer that includes an address and other settings. The device accepts the offer by sending a request, and the server confirms the lease. These four steps are often remembered by the acronym DORA, which stands for discover, offer, request and acknowledge.
+
+Along with the address, DHCP typically provides the default gateway that leads to other networks and the addresses of the DNS servers that the device should use for name lookups. Some networks can also send additional options, such as the location of a time server.
+
+DHCP works well for devices that move around, such as laptops and phones. Servers that must always have the same address are usually given fixed addresses or reservations, so that other devices can always find them.

@@ -1,0 +1,11 @@
+What Is Linear Regression
+
+Linear regression is a method for describing how one variable changes with another by fitting a straight line through a set of data points. The variable being predicted is called the response or dependent variable, and the variable used for prediction is called the predictor or independent variable.
+
+The line is usually chosen by the method of least squares. For each data point, the vertical distance between the point and the line is measured, and these distances are squared and added together. The best line is the one that makes this total as small as possible. This approach gives a single equation of the form response equals an intercept plus a slope times the predictor.
+
+The slope tells how much the response changes, on average, for each one unit increase in the predictor. The intercept gives the predicted response when the predictor equals zero, although this value is not always meaningful in practice.
+
+The strength of the fit is often summarized by the coefficient of determination, written as R squared. This value lies between 0 and 1 and describes the share of the variation in the response that the line explains. A value near 1 indicates a close fit, while a value near 0 indicates that the line explains very little.
+
+Linear regression describes association rather than proof of cause. A strong fit does not show that the predictor causes the change in the response. Analysts also check whether the relationship is truly linear and whether the errors are roughly evenly spread, because a poor model can give misleading predictions.

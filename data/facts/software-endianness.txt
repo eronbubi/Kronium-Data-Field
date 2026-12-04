@@ -1,0 +1,10 @@
+Endianness
+
+Endianness describes the order in which the bytes of a multi byte number are stored in memory.
+In a big endian system, the most significant byte is stored first, at the lowest memory address.
+In a little endian system, the least significant byte is stored first, at the lowest memory address.
+The number 0x12345678 is stored as the bytes 12 34 56 78 on a big endian system and as 78 56 34 12 on a little endian system.
+Most modern desktop and mobile processors, including those based on the x86 and ARM designs, are normally little endian.
+Network protocols often specify big endian order for their fields, which is why that order is called network byte order.
+Programs that read binary files or send data over a network must convert between byte orders when the two sides differ.
+Endianness affects only how multi byte values are arranged in memory and does not change their numeric meaning.

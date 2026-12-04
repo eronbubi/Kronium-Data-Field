@@ -1,0 +1,10 @@
+The Texas Sharpshooter Fallacy
+
+The Texas sharpshooter fallacy is the error of finding a pattern after the data has been collected and then treating it as if it had been predicted in advance.
+The name comes from a story about a marksman who fires at a barn wall and then paints a target around the cluster of bullet holes.
+Scanning many variables or many time periods will almost always reveal some pattern by chance.
+If twenty independent tests are run at the 0.05 significance level, about one false positive is expected on average even when no real effect exists.
+Patterns found this way often disappear when the analysis is repeated on fresh data.
+Researchers avoid the fallacy by stating their hypotheses before collecting the data.
+Correcting for multiple comparisons is a standard way to reduce false discoveries.
+Clusters appear in random data all the time, so a cluster alone does not show that a real cause is present.

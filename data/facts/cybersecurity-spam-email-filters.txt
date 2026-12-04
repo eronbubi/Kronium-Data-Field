@@ -1,0 +1,9 @@
+Spam Email Filter Facts
+
+Spam filters are automated systems that sort incoming email into the inbox, a spam folder, or a rejected state based on rules and learned patterns.
+Modern filters combine several signals, such as sender reputation, message content, and whether the sending server is properly authenticated.
+Email authentication standards such as SPF, DKIM, and DMARC help receiving servers check that a message really came from the domain it claims.
+Marking a message as spam or not spam helps the filter learn from the user's own choices.
+Filters are not perfect, so legitimate messages can occasionally land in the spam folder, and it is worth checking it from time to time.
+Unsolicited bulk email is a common delivery route for phishing and malware, so suspicious messages should not be opened in the first place.
+Unsubscribing from newsletters that are no longer wanted reduces clutter and makes unusual messages easier to spot.

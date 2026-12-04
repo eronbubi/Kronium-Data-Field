@@ -1,0 +1,9 @@
+The Birth of FORTRAN
+
+FORTRAN was developed in the 1950s by a team at IBM led by John Backus. Its goal was to let scientists and engineers write programs using formulas that looked much like the mathematics they already knew. Before this, many numerical programs were written directly in assembly language, which was tedious and difficult to check.
+
+The first compiler for the language was delivered for the IBM 704, a large mainframe computer. A key concern was efficiency, because early compilers had to produce machine code that ran nearly as quickly as hand-written assembly. The team invested considerable effort in optimization, and this focus helped persuade skeptical programmers that a high-level language could be practical.
+
+The name is short for formula translation. The language supported arrays, loops and subroutines, features that became standard in later programming languages. Its influence can be seen in the way many languages handle numerical computation and structured control flow.
+
+FORTRAN was standardized over the following decades, and later revisions added features for modern programming. The language remains in use in some scientific and engineering fields, where large numerical codes written decades ago continue to be maintained.

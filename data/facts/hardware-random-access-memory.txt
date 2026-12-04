@@ -1,0 +1,10 @@
+Random Access Memory
+
+Random access memory, or RAM, is working memory that a computer uses to hold the data and programs it is actively using.
+Most computer RAM is dynamic RAM, which stores each bit as an electrical charge in a tiny capacitor.
+Dynamic RAM must be refreshed thousands of times per second because its stored charges slowly leak away.
+Static RAM uses several transistors per bit and does not need refreshing, but it takes more space and costs more.
+RAM is volatile, which means its contents are lost when power is removed.
+Processors keep small, very fast caches built from static RAM to reduce waiting for main memory.
+The amount of RAM a computer has limits how much data its programs can work on at the same time without relying on slower storage.
+DDR is the standard family of synchronous dynamic RAM used in most personal computers.

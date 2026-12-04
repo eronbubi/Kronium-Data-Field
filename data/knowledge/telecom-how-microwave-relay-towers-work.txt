@@ -1,0 +1,9 @@
+How Microwave Relay Towers Work
+
+Microwave relay systems carry telephone, television, and data signals across land using a chain of towers. Each tower has a pair of directional antennas that point at the next tower in the line. Microwaves are used because they can carry a large amount of information at once, and their narrow beams can be focused into a precise path between two sites.
+
+Because microwaves travel in nearly straight lines, the towers must be placed within line of sight of one another. The distance between towers depends on their height and on the terrain, and it is often tens of kilometers. Curved surfaces of the Earth, hills, and tall buildings all block the path, so engineers survey each route carefully before building it.
+
+At each tower, the incoming signal is received, amplified, and sent on to the next tower in the chain. Some designs convert the signal to a lower intermediate frequency for processing before retransmitting it. This regeneration keeps the signal strong enough to travel across a long network of towers.
+
+Microwave relay networks were widely used for long-distance telephone trunks and television distribution during the twentieth century. Many of these links were later replaced by fiber optic cables, but they remain useful in places where digging trenches is difficult or expensive, and they are still used for backhaul links connecting cellular base stations.

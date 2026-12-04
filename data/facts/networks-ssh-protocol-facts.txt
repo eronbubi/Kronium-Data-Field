@@ -1,0 +1,9 @@
+The Secure Shell Protocol
+
+Secure Shell, or SSH, is a protocol for logging in to a remote computer over an encrypted connection.
+SSH was created in 1995 by Tatu Ylönen in Finland after a password-sniffing attack on his university network.
+SSH usually listens on port 22 by default, although administrators often change this number.
+SSH can also be used to copy files securely and to forward network connections through an encrypted link.
+Users can log in with a password or with a pair of cryptographic keys, which is generally considered safer.
+The protocol checks the identity of the remote server the first time a user connects and remembers its fingerprint afterward.
+SSH is widely used by system administrators and software developers to manage servers and cloud systems.

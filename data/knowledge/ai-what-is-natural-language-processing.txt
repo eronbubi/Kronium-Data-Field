@@ -1,0 +1,11 @@
+What Is Natural Language Processing?
+
+Natural language processing, often abbreviated NLP, is the area of artificial intelligence concerned with enabling computers to work with human language in text or speech. It covers tasks such as translation, summarization, question answering, sentiment analysis and speech recognition.
+
+Human language is difficult for computers for several reasons. Words have multiple meanings that depend on context. Sentences can have ambiguous structure, and much of their meaning is implied rather than stated. Language also changes over time and varies across regions, communities and writing styles.
+
+Early NLP systems relied heavily on grammars and rules written by linguists. These systems were precise for narrow domains but difficult to extend. From the 1990s onward, statistical methods became prominent, learning patterns such as word frequencies and probabilities from large text collections.
+
+Neural networks later transformed the field. Word embeddings represent words as vectors that capture similarities of meaning, and sequence models, first recurrent networks and later transformers, learn to map inputs such as sentences to outputs such as translations or answers.
+
+Modern NLP systems are typically pretrained on very large text corpora and then adapted to specific tasks. Evaluation remains challenging, because a correct answer to a language task can often be phrased in many ways. Measuring fluency, accuracy and fairness requires careful testing.

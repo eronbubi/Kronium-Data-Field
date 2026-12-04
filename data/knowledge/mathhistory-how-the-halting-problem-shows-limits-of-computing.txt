@@ -1,0 +1,9 @@
+How the halting problem shows the limits of computing
+
+A program can be written as a sequence of symbols, so it can be given as input to another program. The halting problem asks whether there is a general program that takes any program and an input, and decides whether the given program will eventually stop or run forever.
+
+Alan Turing showed in 1936 that no such general program can exist. His proof works by contradiction. Suppose a program called Halts could correctly decide halting for every program and input. Then one could write a new program that asks Halts about itself and does the opposite of the answer. If Halts says the new program stops, the new program loops forever, and if Halts says it loops, the new program stops. Either way Halts gives a wrong answer, so the assumed program cannot exist.
+
+This result does not say that individual programs cannot be checked for halting. Many specific programs can be shown to stop or to loop forever. It only says that no single procedure can correctly decide the question for all programs.
+
+The argument is closely related to Godel's incompleteness theorems, and both show that certain questions cannot be settled by any fixed mechanical method. Ideas of this kind are central to the theory of computation and to the study of what computers can and cannot do in principle.

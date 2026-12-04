@@ -1,0 +1,9 @@
+How GPS Determines Your Position
+
+GPS receivers find their location by measuring how long radio signals take to arrive from several satellites. Each satellite in the system orbits Earth at roughly 20,000 kilometers and continuously broadcasts its own position along with the exact time, which is read from an onboard atomic clock.
+
+A receiver compares the time stamped in each signal with the time the signal arrived. Multiplying that travel time by the speed of light gives the distance to that satellite. One distance places you somewhere on a sphere centered on the satellite. Distances to a second satellite narrow the possibilities to a circle, and a third satellite narrows it further to two points. Usually one of those two points is far from Earth's surface and can be discarded.
+
+A receiver needs a fourth satellite because its own clock is much less accurate than the satellites' atomic clocks. A fourth measurement lets the receiver solve for its clock error as well as its position. Once the clock error is known, the distances become accurate and the position calculation is reliable.
+
+Several corrections keep the system accurate. Radio signals slow slightly as they pass through the ionosphere and the lower atmosphere, and satellite clocks run at a different rate than clocks on the ground because of differences in speed and gravity. Engineers account for these effects so that the final position is precise.

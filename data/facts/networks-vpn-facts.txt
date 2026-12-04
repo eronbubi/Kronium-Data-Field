@@ -1,0 +1,9 @@
+Virtual Private Networks
+
+A virtual private network, or VPN, creates an encrypted connection between a device and a remote server over a public network.
+Organizations use VPNs so that employees can reach internal systems safely from outside the office.
+A VPN wraps the original data in encrypted packets, so networks between the device and the VPN server see only scrambled traffic.
+The encrypted connection is often called a tunnel because the data passes through the public network hidden inside it.
+VPN traffic exits the internet from the VPN server, so websites see the server's address instead of the device's own address.
+A VPN does not make a connection anonymous, and the provider of the VPN service can still see the traffic it carries.
+Many VPN protocols exist, including OpenVPN and WireGuard, and each makes different trade-offs between speed and complexity.

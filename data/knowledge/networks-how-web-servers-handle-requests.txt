@@ -1,0 +1,11 @@
+How Web Servers Handle Requests
+
+A web server is a program that waits for requests from clients, usually web browsers, and sends back responses. Most of the time it is simply listening on a network port, ready to accept new connections. When a browser connects and sends a request, the server reads it and decides what to do.
+
+The request begins with a method, such as GET to retrieve a resource or POST to send data. It includes a path that names the resource, a set of headers that provide details about the client and the content it accepts, and sometimes a body containing submitted data. The server parses these parts before taking any action.
+
+For a static file, such as an image or a style sheet, the server looks up the file on disk, determines its type and returns it with a response header. For a dynamic page, the server passes the request to an application. That application may query a database, perform calculations and then generate HTML to send back. A reverse proxy, which is often placed in front of the application, can forward requests and handle tasks such as compression and encryption.
+
+Every response contains a status code that tells the client what happened. A successful response carries the content, while error responses explain that the resource was missing or that a failure occurred on the server. Many servers also write a log entry for each request, which helps administrators understand traffic and diagnose problems.
+
+To serve many visitors at once, a web server handles several connections at the same time. It may use multiple worker processes or threads, or it may use event-driven designs that manage many connections within a single process. These choices affect how well the server copes with heavy traffic.

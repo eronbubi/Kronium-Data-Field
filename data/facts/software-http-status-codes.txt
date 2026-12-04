@@ -1,0 +1,10 @@
+HTTP Status Codes
+
+HTTP status codes are three digit numbers that a web server sends in response to a request to indicate its outcome.
+Codes in the 200 range signal success, and the most common is 200 OK, meaning the request was fulfilled.
+A 201 Created response indicates that a new resource was successfully created as a result of the request.
+Codes in the 300 range signal redirection, such as 301 for a permanent move to a new address.
+Codes in the 400 range signal client errors, such as 404 Not Found when the requested resource does not exist.
+A 401 Unauthorized response means that the request lacks valid authentication credentials.
+Codes in the 500 range signal server errors, such as 500 Internal Server Error for an unexpected failure on the server.
+The HTTP standard defines these codes, and clients are expected to handle at least the general class of a code when they do not recognize it.

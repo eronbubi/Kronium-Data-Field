@@ -1,0 +1,11 @@
+Pulsed and continuous laser operation
+
+A laser can emit light continuously or in short bursts called pulses. The choice depends on the application, the gain medium, and the way the pump energy is delivered.
+
+In continuous-wave operation, the pump supplies energy steadily and the laser emits a constant beam. Helium-neon lasers and many diode lasers work this way. Continuous output is well suited to alignment tools, scanners, and communication links that need a steady signal.
+
+Pulsed operation stores energy and releases it quickly. A pulse can have very high peak power even when its average power is modest. Techniques such as Q-switching hold energy in the cavity by blocking feedback, then open the cavity so that a large amount of light is released in a very short time, often nanoseconds.
+
+Mode locking is another pulsing method. It forces many longitudinal modes of the cavity to oscillate with a fixed phase relationship, producing extremely short pulses that can last picoseconds or femtoseconds. Such pulses are used in precision machining, medical procedures, and scientific research.
+
+Pulse duration, repetition rate, and energy per pulse all shape how a pulsed laser interacts with a target. Short pulses can minimize heat spread into surrounding material, which is valuable in fine cutting and eye surgery.

@@ -1,0 +1,9 @@
+How LCD Displays Create Color
+
+A liquid crystal display (LCD) does not produce light on its own. Instead, it controls a light source, usually a white backlight behind the screen, and decides how much of that light passes through each part of the image.
+
+The liquid crystal material is made of molecules that twist or align depending on an applied electric field. The layer sits between two polarizing filters, which only let through light vibrating in a particular direction. When the molecules are relaxed, they rotate the polarization of the light so it can pass through the second filter. When a voltage is applied, they straighten and block the light.
+
+Each pixel is divided into three subpixels, one behind a red filter, one behind a green filter, and one behind a blue filter. By adjusting the brightness of each subpixel, the display mixes these three primary colors into a wide range of shades. Controlling each subpixel across many brightness levels allows a single pixel to show millions of different colors.
+
+A grid of thin-film transistors controls the voltage for each subpixel independently. Because the image is formed by blocking light rather than emitting it, LCD panels can be bright and efficient, but they usually cannot make black as deep as displays whose individual pixels switch off completely.

@@ -1,0 +1,9 @@
+How a Clock Signal Synchronizes Circuits
+
+A digital circuit needs a shared sense of timing so that millions of its parts change state in an orderly way. A clock signal provides this by alternating between high and low voltage levels at a fixed rate. Many storage elements in a processor, called registers, capture their inputs at a clock edge, which is the moment the signal rises or falls.
+
+Between two clock edges, the logic between registers has a limited amount of time to settle into new values. This interval must be long enough for the slowest signal path to finish its calculation. If the clock is too fast for the longest path, a register may capture an incomplete or incorrect value, which is a timing error.
+
+Distributing one clock signal across a large chip is difficult. Signals travel along wires with a finite delay, and the clock must reach every register at nearly the same moment. Engineers design a clock tree, a branching network of wires and buffers, and balance its branches so that the difference in arrival times, called clock skew, stays small.
+
+Clock generation usually begins with a crystal oscillator, which uses the mechanical resonance of a quartz crystal to produce a very stable frequency. Phase-locked loops then multiply that frequency up to the rates needed by modern processors. Because each switching event consumes energy, a faster clock also produces more heat.

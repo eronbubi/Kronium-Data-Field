@@ -1,0 +1,10 @@
+Package Managers
+
+A package manager is a tool that installs, updates, and removes software libraries and applications in a consistent way.
+Packages usually contain compiled code or source files, metadata, and a list of other packages that they depend on.
+Dependency resolution is the process of finding a set of package versions that satisfy every requirement at once.
+Lock files record the exact versions chosen during installation so that the same environment can be rebuilt later.
+Many language ecosystems have their own package manager, such as npm for JavaScript, pip for Python, and Cargo for Rust.
+Operating system package managers, such as apt on Debian based Linux systems, manage system wide software.
+Package registries are online repositories from which package managers download packages.
+Package managers rely on version numbers, often following semantic versioning, to decide which releases are compatible.

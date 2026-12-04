@@ -1,0 +1,11 @@
+How transistors work
+
+A transistor is a semiconductor device that controls the flow of electric current using a small input signal. It is one of the most important building blocks of modern electronics. Almost every computer chip, phone and radio contains enormous numbers of transistors.
+
+The basic idea is that a small voltage or current applied to one terminal changes how easily charge can flow between two other terminals. Because of this, a transistor can act as a switch that is either on or off, or as an amplifier that makes a weak signal larger.
+
+Transistors are built from semiconductor materials such as silicon, whose electrical conductivity can be tuned by adding small amounts of impurities. This process, called doping, creates regions with extra electrons or extra holes. Where these regions meet, they form junctions whose behavior can be controlled.
+
+Two main families are widely used. Bipolar junction transistors rely on both electrons and holes moving through the device, and they are controlled by a current into the base. Field effect transistors, especially MOSFETs, are controlled by a voltage on an insulated gate that sets up an electric field across a thin channel.
+
+Because transistors can be made very small and switched very quickly, engineers can combine millions or billions of them on a single chip. This scaling is the foundation of digital logic, where transistors represent the ones and zeros used in computation.

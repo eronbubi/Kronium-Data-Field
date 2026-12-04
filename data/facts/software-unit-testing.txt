@@ -1,0 +1,10 @@
+Unit Testing
+
+A unit test checks the behavior of a small piece of code, such as a single function or method, in isolation.
+A good unit test arranges its inputs, runs the code under test, and compares the result with an expected value.
+Unit tests are usually fast, so developers can run hundreds or thousands of them after every change.
+A test that depends on an external service or database is generally considered an integration test rather than a unit test.
+Test doubles such as mocks and stubs replace real dependencies so that the unit can be tested on its own.
+Test driven development is a practice in which a developer writes a failing test before writing the code that makes it pass.
+Code coverage measures the share of lines or branches that the tests execute, but high coverage does not guarantee that the tests check the right behavior.
+Many programming languages include test frameworks, such as JUnit for Java and pytest for Python, that run tests and report failures.

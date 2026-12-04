@@ -1,0 +1,9 @@
+How a GPU Differs from a CPU
+
+A central processing unit (CPU) and a graphics processing unit (GPU) are both processors, but they are built for different kinds of work. A CPU is designed to handle a wide range of tasks quickly, with a small number of powerful cores. Each core can follow complex instructions, make decisions, and switch efficiently between different jobs.
+
+A GPU takes the opposite approach. It contains hundreds or thousands of simpler cores that perform the same kind of calculation on many pieces of data at once. This design suits tasks such as drawing millions of pixels on a screen, where the color of each pixel can be computed largely independently of the others.
+
+The difference is often described as latency versus throughput. A CPU minimizes the time needed to finish any single task. A GPU maximizes the total amount of work completed in a given period, even though each individual operation may not be especially fast.
+
+Because of this, GPUs are used for more than graphics. Scientific simulations, machine learning, and video encoding all involve large batches of similar calculations, and they can run far faster on a GPU than on a CPU. The CPU still coordinates the overall program, sending data and instructions to the GPU and handling the parts of the work that depend on step-by-step decisions.

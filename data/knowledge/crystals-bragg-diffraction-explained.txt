@@ -1,0 +1,9 @@
+Bragg Diffraction Explained
+
+X-ray crystallography relies on the way crystals scatter X-rays. When a beam of X-rays strikes a crystal, the waves scatter off the electrons of the atoms arranged in the crystal lattice. Because the atoms sit in regular, repeating layers, the scattered waves interfere with each other. In some directions they reinforce one another, and in others they cancel out.
+
+In 1913, William Lawrence Bragg described a simple way to understand this pattern. He treated the crystal as a set of parallel planes of atoms. Waves reflecting from successive planes travel different distances, and when that extra distance equals a whole number of wavelengths, the reflected waves add together. This condition is written as nλ = 2d sin θ, where λ is the X-ray wavelength, d is the spacing between planes, and θ is the angle of incidence.
+
+By measuring the angles and intensities of the diffracted beams, scientists can work backward to infer the spacing of the planes and the arrangement of atoms inside the unit cell. This technique revealed the structure of table salt, DNA, and many proteins.
+
+The method requires a crystal that is ordered enough to produce clear diffraction spots. Disordered or amorphous solids give blurred patterns instead, which is itself useful information.

@@ -1,0 +1,9 @@
+Mesh Networks
+
+A mesh network is made of nodes that relay data for one another instead of relying on a single central hub.
+In a full mesh, every node can connect directly to every other node, which gives many possible paths for data.
+Mesh networks can route around a failed node because traffic can take another route through its neighbors.
+Mesh Wi-Fi systems use several units placed around a home to spread coverage more evenly than one router can.
+Wireless sensor networks often use mesh designs so that battery-powered sensors can reach a gateway through neighbors.
+The main drawback of mesh networks is that each extra hop can add delay and reduce the available bandwidth.
+Mesh designs are also used in some community networks, where volunteers connect their own equipment to share access.

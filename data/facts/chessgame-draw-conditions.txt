@@ -1,0 +1,11 @@
+Draw conditions in chess
+
+A game of chess can end in a draw in several different ways.
+Stalemate happens when the player to move has no legal move but is not in check.
+Stalemate results in a draw, even if the player who is not moving has a large material advantage.
+Threefold repetition allows a player to claim a draw if the same position occurs three times.
+The fifty-move rule allows a draw when fifty consecutive moves by each side pass without a pawn move or capture.
+Insufficient material is a draw when neither side has enough pieces to force checkmate.
+A king against a king is an example of insufficient material.
+Both players can agree to a draw at any point in the game.
+A draw by agreement is common in professional play when the position is equal.

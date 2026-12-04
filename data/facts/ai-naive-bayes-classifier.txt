@@ -1,0 +1,6 @@
+A naive Bayes classifier applies Bayes' theorem to estimate the probability of each class given the observed features.
+It is called naive because it assumes that the features are independent of each other once the class is known.
+Despite this simplifying assumption, naive Bayes classifiers often work well on tasks such as spam filtering.
+Naive Bayes trains quickly because it needs only simple counts and probability estimates from the data.
+Bayes' theorem is named after the eighteenth-century English statistician and minister Thomas Bayes.
+The method is widely used as a simple baseline in text classification.

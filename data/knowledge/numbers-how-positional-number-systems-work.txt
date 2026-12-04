@@ -1,0 +1,13 @@
+How positional number systems work
+
+A positional number system gives each digit a value that depends on its position within the number. The most familiar example is the decimal system, which uses base 10. Each position is worth ten times the position to its right. In the number 4,075, the digit 4 stands for four thousands, the 0 stands for no hundreds, the 7 stands for seven tens, and the 5 stands for five ones.
+
+The base of a system is the number of different digits it uses. Base 10 uses the digits 0 through 9. Base 2, called binary, uses only 0 and 1, and each position is worth twice the position to its right. The binary number 1011 therefore equals 8 plus 0 plus 2 plus 1, which is 11 in decimal.
+
+Base 16, called hexadecimal, uses the digits 0 through 9 followed by the letters A through F, where A equals 10 and F equals 15. Each position is worth sixteen times the position to its right. The hexadecimal number 2F equals 2 times 16 plus 15, which is 47. Computer engineers often use hexadecimal because one hexadecimal digit can represent exactly four binary digits, which makes long binary numbers shorter to read.
+
+Positional notation depends on having a symbol for zero. Without a placeholder, the difference between 205 and 25 would be unclear. This is one reason the invention of zero was so important for arithmetic.
+
+Historically, the Babylonians used a positional system with base 60, and their descendants still influence how we measure time and angles. A minute has 60 seconds and a full circle has 360 degrees, both of which trace back to that base 60 tradition.
+
+Any positive whole number greater than 1 can serve as a base, and the same quantity can be written in each base with a different set of digits. The value of a number does not change when its base changes, only its representation does.

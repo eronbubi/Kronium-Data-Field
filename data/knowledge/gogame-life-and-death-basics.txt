@@ -1,0 +1,11 @@
+Life and death in Go
+
+A group of stones is said to be alive if it cannot be captured, even when the opponent plays first in its territory.
+A group is dead if it has no way to make two separate eyes, which are empty points that cannot be filled by the opponent.
+Two eyes are necessary because the opponent can fill only one of them with a single move.
+Life and death problems are a central part of learning Go, because a weak group can decide the result of a whole region.
+Players study patterns such as the bent-four and the straight-three shapes that help them recognize whether a group can survive.
+Reading the sequence of moves, called reading, is the main method for working out whether a group lives.
+A group that is alive gains safety, while a dead group becomes a source of points for the opponent at the end of the game.
+Strong players often estimate life and death quickly by recognizing familiar shapes.
+Understanding eyes and liberties is therefore a foundation for both attacking and defending in Go.

@@ -1,0 +1,10 @@
+Closures
+
+A closure is a function that remembers the variables from the scope where it was created, even after that scope has finished running.
+A closure combines a function with references to its surrounding environment.
+Closures are commonly used to create functions that carry private state, such as a counter that keeps its count between calls.
+Languages with first class functions, including JavaScript, Python, and Swift, support closures.
+Closures make it possible to pass a function as an argument and have it use local values from the place where it was defined.
+Some languages capture variables by reference, so later changes to those variables are visible to the closure.
+Closures are often used for callbacks, event handlers, and small pieces of code passed to sorting or filtering functions.
+The term closure comes from the idea of closing over the free variables that a function refers to.

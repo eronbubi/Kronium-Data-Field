@@ -1,0 +1,11 @@
+How systems of equations work
+
+A system of equations is a set of two or more equations that share the same unknown variables. A simple example is x plus y equals 10 together with x minus y equals 2. The goal is to find values of x and y that make both equations true at the same time.
+
+One common method is substitution. First solve one equation for one variable. In the example, the second equation gives x equals y plus 2. Then replace x in the first equation with y plus 2, which gives y plus 2 plus y equals 10. This simplifies to 2y equals 8, so y equals 4. Substituting back, x equals 6.
+
+Another method is elimination. Equations are added or subtracted so that one variable cancels out. Adding the two original equations removes y and gives 2x equals 12, so x equals 6. Then y is found as before.
+
+Geometrically, each linear equation in two variables is a straight line on a graph. The solution to the system is the point where the two lines cross. If the lines are parallel, they never cross, so the system has no solution. If the two equations describe the same line, there are infinitely many solutions.
+
+Systems of equations appear in everyday planning. A shop that sells two products with known prices and a known total revenue can use a two-equation system to find how many of each product were sold. Engineers, economists and scientists use systems with many variables, often solved with computers using matrices.

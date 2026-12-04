@@ -1,0 +1,11 @@
+How Routers Forward Packets
+
+Data on the internet is carried in small units called packets. Each packet contains a header with source and destination IP addresses, followed by a piece of the data being sent. A router receives packets on one network interface and decides which interface to send each one out of, so that it moves closer to its destination.
+
+To make that decision, a router consults a routing table. The table is a list of network prefixes, each paired with the next hop that leads toward it. When a packet arrives, the router compares its destination address with the table and selects the most specific matching entry. A home router usually has a simple table with one default route that sends everything toward the internet provider.
+
+Routers on the wider internet exchange routing information with each other using protocols such as BGP. This lets them learn which paths lead to which networks and to update those paths when a link fails. No single router knows the full route to every destination, because each one only needs to know the next step.
+
+Each router also lowers the packet's time to live counter by one. If the counter reaches zero, the router discards the packet and sends a message back to the sender. This prevents packets from circulating forever when routing loops occur.
+
+Because every hop handles packets independently, the network can keep working when one path becomes congested or unavailable. Packets from the same conversation may even take different routes and arrive out of order, and the receiving computer uses sequence information to put the data back together.

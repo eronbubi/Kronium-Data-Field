@@ -1,0 +1,9 @@
+Conditional statements explained
+
+A conditional statement, also called an if-then statement, connects two propositions. The first part is called the antecedent and the second part is called the consequent. A statement such as "If it rains, the ground gets wet" links rain to wetness. Conditionals are among the most important structures in logic because they describe how one condition depends on another.
+
+The truth of a conditional depends on the truth of its parts. A conditional is false only when the antecedent is true and the consequent is false. When the antecedent is false, the conditional is considered true regardless of the consequent. This rule can seem odd in everyday speech, but it is the standard definition in classical logic and keeps the logic consistent.
+
+Several related forms exist. The converse swaps the antecedent and consequent, so "If the ground is wet, it rained" is the converse of the earlier example. The inverse negates both parts. The contrapositive swaps and negates both parts. A conditional and its contrapositive always share the same truth value, while the converse and inverse do not necessarily match the original.
+
+Mistaking the converse for the original is a frequent reasoning error called affirming the consequent. Many people also confuse conditionals with biconditionals, which are statements that hold in both directions. Careful attention to the direction of the condition prevents these mistakes and makes arguments easier to test.

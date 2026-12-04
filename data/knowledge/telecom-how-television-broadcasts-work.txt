@@ -1,0 +1,9 @@
+How Television Broadcasts Work
+
+A television picture is built from a rapid sequence of still images called frames. Each frame is divided into horizontal lines, and the picture is drawn one line at a time from top to bottom. Early systems performed this scanning with mechanical discs or electron beams, and the image was rebuilt on a screen as the beam swept across it many times per second.
+
+To keep the picture aligned, the broadcast signal includes synchronization pulses. These tell the receiver when a new line begins and when a new frame starts, so the screen draws each part of the image in the correct place. Brightness information is sent as the strength of the signal, while color is carried by additional information added to the same broadcast channel in color systems.
+
+Because a television signal contains a large amount of information, it needs a wide radio channel. Analog broadcasts used a fixed bandwidth for each channel, and the picture quality was limited by that space. Digital broadcasting replaced this approach by compressing the picture and sound into a stream of data. Compression removes information that changes little from one frame to the next, so the same channel can carry several programs or a sharper picture.
+
+The signal is sent from a tower, a satellite, or a cable head end. At home, an antenna, a set-top box, or a cable connection captures the signal, decodes it, and sends the image to the screen.

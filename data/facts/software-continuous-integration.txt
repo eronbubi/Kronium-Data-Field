@@ -1,0 +1,10 @@
+Continuous Integration
+
+Continuous integration is a practice in which developers merge their changes into a shared branch frequently, often several times a day.
+Each merge triggers an automated build that compiles the code and checks that it still works.
+Automated tests run as part of the build so that broken changes are reported soon after they are introduced.
+Keeping branches short lived reduces the risk and the effort of merging, because conflicts are smaller and easier to resolve.
+A failing build is generally treated as urgent, since it means the shared branch no longer represents a working program.
+Continuous integration servers include tools such as Jenkins, GitHub Actions, and GitLab CI.
+Continuous delivery extends the practice by keeping the software in a state where it can be released at any time.
+Continuous integration was described as a named practice by software engineers in the 1990s and became widespread in the following decades.

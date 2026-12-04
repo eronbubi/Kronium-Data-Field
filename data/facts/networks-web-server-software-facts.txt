@@ -1,0 +1,9 @@
+Web Server Software
+
+A web server is a program that listens for requests and returns web pages, images and other files.
+The Apache HTTP Server was first released in 1995 and became one of the most widely used web servers.
+Nginx was publicly released in 2004 and is known for handling many simultaneous connections efficiently.
+Web servers commonly listen on port 80 for HTTP and port 443 for HTTPS.
+Many websites place a web server behind a reverse proxy, which forwards requests to the application that generates the page.
+Static files such as images and style sheets can be served directly by the web server without running any application code.
+A web server often writes a log entry for every request, which helps administrators track traffic and diagnose errors.

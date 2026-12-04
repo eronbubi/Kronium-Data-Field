@@ -1,0 +1,13 @@
+Pumping and population inversion
+
+A laser cannot start on its own. Before it can amplify light, it needs a supply of energy that raises atoms or molecules into an excited state. This supply is called pumping, and the energy source can take many forms.
+
+In a normal material, most particles sit in the lowest energy state, called the ground state. Light passing through such a material is absorbed more often than it is amplified, because photons encounter many atoms that can absorb them and few that are already excited.
+
+Population inversion reverses this balance. When more particles occupy an upper energy level than a lower one, stimulated emission becomes more likely than absorption, and light grows as it passes through the material. Achieving inversion is the central requirement for lasing.
+
+Different lasers use different pumping methods. Gas lasers often use electrical discharge to excite gas atoms. Solid-state lasers commonly use flash lamps or other lasers to illuminate the crystal. Semiconductor lasers use electric current flowing across a junction to create inversion in a narrow region.
+
+Some energy levels make inversion easier to achieve than others. A three-level or four-level scheme involves transitions that keep the lower laser level nearly empty, which helps maintain inversion while the laser runs.
+
+Pump energy that is not converted into useful laser light is usually lost as heat, so cooling is an important part of practical laser design.

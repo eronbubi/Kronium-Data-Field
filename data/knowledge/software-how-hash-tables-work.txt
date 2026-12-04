@@ -1,0 +1,11 @@
+How Hash Tables Work
+
+A hash table is a data structure that maps keys to values. It is built on top of an array. A hash function takes a key, such as a string or a number, and converts it into an integer. The table then reduces that integer to a valid array index, often by taking the remainder after division by the array size. The value is stored at that index.
+
+Because the position is computed directly from the key, the table does not need to search through all its entries. A lookup computes the hash of the key, jumps to the index, and compares the stored key with the one requested. When the hash function spreads keys evenly, each operation touches only a few entries on average.
+
+Different keys can produce the same index, and this event is called a collision. Chaining handles collisions by storing a small list of entries at each index. Open addressing handles them by probing other indexes according to a fixed rule, such as checking the next slot, until an empty slot is found or the key is located.
+
+The quality of the hash function matters. A poor function that sends many keys to the same index turns the table into something close to a single list. Good hash functions mix the bits of the key thoroughly so that small changes in the key produce very different results.
+
+The load factor is the ratio of stored entries to array slots. As it grows, collisions become more frequent. Most implementations resize the array when the load factor passes a threshold and then rehash every entry into the larger array.

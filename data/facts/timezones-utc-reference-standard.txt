@@ -1,0 +1,11 @@
+Coordinated Universal Time (UTC)
+
+Coordinated Universal Time is the primary time standard used around the world.
+UTC is kept by atomic clocks and is coordinated with astronomical time.
+UTC does not observe daylight saving time.
+Occasionally a leap second is added to UTC to keep it close to Earth's rotation.
+Local time zones are commonly expressed as offsets from UTC, such as UTC plus two hours.
+Aviation, shipping and internet systems often record timestamps in UTC.
+UTC replaced Greenwich Mean Time as the basis for civil time in the mid twentieth century.
+Because UTC has no daylight saving changes, it provides a stable reference for scheduling across zones.
+Many computer systems store times internally in UTC and convert them to local time only for display.

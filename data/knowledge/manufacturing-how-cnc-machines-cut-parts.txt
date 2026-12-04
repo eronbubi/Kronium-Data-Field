@@ -1,0 +1,11 @@
+How CNC machines cut parts
+
+A CNC machine cuts parts from a solid block of material by following instructions written in code. Instead of a person guiding the cutting tool by hand, the machine moves along a path specified in the program.
+
+The process starts with a computer-aided design model of the part. Software called a computer-aided manufacturing program converts the design into toolpaths, which describe exactly where the cutter should move and how fast it should spin. These paths are translated into machine commands, often using a language called G-code.
+
+The raw material, called stock, is clamped to the machine bed or a rotating fixture. The cutting tool is then loaded into the spindle. Milling machines rotate the tool and move it along several axes, while lathes rotate the stock and move a fixed tool against it.
+
+As the machine runs, the tool removes material in layers. Coolant is often sprayed onto the cut to control heat, keep the tool from wearing out quickly, and wash away small pieces of metal called chips.
+
+When the program is finished, the part is measured to check that it matches the design within a required tolerance. Because the same program can be run again and again, CNC machining is well suited to producing many identical parts.

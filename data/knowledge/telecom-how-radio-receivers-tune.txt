@@ -1,0 +1,9 @@
+How Radio Receivers Tune In
+
+A radio antenna is exposed to many signals at once, from stations across a wide range of frequencies. A receiver must pick out just one of them. The first step is a tuned circuit, which combines a coil and a capacitor. Together they resonate at a particular frequency, much like a playground swing responds most strongly when pushed at its natural rhythm. Turning the tuning control changes the resonant frequency, so the circuit favors one station and rejects most of the others.
+
+Many modern receivers use a method called superheterodyne tuning. The chosen signal is mixed with a signal from a local oscillator, which shifts it to a fixed intermediate frequency. Filtering and amplifying the signal at this single frequency is much easier to do well than doing it across the whole band. Once the signal is at this stable intermediate frequency, the receiver can process it with high selectivity.
+
+The next step is demodulation. Radio stations encode the sound they want to send by varying a property of the carrier wave, such as its amplitude in AM broadcasts or its frequency in FM broadcasts. The demodulator extracts the original audio signal from the carrier. That audio is then amplified and sent to a speaker.
+
+Digital radio works on the same principle of selecting a frequency band, but it decodes the carrier into digital data before converting it back into sound.

@@ -1,0 +1,13 @@
+How Wi-Fi Works
+
+Wi-Fi sends data as radio waves between a device and a nearby access point, which is usually part of a router. It follows the IEEE 802.11 family of standards, which define how radio signals are shaped and how devices take turns using the shared airwaves.
+
+Because the air is shared, several devices may try to transmit at the same moment. Wi-Fi reduces this problem with a method called carrier sense multiple access with collision avoidance. A device listens before it sends, and if the channel is busy it waits a short random interval before trying again. This lowers the number of collisions but cannot remove them entirely.
+
+Data is divided into frames. Each frame carries addressing information, the payload and error-checking bits. The access point receives frames from many devices and forwards them toward the wired network and the internet. In the other direction it transmits frames back to each device, and the receiving device checks the error bits to confirm the data arrived intact.
+
+Wi-Fi uses different radio bands, most commonly 2.4 GHz and 5 GHz, with 6 GHz available on newer equipment. Lower frequencies travel farther and pass through walls more easily, while higher frequencies allow wider channels and faster speeds over shorter distances.
+
+Security is handled by encryption. Modern networks use WPA2 or WPA3, which scramble the radio traffic so that someone nearby cannot read it without the network password.
+
+Wi-Fi is only the local part of the connection. Once traffic reaches the router, it leaves through the internet connection, which is a separate system that may use cable, fiber or cellular links.

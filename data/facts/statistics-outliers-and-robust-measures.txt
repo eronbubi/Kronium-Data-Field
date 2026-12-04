@@ -1,0 +1,10 @@
+Outliers and Robust Measures
+
+An outlier is a data value that lies far outside the pattern shown by most of the other values.
+Outliers can come from measurement errors, data entry mistakes, or genuinely unusual cases.
+A single outlier can change the mean of a small data set dramatically.
+For the values 10, 11, 12, 13 and 14, the mean is 12, but changing the last value to 100 raises the mean to 29.2.
+The median of the altered data set stays at 12, because it depends only on the middle value.
+A measure that is hardly affected by outliers is called robust.
+The median and the interquartile range are common examples of robust measures.
+Outliers should be investigated rather than deleted automatically, since some of them are real and important.

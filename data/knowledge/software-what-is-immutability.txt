@@ -1,0 +1,11 @@
+What Is Immutability
+
+An immutable value is one that cannot be changed after it has been created. Instead of modifying an existing value, a program creates a new value that contains the changes. Numbers, and strings in many languages, behave this way. For example, when a string is converted to uppercase, the original string keeps its old contents and a new string is returned.
+
+Immutability offers several benefits. Code that receives an immutable value can rely on it staying the same, which makes reasoning about the program simpler. Immutable values can be shared between parts of a program, and between threads, without locks, because no thread can change them underneath another.
+
+The main cost is that creating many new values can use more memory and processing time than updating a value in place. Naive copying of large structures would be too expensive, so many languages use persistent data structures. These share most of their internal parts between the old and new versions and copy only the portion that changed.
+
+Immutability is also a common feature of functional programming. Functions that do not change their inputs or any outside state are easier to test, to combine, and to run in parallel. Some languages make variables immutable by default and require an explicit keyword to allow changes.
+
+Immutability is not always the right choice. Some data, such as a large buffer being filled from a network stream, is naturally changed in place for efficiency. Programmers usually choose immutability where clarity and safety matter more than raw speed.

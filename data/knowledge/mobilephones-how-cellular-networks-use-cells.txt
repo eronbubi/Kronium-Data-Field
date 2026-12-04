@@ -1,0 +1,9 @@
+How cellular networks use cells
+
+A cellular network is built from many small coverage areas called cells. Each cell has a base station with antennas that send and receive radio signals to and from phones inside its area. Cells are arranged in a pattern so that neighboring areas overlap slightly, which keeps coverage continuous as people move.
+
+The idea of dividing coverage into cells was developed in the mid twentieth century. Earlier mobile radio systems used a single powerful transmitter that covered a large area. That design supported only a few users at a time. Smaller cells allowed the same radio frequencies to be reused in areas far enough apart, which greatly increased the number of users a network could serve.
+
+When a phone moves from one cell to another during a call, the network transfers the call to a new base station. This process is called handover. Modern networks manage handover automatically, so the user rarely notices it.
+
+Cell size depends on local demand. Dense cities use smaller cells with more base stations, while rural areas may rely on fewer and larger cells. The early history of mobile phones is closely tied to the development of this cell structure.

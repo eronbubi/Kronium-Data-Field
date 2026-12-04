@@ -1,0 +1,10 @@
+NoSQL Databases
+
+NoSQL is a broad term for database systems that do not rely primarily on fixed tables with relational joins.
+Document databases store records as structured documents, often in a format similar to JSON.
+Key value stores map each key directly to a value and are very simple to query.
+Column family databases store data in groups of columns that are often read together.
+Graph databases store nodes and the relationships between them as first class data.
+Many NoSQL systems favor horizontal scaling, which spreads data across many servers rather than relying on one large machine.
+Some NoSQL systems relax consistency guarantees so that writes can be accepted quickly even when servers cannot communicate.
+The name NoSQL is often read as not only SQL, since several of these systems offer query languages of their own.

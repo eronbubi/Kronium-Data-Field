@@ -1,0 +1,9 @@
+Alternatives to the standard color filter array
+
+Most digital cameras record color by placing a mosaic of red, green, and blue filters over the pixels of the sensor. This arrangement is simple and efficient, but each pixel captures only one color. The remaining color values must be estimated from neighboring pixels, which can introduce small errors in fine detail.
+
+Some manufacturers have developed alternative designs to address this limitation. One approach stacks three color-sensitive layers on top of each other, so each location records red, green, and blue at the same point. Silicon absorbs different wavelengths of light to different depths, which makes this stacked design possible. Each layer records a different color, and no mosaic is needed.
+
+Another approach uses different filter patterns, such as arrangements that include clear or white pixels to gather more brightness. These designs aim to improve sensitivity or reduce the artifacts that sometimes appear in fine repeating patterns.
+
+Monochrome sensors have no color filters at all. They record only brightness, which gives greater sharpness and sensitivity for the same pixel size. Photographers who want color from such a camera often use filters in front of the lens and combine several exposures.

@@ -1,0 +1,13 @@
+Database Indexes
+
+An index is an auxiliary data structure that lets a database find rows quickly without scanning an entire table. Most indexes are built on one or more columns. They store the column values in sorted order together with pointers to the matching rows.
+
+Many relational databases use B tree indexes by default. A B tree is a balanced tree with many children per node, so the database can reach any value after reading only a few pages from disk. Equality lookups, range queries, and sorted retrieval all benefit from this structure.
+
+Indexes speed up reads but slow down writes. Each insert, update, or delete that touches an indexed column must also update the index. Too many indexes waste storage and can make bulk loading noticeably slower.
+
+Choosing an index depends on the queries that run most often. A column used in a filter condition or a join condition is often a good candidate. A column with very few distinct values, such as a yes or no flag, is often a poor choice, because a condition on it still matches a large share of the rows.
+
+Databases use a query planner to decide whether an index is worth using. The planner estimates how many rows a condition will match. If that estimate suggests a large fraction of the table will be read anyway, a full table scan can be cheaper than following the index.
+
+A composite index covers several columns in a fixed order, and it helps queries that filter on its leading columns. Some systems also offer hash indexes, partial indexes that cover only some rows, and full text indexes for searching words within text.

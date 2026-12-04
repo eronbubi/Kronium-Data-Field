@@ -1,0 +1,11 @@
+What is a sequence
+
+A sequence is an ordered list of numbers, where each number has a definite position. The first number is written a1, the second a2, and in general the nth term is written an. Unlike a set, the order of terms in a sequence matters, and the same value may appear more than once at different positions.
+
+Sequences are often described by a rule. In an explicit formula, the nth term is calculated directly from its position. For example, an equals 2n plus 1 gives the odd numbers 3, 5, 7 and so on. In a recursive formula, each term is calculated from the previous one, together with a starting value. For example, a1 equals 1 and an equals an minus 1 plus 3 gives 1, 4, 7 and 10.
+
+Two important types of sequence are arithmetic and geometric. An arithmetic sequence adds a fixed common difference at each step, while a geometric sequence multiplies by a fixed common ratio. The sequence 1, 4, 7, 10 is arithmetic with difference 3, and the sequence 2, 6, 18, 54 is geometric with ratio 3.
+
+A sequence can be finite, with a last term, or infinite, continuing without end. Infinite sequences raise the question of whether their terms approach a particular value. If they do, the sequence converges to that limit. The sequence 1 divided by n approaches 0 as n becomes large.
+
+Sequences appear in many areas, including population models, computer algorithms, and the digits of decimal expansions. Summing the terms of a sequence gives a series, which is a separate but closely related concept.

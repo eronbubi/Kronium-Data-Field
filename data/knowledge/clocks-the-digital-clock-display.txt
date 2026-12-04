@@ -1,0 +1,9 @@
+The digital clock display
+
+A digital clock shows the time as numbers rather than as the positions of hands on a dial. Instead of relying on gears to move a pointer, a digital clock uses an electronic counter that tracks seconds, minutes, and hours. The counter is driven by a stable oscillator, most often a quartz crystal, which produces a regular series of pulses.
+
+Each pulse advances the counter by one step. When the seconds count reaches sixty, it resets to zero and increments the minutes, and the same process carries over to the hours. Logic circuits perform these carries, so the display is always consistent with the total count.
+
+The numbers are shown on a screen. Early digital clocks used light-emitting diodes arranged in seven segments, which could be lit in different combinations to form each digit. Liquid crystal displays later replaced many of these because they used less power. Modern devices often show the time on a full graphical screen.
+
+Digital clocks are very accurate and easy to read, but they need a steady power supply to keep counting. Many devices include a small backup battery so the time is retained during power outages.

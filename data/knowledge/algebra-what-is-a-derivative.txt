@@ -1,0 +1,11 @@
+What is a derivative
+
+A derivative measures how fast a quantity changes as its input changes. It is one of the two central ideas of calculus, the other being the integral. For a function f of x, the derivative is another function, usually written f prime of x or as dy over dx, that gives the rate of change at every point.
+
+Geometrically, the derivative at a point is the slope of the tangent line to the graph at that point. A tangent line touches the curve at one point and has the same direction as the curve there. The idea is made precise by a limit: the slope of a secant line through two nearby points is found, and the second point is moved closer and closer to the first.
+
+For simple functions, derivatives follow rules. The power rule says that the derivative of x to the power of n equals n times x to the power of n minus 1. So the derivative of x squared is 2x, and the derivative of x cubed is 3x squared. The derivative of a constant is zero, because a constant never changes.
+
+Derivatives of sums are the sums of derivatives, and derivatives of constant multiples keep the constant. The derivative of the sine function is the cosine function, and the derivative of the cosine function is negative sine.
+
+Derivatives have many uses. In physics, the derivative of position with respect to time is velocity, and the derivative of velocity is acceleration. In economics, derivatives describe how cost or profit changes with the number of items produced. Finding where a derivative equals zero helps locate maximum and minimum points of a function.

@@ -1,0 +1,8 @@
+GPS Clocks and Relativity Facts
+
+GPS satellite clocks must be corrected for effects predicted by Einstein's theories of relativity.
+Because the satellites are higher in Earth's gravity well, their clocks tick faster than clocks on the ground.
+Because the satellites move quickly, their clocks tick slower than clocks on the ground.
+Taken together, the gravitational effect is larger, so GPS clocks run about 38 microseconds per day faster than ground clocks before correction.
+Without correction, that small time difference would build up into position errors of roughly 10 kilometers within a day.
+GPS receivers and the control system apply the corrections so that satellite time matches time on the ground.

@@ -1,0 +1,11 @@
+The Imaginary Unit and Complex Numbers
+
+The imaginary unit, written i, is defined by a single property: when multiplied by itself, it gives negative one. Since no real number squared is negative, i lies outside the real number line. The name imaginary is historical and somewhat misleading, because the number is just as logically sound as any other.
+
+Using i, mathematicians build complex numbers, which have the form a + bi, where a and b are real numbers. The real part a sits on the horizontal axis of a plane, and the imaginary part b sits on the vertical axis. This picture, called the complex plane, lets geometric ideas about rotation and distance apply to algebra.
+
+Multiplication by i has a clear geometric effect. Multiplying a point by i turns it a quarter turn counterclockwise around the origin. Multiplying by i twice turns it a half turn, which matches the fact that i squared equals negative one.
+
+Complex numbers are essential in many fields. Electrical engineers analyze alternating current with them, and physicists use them in quantum mechanics and wave theory. Engineers often write j instead of i to avoid confusion with the symbol for current.
+
+Complex numbers also make algebra cleaner. Every polynomial of degree n with complex coefficients has exactly n roots when counted with multiplicity, a result known as the fundamental theorem of algebra. Without complex numbers, many equations would have no solutions at all, which is why the imaginary unit remains a central tool.

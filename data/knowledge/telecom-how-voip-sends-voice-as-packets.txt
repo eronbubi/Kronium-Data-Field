@@ -1,0 +1,9 @@
+How VoIP Sends Voice as Packets
+
+Voice over IP systems send speech across the internet by breaking it into small units of digital data called packets. Each packet carries a portion of the sound along with addressing information that tells the network where it should go. The packets travel independently and may take different routes, so they do not always arrive in the order they were sent.
+
+The process begins when a device captures the voice and converts it into digital samples. These samples are grouped into short segments, often covering only a few tens of milliseconds of speech, and each segment is compressed to reduce the amount of data. The compressed segment is then placed inside a packet and sent to the destination.
+
+Before a call can begin, the devices must set up a session. A signaling protocol, such as the Session Initiation Protocol, handles this step by finding the other party, agreeing on the audio format, and opening the channel for voice. When the call ends, the same protocol closes the session.
+
+At the receiving end, a jitter buffer collects arriving packets and reorders them. It holds them briefly so that small differences in arrival time do not cause gaps in the speech. Lost packets are concealed, usually by repeating or smoothing the nearby sound, so the listener hears a continuous voice. The decoder then turns the samples back into audio for the speaker.

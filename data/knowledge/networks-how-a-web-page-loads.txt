@@ -1,0 +1,11 @@
+How a Web Page Loads
+
+When you open a web page, your browser first needs to find the server that hosts it. It asks the Domain Name System for the IP address of the site's name, and the answer is stored for later use. With the address in hand, the browser opens a connection to the server, typically on port 443 for secure HTTPS traffic.
+
+For encrypted sites, the browser and server first perform a handshake. They agree on encryption settings and confirm the server's identity using a digital certificate. Only after this step does the browser send its request.
+
+The request is an HTTP message that names the page path and includes details such as the browser type and the language the user prefers. The server responds with a status code, such as 200 for success, followed by the page content, usually in HTML format.
+
+The HTML is only the starting point. As the browser reads it, it finds references to other resources such as style sheets, scripts and images. Each one may require another request, and the browser often fetches several at once over the same connection. Scripts can also request additional data after the page appears.
+
+The browser combines the HTML structure with the styles, arranges the elements on screen and draws the result. Modern pages are often served through content delivery networks, which keep copies of files on servers close to the user. This shortens the distance that data must travel and makes the page appear faster.

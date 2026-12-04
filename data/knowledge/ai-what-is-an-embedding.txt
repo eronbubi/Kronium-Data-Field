@@ -1,0 +1,11 @@
+What Is an Embedding?
+
+An embedding is a list of numbers, called a vector, that represents an item such as a word, sentence, image or user in a way that captures its meaning or characteristics. Items with similar meanings are placed close together in the vector space, and the distance between vectors can be used to measure how similar two items are.
+
+Embeddings are learned rather than designed by hand. A neural network is trained on a task, and the vectors it uses internally become the embeddings. For example, a model trained to predict words from their context learns vectors in which words that appear in similar contexts have similar vectors.
+
+Embeddings are useful because they turn complicated data into a form that mathematical methods can work with. A search system can compare the embedding of a query with the embeddings of documents and return the closest matches. A recommendation system can compare the embeddings of users and products to suggest items.
+
+The number of dimensions in an embedding is a design choice. Higher dimensions can capture more detail but require more storage and computation. Embeddings also reflect the data they were learned from, so biases in the training text or images can appear in the vectors.
+
+Modern language models produce contextual embeddings, in which the same word receives a different vector depending on the sentence it appears in. This allows the model to distinguish, for example, between a bank of a river and a bank that lends money.

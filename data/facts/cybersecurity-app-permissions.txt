@@ -1,0 +1,9 @@
+App Permissions Facts
+
+Mobile apps request permissions to access features and data on a device, such as location, contacts, photos, microphone, and camera.
+Each permission should match the purpose of the app, so a flashlight app has little reason to ask for contacts.
+Phone operating systems allow permissions to be granted only while the app is in use, which limits background tracking.
+Revoking a permission in the device settings does not delete data that the app already collected, so related account data may need separate review.
+Apps from unofficial sources can request broad permissions while offering little functionality, which is a warning sign.
+Unused apps should be removed, because they can continue to hold permissions and receive updates that change their behavior.
+Browser extensions also request permissions, such as reading all web pages, and these should be reviewed with the same care.

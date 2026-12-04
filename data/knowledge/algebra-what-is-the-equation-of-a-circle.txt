@@ -1,0 +1,11 @@
+What is the equation of a circle
+
+A circle in a coordinate plane can be described by an algebraic equation. A circle is the set of all points that lie at a fixed distance, called the radius, from a fixed centre point. Using the distance formula, which comes from the Pythagorean theorem, this geometric definition turns into an equation.
+
+If the centre of the circle is at the origin, the point (x, y) is on the circle when its distance from the origin equals the radius r. Squaring both sides of the distance formula gives x squared plus y squared equals r squared. A circle of radius 5 centred at the origin therefore has the equation x squared plus y squared equals 25.
+
+If the centre is at a different point (h, k), the equation shifts to (x minus h) squared plus (y minus k) squared equals r squared. For example, the circle with centre (2, negative 1) and radius 3 has the equation (x minus 2) squared plus (y plus 1) squared equals 9.
+
+To find the centre and radius from a general equation, the terms in x and in y are grouped separately and each group is completed to a square. This is the same technique used to solve quadratic equations, which shows how different parts of algebra connect.
+
+Equations of circles are used in navigation, computer graphics and physics. A point is inside the circle when its distance from the centre is less than the radius, and outside when the distance is greater. This simple test helps determine whether a signal, a shape or an object lies within a given range.

@@ -1,0 +1,9 @@
+How HTTPS Protects Web Traffic
+
+HTTPS is the secure version of the web's basic communication protocol. It wraps ordinary web traffic inside an encrypted connection known as Transport Layer Security, or TLS. The padlock shown by a browser indicates that this protection is in use for the current site.
+
+When a browser connects to an HTTPS site, the two sides first perform a handshake. The server presents a digital certificate that states which domain it belongs to, and the certificate is signed by a certificate authority that browsers trust. The browser checks the signature, the domain name, and the expiration date. If these checks pass, the two sides agree on temporary encryption keys using asymmetric methods, then switch to faster symmetric encryption for the rest of the session.
+
+HTTPS provides three main protections. It encrypts the content of the traffic, so people on the same network cannot easily read passwords or messages. It verifies that the server is the one named in the certificate, which helps detect impostor sites. It also checks that the data has not been altered in transit.
+
+HTTPS does not guarantee that a website is honest or safe. A phishing site can obtain a valid certificate for its own domain name, so the padlock alone does not prove that the address is the one a user intended to visit. Users should still read the address carefully before entering credentials.

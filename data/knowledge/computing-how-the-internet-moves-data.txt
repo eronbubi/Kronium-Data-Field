@@ -1,0 +1,11 @@
+How the Internet Moves Data
+
+The internet is a global network of networks. For information to travel across it, data is cut into small pieces called packets. Each packet carries a header with the source and destination addresses and a sequence number, followed by a portion of the payload. Packets can take different routes and arrive out of order, and the receiving computer reassembles them.
+
+The rules for this process are defined by a set of protocols known as the Internet protocol suite, usually called TCP/IP. The Internet Protocol, or IP, handles addressing and routing. Every device on the network has an IP address. Version 4 addresses are 32-bit numbers, while version 6 addresses are 128 bits long, which provides a vastly larger pool of addresses.
+
+The Transmission Control Protocol, or TCP, works on top of IP. It establishes a connection, numbers each segment, requests retransmission of anything lost, and delivers data to the application in order. This reliability costs some speed. The User Datagram Protocol, or UDP, skips these guarantees and is used where speed matters more than perfect delivery, such as live video or online games.
+
+People rarely type IP addresses. The Domain Name System, or DNS, translates readable names such as example.com into IP addresses. A computer asks a DNS resolver, which may consult several servers in a hierarchy, before it can open a connection. Port numbers then direct incoming data to the right program on a machine. Web traffic typically uses port 80 for HTTP and port 443 for HTTPS.
+
+Routers are the devices that forward packets toward their destinations, choosing paths based on routing tables. No single central authority controls every route, which is part of why the network has proved so robust. The World Wide Web is only one service that runs on this infrastructure, alongside email and many other applications.

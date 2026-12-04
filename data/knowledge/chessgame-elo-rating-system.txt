@@ -1,0 +1,9 @@
+The Elo rating system in chess
+
+The Elo rating system is a method for estimating the relative skill of players in games such as chess. It was developed by the physicist Arpad Elo and is now used by chess federations around the world. Each player has a numerical rating, and higher ratings indicate stronger players.
+
+The system updates ratings after each game based on the expected result. If a player wins against a higher-rated opponent, their rating rises by a larger amount than if they beat a lower-rated opponent. Draws also affect ratings, and the size of the change depends on the difference between the two ratings.
+
+The expected score is calculated from the rating difference. A player rated 400 points higher than an opponent is expected to score about ninety percent of the points in a long run of games. This means ratings are designed to predict outcomes rather than simply count wins.
+
+Elo ratings are useful for organizing tournaments, pairing players, and tracking progress over time. However, ratings are only estimates and can change as players improve or decline. A rating reflects performance within a particular pool of players, so comparisons across different rating pools are not always exact.

@@ -1,0 +1,9 @@
+Origins of Object-Oriented Programming
+
+Object-oriented programming organizes software around objects, which combine data with the operations that act on that data. Although the idea is now common in many languages, its roots lie in research from the 1960s and 1970s.
+
+Simula, developed in Norway in the 1960s, introduced classes and objects in order to model simulations. Its concepts influenced later designers who wanted programs to reflect the structure of the systems they described. Simula is often regarded as an important precursor to the object-oriented approach.
+
+In the 1970s, researchers at Xerox PARC developed Smalltalk. This language treated nearly everything as an object and relied on messages sent between objects to perform work. Smalltalk also came with an interactive environment, which made it possible to change programs while they ran. Its design helped define what many people think of as pure object-oriented programming.
+
+Over time, languages such as C++, Java and Python adopted objects in different ways, combining them with other paradigms. Some used classes and inheritance heavily, while others emphasized interfaces or composition. The original ideas from Simula and Smalltalk continue to shape how programmers think about modularity and organization.

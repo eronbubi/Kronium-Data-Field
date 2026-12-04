@@ -1,0 +1,9 @@
+How Cantor showed some infinities are larger
+
+Before the work of Georg Cantor, many mathematicians regarded infinity as a single concept with no sizes. Cantor, working in the 1870s and 1880s, showed that infinite sets can differ in size, and he developed a way to compare them.
+
+Two sets have the same size if their members can be paired one to one. The whole numbers and the even numbers have the same size in this sense, because each whole number n can be paired with the even number 2n. Sets with this property are called countable.
+
+Cantor then proved that the real numbers cannot be listed in such a pairing. His best known argument is called the diagonal argument. Suppose someone claims to have listed all the real numbers between zero and one in a table of decimal expansions. Cantor builds a new number by choosing each digit to differ from the digit on the diagonal of the table. This new number differs from every number in the list at least at one digit, so the list was incomplete.
+
+Because no list can capture all the real numbers, their size is strictly greater than the size of the whole numbers. Cantor's method showed that there is an endless hierarchy of infinite sizes. The question of whether any size lies between these two sizes is discussed in the continuum hypothesis.

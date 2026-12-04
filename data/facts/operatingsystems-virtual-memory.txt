@@ -1,0 +1,10 @@
+Virtual memory
+
+Virtual memory gives each process the illusion of its own large, private address space.
+The operating system maps virtual addresses to physical memory with the help of the memory management unit.
+Memory is divided into fixed-size blocks called pages.
+When physical memory is full, the system can move less used pages to storage known as swap or a page file.
+A page fault occurs when a program accesses a page that is not currently in physical memory.
+Virtual memory keeps one process from reading or overwriting the memory of another process.
+Memory mapping can make a file appear as part of a program's address space.
+Reading from swap is much slower than reading from RAM, so heavy swapping slows a system down.

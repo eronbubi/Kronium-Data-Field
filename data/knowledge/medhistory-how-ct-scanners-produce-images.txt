@@ -1,0 +1,9 @@
+How CT Scanners Produce Images
+
+A conventional X-ray produces a single flat image in which overlapping structures can hide one another. Computed tomography was developed to solve this problem by taking many X-ray measurements from different angles and combining them into a detailed picture of a slice through the body.
+
+In a CT scanner, an X-ray tube and a set of detectors rotate around the patient. As they move, they record how much radiation passes through the body along many paths. Each measurement reflects the combined absorption of tissues along that line, such as bone, muscle, fat, and blood.
+
+A computer then uses mathematical reconstruction methods to work out how much each small volume of tissue absorbed the radiation. The result is a grid of values that can be displayed as a grayscale cross-sectional image. By moving the patient through the scanner, a series of slices can be built up into a three-dimensional picture.
+
+The mathematics behind this process was worked out independently by several researchers, and the first practical clinical scanner appeared in the early 1970s. Early machines were slow, but advances in computing and detector design have made modern scans fast and detailed. Doctors use CT scans to diagnose tumors, internal bleeding, infections, and injuries, and the technology is now one of the most common imaging methods in hospitals.

@@ -1,0 +1,9 @@
+How C Shaped Modern Syntax
+
+The C programming language, developed in the early 1970s, has had a lasting effect on how programmers write code. Its style of braces for blocks, semicolons ending statements, and familiar operators such as the equals sign for assignment and double equals for comparison can be seen in many later languages.
+
+C was designed to be close to the hardware while remaining more readable than assembly language. It offered control over memory through pointers and provided a small, relatively simple set of core constructs. This combination made it practical for writing operating systems and tools, and it became the language used to rewrite much of the Unix system.
+
+Because Unix spread widely among universities and companies, C spread with it. Programmers learned C and then carried its conventions into other projects. Languages such as C++, Java and C# adopted a syntax that closely resembles C, which made it easier for developers to move between them.
+
+C also influenced how language designers think about trade-offs. Its focus on efficiency and direct control contrasted with languages that prioritized safety or automatic memory management. Today, C remains important in areas such as operating systems, embedded devices and language implementation, and its influence continues in the syntax of much modern code.

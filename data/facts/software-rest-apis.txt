@@ -1,0 +1,10 @@
+REST APIs
+
+REST stands for Representational State Transfer, a style of designing web interfaces that was described by Roy Fielding in his doctoral dissertation in 2000.
+A REST API exposes resources, such as users or orders, that are identified by URLs.
+Clients act on resources with standard HTTP methods, such as GET to read, POST to create, PUT or PATCH to update, and DELETE to remove.
+REST APIs are stateless, which means each request must contain all the information the server needs to handle it.
+Responses usually carry a representation of the resource, most often in JSON.
+Caching is supported naturally when responses to GET requests are marked as cacheable.
+REST is a style and not a formal standard, so two APIs described as RESTful may still differ in many details.
+Some systems use alternatives such as GraphQL or remote procedure calls when their needs do not fit the resource model well.

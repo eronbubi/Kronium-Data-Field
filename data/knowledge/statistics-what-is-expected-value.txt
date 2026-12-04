@@ -1,0 +1,11 @@
+What Is Expected Value
+
+Expected value is the average outcome of a random process when it is repeated many times. It is calculated by multiplying each possible outcome by the probability of that outcome and then adding the products together. The result is a single number that summarizes where the process tends to be over the long run.
+
+Consider a fair six-sided die. Each face from 1 to 6 has a probability of one sixth. The expected value is the sum of each face multiplied by one sixth, which gives 21 divided by 6, or 3.5. No single roll can produce 3.5, but the long-run average of many rolls approaches that value.
+
+Expected value is useful for comparing choices under uncertainty. Imagine a game that costs 5 units to play and pays 20 units with a probability of one in five, and nothing otherwise. The expected payout is 20 multiplied by one fifth, which equals 4. Because 4 is less than the cost of 5, the average player loses money over many plays.
+
+It is important to remember that expected value describes an average and says nothing about any single outcome. A person might win a large prize on one play or lose everything. Two options with the same expected value can still have very different levels of risk, which is why statisticians also look at the spread of the possible outcomes.
+
+Expected value appears throughout statistics, insurance, economics and science. It is one of the basic building blocks for more advanced ideas such as variance and expected loss.

@@ -1,0 +1,11 @@
+How a Pendulum Keeps Time
+
+A pendulum is a weight hanging from a pivot that swings back and forth. Its usefulness as a timekeeper comes from a remarkable regularity: for small swings, the time taken to complete one full swing, called the period, depends mostly on the length of the pendulum and the strength of gravity. It does not depend strongly on how far the pendulum swings or on the mass of the bob.
+
+The restoring force that drives the motion comes from gravity. When the pendulum is displaced from its lowest point, the weight of the bob has a component that pulls it back toward the center. The further the pendulum is displaced, the stronger this component becomes, but for small angles the motion behaves almost exactly like simple harmonic motion, which is why the period stays nearly constant.
+
+The period is given by an expression that involves the square root of the length divided by the gravitational acceleration. A pendulum about one meter long has a period of roughly two seconds. Doubling the length increases the period by about the square root of two, while changing the mass of the bob has almost no effect.
+
+In the seventeenth century, Christiaan Huygens used this property to build the first accurate pendulum clock. A mechanical escapement, which releases the gear train in small steps, keeps the pendulum swinging and counts its oscillations. Pendulum clocks were the most accurate timekeepers for centuries before quartz and atomic clocks.
+
+Real pendulums slow down because friction at the pivot and air resistance remove energy. Clocks replace this lost energy with a weight or spring, so the swing continues steadily.

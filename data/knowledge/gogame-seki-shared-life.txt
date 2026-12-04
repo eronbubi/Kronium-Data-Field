@@ -1,0 +1,11 @@
+Seki and shared life in Go
+
+Seki is a situation in which two opposing groups share liberties in such a way that neither can capture the other.
+In a typical seki, each group has no eyes of its own, yet neither player can safely fill the shared empty points.
+If one side places a stone in the shared space, that stone would have no liberties and the opponent could capture it.
+Because neither group can be captured, both groups remain on the board and are considered alive.
+Seki is handled differently in various rule sets, and the way it is scored can change the final result.
+Under Japanese scoring, the empty points inside a seki are normally not counted as territory for either side.
+Players must recognize seki carefully, since mistaking it for a dead group can lead to an incorrect count.
+Seki often appears in complicated fights along the edges and corners of the board.
+Understanding seki helps players see that life in Go depends on the shape of stones and liberties, not only on the number of stones present.

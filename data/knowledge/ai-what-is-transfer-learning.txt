@@ -1,0 +1,11 @@
+What Is Transfer Learning?
+
+Transfer learning is a method in which a model trained on one task is reused as the starting point for a different but related task. Instead of training a model from random weights, the practitioner begins with weights learned from a large source dataset and adapts them to the new problem.
+
+The approach works because many useful features are general. A network trained to recognize images across thousands of categories learns to detect edges, textures and shapes that are also useful for recognizing medical scans or identifying plant species. The early layers of such a network are often kept as they are, while the later layers are retrained on the new data.
+
+Transfer learning is especially valuable when the target dataset is small. Training a large network from scratch usually requires many labeled examples, while a pretrained model can reach good performance with far fewer. It also reduces the computing time needed for training.
+
+There are several ways to apply it. The simplest is feature extraction, where the pretrained network is frozen and only a new output layer is trained. Fine-tuning goes further by updating some or all of the pretrained weights with a small learning rate, which adapts the network to the new task.
+
+Transfer learning is now standard practice in computer vision and natural language processing. Large pretrained language models are routinely adapted to specialized tasks in this way.

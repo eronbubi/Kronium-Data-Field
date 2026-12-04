@@ -1,0 +1,11 @@
+What Is a Graph Data Structure
+
+A graph is a data structure made of vertices, which are the items being connected, and edges, which are the links between pairs of vertices. Graphs model many everyday systems, including road networks, social connections, computer networks, and dependencies between software modules.
+
+Edges can be directed, meaning they point from one vertex to another, or undirected, meaning they connect both ways. Edges can also carry weights, such as distances or costs. A graph with no cycles that has directed edges is called a directed acyclic graph, and it is often used to represent task orders and build dependencies.
+
+There are two common ways to store a graph in memory. An adjacency list keeps, for each vertex, a list of the vertices it connects to. This is compact when most vertices have few neighbors. An adjacency matrix uses a table with one row and one column per vertex, where each cell records whether an edge exists. It makes checking a single edge fast but uses more space for sparse graphs.
+
+Two basic traversal methods visit all reachable vertices. Breadth first search explores vertices in rings of increasing distance from the start, using a queue. Depth first search follows one path as far as it can go before backtracking, using a stack or recursion.
+
+Graph algorithms solve practical problems. Shortest path algorithms, such as Dijkstra's method for graphs with non negative weights, find the cheapest route between vertices. Topological sorting orders the tasks of a directed acyclic graph so that every task comes after its prerequisites.

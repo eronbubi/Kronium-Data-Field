@@ -1,0 +1,11 @@
+How Confidence Intervals Work
+
+A confidence interval is a range of values that is calculated from a sample to estimate an unknown value in a population. Instead of giving a single estimate, such as an average height of 170 centimeters, the interval gives a range, such as 168 to 172 centimeters, that reflects the uncertainty of the estimate.
+
+The confidence level describes the method, not any single interval. A 95 percent confidence level means that if the same sampling and calculation procedure were repeated many times, about 95 percent of the resulting intervals would contain the true population value. For any one calculated interval, the true value is either inside it or outside it, and the 95 percent figure does not describe that single result.
+
+The width of the interval depends on three things. It becomes narrower when the sample size increases, when the data varies less, and when the confidence level is lower. A higher confidence level requires a wider interval to capture the true value more often.
+
+A common way to build an interval for a mean is to take the sample mean and add and subtract a margin. The margin equals a critical value multiplied by the standard error. The critical value for a 95 percent level with a large sample is close to 1.96, which comes from the normal distribution.
+
+Confidence intervals are often more informative than a simple yes or no test result, because they show both the likely size of an effect and how precisely it was measured. When two intervals overlap heavily, the difference between the two groups is often uncertain.

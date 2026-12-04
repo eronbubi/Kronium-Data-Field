@@ -1,0 +1,11 @@
+Beam divergence and focusing
+
+A laser beam is never perfectly parallel. Even the best beams spread slightly as they travel, a property called divergence. The amount of divergence depends on the beam's diameter and on the wavelength of the light, with smaller and longer-wavelength beams generally spreading more for a given aperture.
+
+Divergence is limited by diffraction. Light passing through an aperture bends at its edges, and this bending sets a minimum spread that no ideal optical system can avoid. Lasers with a nearly ideal output, described as having good beam quality, come close to this diffraction limit.
+
+Focusing a laser beam with a lens concentrates its energy into a small spot. The smallest achievable spot size is set by the wavelength and the focusing angle. Tighter focusing produces higher intensity at the focus, which is why laser cutting and welding depend on careful lens selection.
+
+A lens can also collimate a beam, meaning it reduces divergence by placing the source at the lens focal point. This is how many laser pointers and beam expanders produce a more parallel output.
+
+Because the beam spreads over distance, a laser pointer's dot looks larger on a distant wall than on a nearby surface. Understanding divergence helps engineers design systems that keep beams tightly focused or spread them to cover a desired area.

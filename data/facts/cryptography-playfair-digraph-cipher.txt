@@ -1,0 +1,8 @@
+The Playfair cipher
+
+The Playfair cipher encrypts pairs of letters instead of single letters.
+It uses a five by five grid built from a keyword and the remaining alphabet letters.
+Charles Wheatstone devised the cipher in 1854, and it was named after Lord Playfair, who promoted its use.
+Because it encrypts digraphs, it hides single-letter frequencies better than a simple substitution.
+British forces used Playfair in the First and Second World Wars for tactical messages.
+Playfair can still be broken with pair frequency analysis when messages are long.

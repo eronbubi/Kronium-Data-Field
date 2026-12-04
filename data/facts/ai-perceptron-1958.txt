@@ -1,0 +1,7 @@
+The perceptron is one of the earliest neural network models and was developed by Frank Rosenblatt in the late 1950s.
+A perceptron takes several numeric inputs, multiplies each input by a weight, and gives one of two outputs depending on whether the weighted sum passes a threshold.
+Rosenblatt's perceptron could learn its weights from labeled examples instead of having them programmed by hand.
+The Mark I Perceptron was a hardware machine built to run this learning method on image inputs.
+In 1969 Marvin Minsky and Seymour Papert published the book Perceptrons, which showed that a single-layer perceptron cannot compute the XOR function.
+The limitations described in that book are often cited as one reason for reduced interest in neural networks during the following decade.
+Multi-layer networks trained with backpropagation later overcame this limitation and became central to modern AI.

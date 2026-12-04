@@ -1,0 +1,8 @@
+Logic gates from transistors
+
+A logic gate is a circuit that performs a basic Boolean operation on binary signals.
+Common gates include AND, OR, NOT, NAND and NOR.
+NAND and NOR gates are called universal because any logic function can be built from them.
+A NAND gate can be made from two transistors in series and two in parallel in CMOS form.
+Logic gates are combined to form adders, memory cells and processors.
+Transistors in logic gates usually operate as switches rather than amplifiers.

@@ -1,0 +1,11 @@
+What P versus NP asks
+
+Computer scientists sort computational problems by how much work is needed to solve them. The class P contains problems that can be solved by an algorithm in a time that grows at a manageable rate as the input gets larger, such as sorting a list of numbers.
+
+The class NP contains problems where a proposed solution can be checked quickly. A famous example is the travelling salesman problem, where one asks whether a route through many cities has a total length below a given limit. Checking a given route is easy, but finding the best route by brute force can take an enormous amount of time.
+
+The P versus NP question asks whether every problem whose solutions can be checked quickly can also be solved quickly. Most researchers believe the answer is no, meaning that P and NP are different, but no proof has been found.
+
+Stephen Cook and Leonid Levin independently introduced the idea of NP-complete problems in the early 1970s. These are the hardest problems in NP, and if any one of them could be solved quickly, then every problem in NP could be solved quickly too.
+
+The question is one of the seven Millennium Prize Problems, and a correct solution carries a prize of one million US dollars. Its answer would affect cryptography, scheduling, and many other fields.

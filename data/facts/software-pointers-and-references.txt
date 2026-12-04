@@ -1,0 +1,10 @@
+Pointers and References
+
+A pointer is a value that holds the memory address of another value.
+Dereferencing a pointer means following the stored address to read or change the value stored there.
+Pointers allow several parts of a program to refer to the same data without copying it.
+In C and C++, pointers are explicit, and the programmer can perform arithmetic on them to step through arrays.
+A null pointer holds a special value that means it does not point to any valid object.
+Using a pointer after the memory it refers to has been freed is a serious bug called a use after free error.
+Many modern languages offer references, which act like safe names for objects and cannot be made to point at arbitrary addresses.
+Rust uses ownership and borrowing rules checked at compile time to prevent many pointer related memory errors.

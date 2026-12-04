@@ -1,0 +1,11 @@
+How territory is scored in Go
+
+Go is a game in which two players try to control more of the board than their opponent. Players alternate placing stones on the intersections of a grid. Once placed, stones stay where they are unless they are captured.
+
+A stone or group of stones is captured when all of its adjacent empty points are filled by the opponent. Captured stones are removed and counted for scoring. Players often set up a structure that is hard to capture, which is called living.
+
+At the end of the game, territory is counted as the empty points surrounded by a single player's stones. Each captured stone and each territory point usually adds to a player's total. Komi is a fixed number of points given to the player who moves second. It balances the advantage of moving first.
+
+Scoring methods differ between rule sets, but the central idea remains the same. The player with the higher total at the end wins. Because the board is large and the moves are flexible, many games are decided by small margins.
+
+Go is studied for its depth. Its simple rules lead to very complex positions, which is one reason the game has remained popular for many centuries.

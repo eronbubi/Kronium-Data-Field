@@ -1,0 +1,11 @@
+How radar works
+
+Radar is a system that detects objects and measures their distance, direction and often their speed by using radio waves. A radar station has a transmitter that sends out short bursts of radio energy, and a receiver that listens for the faint reflections that come back from objects in the path of the beam.
+
+The basic principle is simple. Radio waves travel at the speed of light, so the time between sending a pulse and receiving its echo tells the radar how far away the object is. The distance equals the travel time multiplied by the speed of light, divided by two, because the wave has to travel out and back.
+
+The direction of an object is found from the orientation of the antenna when the echo arrives. Most antennas focus the beam into a narrow shape, so the radar can tell roughly where the reflection came from. Rotating antennas sweep the beam around in a circle, which allows a continuous picture of the surrounding area to be built up.
+
+The strength of the echo depends on the size, shape and material of the target. Metal objects, such as aircraft and ships, reflect radio waves strongly. Rain, snow and birds reflect them more weakly, and operators must learn to separate these unwanted echoes from real targets.
+
+Modern radar systems often use the Doppler effect to measure how fast a target is moving toward or away from the antenna. This information is useful in air traffic control, weather forecasting and traffic enforcement.

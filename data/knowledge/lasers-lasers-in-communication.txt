@@ -1,0 +1,11 @@
+Lasers in communication
+
+Modern long-distance communication depends heavily on light traveling through thin glass fibers. Lasers provide the light source for these systems, turning electrical signals into rapid pulses of light that carry data across continents and under oceans.
+
+In a typical fiber link, a semiconductor laser is modulated by the signal. Changing its output on and off, or varying its intensity or phase, encodes digital information. The modulated light enters an optical fiber, where it reflects along the core through total internal reflection.
+
+Semiconductor lasers suit this role because they are small, efficient, and can be switched at very high speeds. Their wavelength is chosen to match the region where glass fiber loses the least light, typically in the near-infrared.
+
+Along the route, the signal weakens and must be strengthened. Optical amplifiers, often doped with rare earth elements, boost the light without first converting it to electricity. This allows long chains of fiber to operate with fewer electronic repeaters.
+
+Many fibers carry several laser channels at once, each at a slightly different wavelength. This technique, called wavelength-division multiplexing, multiplies the capacity of a single fiber and is a key reason fiber networks can carry such large amounts of data.

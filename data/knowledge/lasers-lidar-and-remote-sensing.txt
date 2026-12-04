@@ -1,0 +1,11 @@
+Lidar and remote sensing with lasers
+
+Lidar stands for light detection and ranging. It uses laser pulses to build precise measurements of distance and the shape of objects or terrain. A lidar instrument emits short pulses and records the light that returns after reflecting from surfaces. The time between emission and return gives the distance, and many pulses together create a detailed three-dimensional map.
+
+Airborne lidar systems mounted on aircraft are used to map landscapes, forests, and coastlines. Because the laser can detect multiple returns from a single pulse, it can measure both the top of a tree canopy and the ground beneath it.
+
+Lidar also appears in autonomous vehicle sensing, where it helps detect nearby objects, and in atmospheric research, where it measures particles, clouds, and gases. Different wavelengths interact with the air and surfaces in different ways, so the choice of laser depends on the task.
+
+Lidar measurements depend on the reflectivity of the target and on atmospheric conditions. Dense fog or heavy rain can scatter the pulses and reduce the range of the system.
+
+Remote sensing with lasers offers precision that complements radar and camera-based methods, because it works at fine spatial scales and can operate at night.

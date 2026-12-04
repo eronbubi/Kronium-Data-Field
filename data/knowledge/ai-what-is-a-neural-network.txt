@@ -1,0 +1,11 @@
+What Is a Neural Network
+
+A neural network is a type of machine learning model whose structure is loosely inspired by the way neurons connect in the brain. The comparison is only a rough analogy. A neural network is really a mathematical function built from many simple units, usually called neurons or nodes, arranged in layers.
+
+Each unit receives several numbers as input, multiplies each input by a weight, adds the results together with a bias term, and passes the total through an activation function. The activation function introduces nonlinearity, which allows the network to represent complicated patterns rather than only simple straight-line relationships.
+
+The units are typically organized into an input layer, one or more hidden layers, and an output layer. The input layer holds the raw data, such as the pixel values of an image. Each hidden layer transforms the output of the previous layer, and the final layer produces the prediction, such as a probability that an image shows a cat.
+
+The weights and biases are the adjustable parts of the model. At the start they are usually set to small random values, so the network initially makes poor predictions. Training is the process of changing these numbers so that the outputs better match known correct answers.
+
+Networks with many hidden layers are called deep neural networks, and the term deep learning refers to the broader family of methods for training such models. Neural networks are now used in speech recognition, machine translation, image classification and many other areas.

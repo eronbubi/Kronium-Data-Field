@@ -1,0 +1,11 @@
+What Fourier series are
+
+A Fourier series is a way of writing a periodic function as a sum of simple sine and cosine waves. A periodic function repeats its values over and over at regular intervals, such as a sound wave from a steady musical note or a daily temperature cycle.
+
+Joseph Fourier studied the flow of heat in the early 1800s and proposed that many functions could be built from sine and cosine terms. He presented this idea in a memoir in 1807, and the work was published later. The claim was controversial at first, and mathematicians gradually clarified in what sense the sum converges to the original function.
+
+Each term in the series has a frequency, which is a multiple of the basic frequency of the function. The coefficients of the terms describe how strongly each frequency contributes to the whole. This breakdown of a signal into its frequency components is called Fourier analysis.
+
+Fourier analysis is used across science and engineering. It is used to compress audio and images, to study vibrations in structures, to analyze radio signals, and to solve many partial differential equations.
+
+The idea shows that a complicated repeating pattern can be understood as a combination of pure waves with simple shapes.

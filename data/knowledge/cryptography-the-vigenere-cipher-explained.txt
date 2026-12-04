@@ -1,0 +1,11 @@
+The Vigenere cipher explained
+
+The Vigenere cipher is a polyalphabetic substitution method that uses a keyword to determine how each letter is shifted. The keyword is repeated along the length of the message, and each key letter sets the shift for the plaintext letter beneath it. A key letter A produces no shift, while a key letter B shifts by one place, and so on.
+
+Because the same plaintext letter can be encrypted in different ways depending on its position, the cipher hides the letter frequencies that make simple substitution easy to break. For many centuries it had a reputation for strength, which led to its popular nickname in French, meaning indecipherable cipher.
+
+The security of the Vigenere cipher depends on the length and randomness of the keyword. A short or repeated keyword leaves patterns in the ciphertext. In the nineteenth century, Charles Babbage and Friedrich Kasiski independently developed methods for finding repeated groups of letters. The distances between these repeats often reveal the keyword length.
+
+Once the length is known, the message can be split into groups that were all encrypted with the same shift. Each group behaves like a simple Caesar cipher and can be solved by frequency analysis. This two-stage attack made the Vigenere cipher far less secure than its reputation suggested.
+
+The cipher remains a useful teaching example. It shows how a keyed system can be stronger than a simple one, and how a short key still leaves exploitable structure. Modern cryptography addresses these issues with long, random keys and well-studied mathematical designs.

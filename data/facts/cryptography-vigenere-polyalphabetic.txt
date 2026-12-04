@@ -1,0 +1,8 @@
+The Vigenere cipher
+
+The Vigenere cipher uses a keyword to choose a different shift for each letter.
+Each letter of the keyword sets how far the matching plaintext letter is shifted.
+The cipher was described in the sixteenth century, though it is named after Blaise de Vigenere.
+For a long time it was considered unbreakable, which gave it the nickname le chiffre indechiffrable.
+Kasiski examination in the nineteenth century found repeated patterns that revealed the keyword length.
+Once the key length is known, each group of letters can be attacked like a simple shift cipher.

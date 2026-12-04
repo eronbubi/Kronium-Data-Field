@@ -1,0 +1,9 @@
+How Quantum Computers Work
+
+A quantum computer is a machine that processes information using quantum mechanics. Its basic unit is the qubit. Where a classical bit is either 0 or 1, a qubit can be placed in a superposition of both values, described by a combination of two complex amplitudes. Several qubits together can represent a combined state that grows exponentially with the number of qubits.
+
+Quantum computation works by manipulating these amplitudes with carefully designed operations, called gates. Gates can create superposition and entanglement between qubits. The goal of an algorithm is to arrange the operations so that amplitudes for wrong answers cancel out through interference, while amplitudes for correct answers reinforce each other. When the qubits are finally measured, the result is most likely to be a correct answer.
+
+This design gives quantum computers an advantage for certain problems rather than for all tasks. Peter Shor showed in 1994 that a sufficiently large quantum computer could factor large numbers far faster than known classical methods, which matters for some forms of encryption. Lov Grover showed in 1996 that quantum search gives a quadratic speedup over checking items one by one. For everyday tasks such as word processing, a quantum computer offers no benefit.
+
+The main difficulty is that qubits are fragile. Interaction with the environment causes decoherence, which destroys the quantum information. Researchers reduce this problem by isolating qubits, cooling them, and using quantum error correction, which spreads the information of one logical qubit across many physical qubits. Building machines large enough to run important algorithms reliably is an active area of engineering and research.

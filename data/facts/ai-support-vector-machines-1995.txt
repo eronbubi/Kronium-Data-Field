@@ -1,0 +1,6 @@
+Support vector machines are supervised learning models that find a separating boundary with the largest possible margin between classes.
+The support vectors are the training examples that lie closest to the boundary and determine its position.
+Corinna Cortes and Vladimir Vapnik introduced the soft-margin support vector network in a 1995 paper.
+Support vector machines can use kernel functions to learn boundaries that are not straight lines in the original input space.
+Kernel functions compute similarities between examples without explicitly building the transformed feature vectors.
+Support vector machines were a popular choice for classification before deep learning became dominant on many tasks.

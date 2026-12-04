@@ -1,0 +1,13 @@
+How the distance formula works
+
+The distance formula gives the straight-line distance between two points on a coordinate plane. It is a direct application of the Pythagorean theorem, and it is one of the most useful tools in analytic geometry, which describes shapes using coordinates.
+
+Suppose two points are at (x1, y1) and (x2, y2). Imagine a right triangle with these points at two of its corners. The horizontal leg of this triangle has length equal to the difference in x values, and the vertical leg has length equal to the difference in y values. The distance between the points is the hypotenuse of this triangle.
+
+The Pythagorean theorem then says that the distance squared equals the horizontal leg squared plus the vertical leg squared. Taking the square root gives the distance formula: distance equals the square root of the quantity x2 minus x1, squared, plus the quantity y2 minus y1, squared.
+
+For the points (1, 2) and (4, 6), the horizontal difference is 3 and the vertical difference is 4. The distance is the square root of 9 plus 16, which equals 5. Notice that the order of subtraction does not matter, because each difference is squared.
+
+The same formula can be used to show that a shape is a particular type of figure. If three points are the corners of a triangle with all three distances equal, the triangle is equilateral. If the squared distances satisfy the Pythagorean relation, the triangle contains a right angle.
+
+Distance formulas are used in mapping, in computer games to detect collisions, and in data science to measure similarity between points.

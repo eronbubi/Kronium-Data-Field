@@ -1,0 +1,11 @@
+How Content Delivery Networks Work
+
+A content delivery network, or CDN, is a group of servers spread across many locations that store copies of web content. Its purpose is to shorten the distance between a visitor and the files they need, which reduces latency and spreads the load of popular websites across many machines.
+
+The main origin server of a website remains the authoritative source of its content. The CDN keeps copies of selected files, such as images, style sheets, scripts and video segments, on edge servers placed near population centers and internet exchange points. When the site's address is looked up, the name is usually directed to a nearby edge server rather than to the origin.
+
+When a visitor requests a file, the edge server checks whether it already has a copy. If it does, the server returns the file directly, which is called a cache hit. If it does not, the edge server fetches the file from the origin, stores a copy for future visitors and then returns it. This pattern means that the origin only handles a small fraction of the total traffic for popular content.
+
+Each cached item carries rules that say how long it may be kept before the edge server must check again. Website owners can purge items when they change, so that visitors see updated content quickly. Many CDNs also handle encryption, protect against traffic floods and choose the best route between the edge and the origin.
+
+CDNs became important as the web grew heavier with images and video. Their use helps explain why a popular site often loads quickly for people all over the world, even when its original server is far away.

@@ -1,0 +1,11 @@
+Transistor scaling
+
+Scaling refers to the practice of making transistors smaller over time. Smaller transistors can switch faster, use less energy per switch and allow more devices to fit on a chip of a given size. For decades, this steady shrinking was a major driver of improvements in computing.
+
+Engineers scale a transistor by reducing its key dimensions, including the gate length and the thickness of the gate insulator. Shorter channels allow current to flow more quickly, but they also introduce new problems that must be solved through changes in design.
+
+One such problem is leakage current. When a channel is very short or the insulator very thin, some current can flow even when the transistor is supposed to be off. This wastes power and generates heat, especially in portable devices.
+
+To address these issues, manufacturers introduced new structures. Among them are materials with a higher dielectric constant for the gate insulator, and three dimensional transistor shapes that wrap the gate around the channel. These designs give the gate better control over the channel.
+
+Scaling has become more difficult and expensive over time, so progress now depends on a combination of new materials, new structures and new ways of packaging chips together.

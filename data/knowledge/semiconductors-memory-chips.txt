@@ -1,0 +1,11 @@
+Memory chips
+
+Semiconductor memory stores binary information in arrays of tiny cells, each built from one or more transistors. Memory is central to nearly every electronic device, from phones to large data centers.
+
+Two broad categories are commonly distinguished. Volatile memory, such as the dynamic random access memory used as main memory in computers, loses its contents when power is removed. Non volatile memory keeps data without power, which is essential for storage devices.
+
+In dynamic memory, each bit is stored as an electric charge on a tiny capacitor, and a transistor acts as a gate to read or write that charge. Because the charge leaks away over time, the cells must be refreshed periodically.
+
+Flash memory uses a transistor with an isolated floating gate that can trap electrons. The stored charge changes the transistor threshold, which can be read as a one or a zero. Erasing and rewriting flash memory is done by moving charge onto or off the floating gate.
+
+Memory density has grown greatly as fabrication techniques have improved. Modern flash chips often stack many layers of cells vertically, which allows large capacities in a small area.

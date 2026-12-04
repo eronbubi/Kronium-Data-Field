@@ -1,0 +1,9 @@
+Smart Home Network Protocols
+
+Smart home devices use several different wireless protocols to communicate with one another and with controllers.
+Zigbee is a low-power mesh protocol that operates in the 2.4 GHz band and is common in lighting and sensors.
+Z-Wave is a low-power mesh protocol that uses sub-gigahertz radio frequencies, which helps it avoid crowded Wi-Fi channels.
+Thread is an IPv6-based mesh networking protocol designed for low-power devices.
+Matter is an interoperability standard, first published in 2022, that allows devices from different manufacturers to work together.
+Many smart home devices connect to a hub, which translates between protocols and the home network.
+Some smart devices use Wi-Fi directly, which is simpler to set up but can use more battery power.

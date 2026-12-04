@@ -1,0 +1,11 @@
+What Is a P-Value
+
+A p-value is a number that measures how surprising a set of observed data would be if a specific assumption were true. That assumption is called the null hypothesis, and it usually states that there is no effect, no difference, or no relationship between the things being compared.
+
+To find a p-value, a statistician first assumes the null hypothesis is true. Then the statistician calculates the probability of getting results at least as extreme as the results actually observed. A small p-value means that such results would be unlikely under the null hypothesis, which provides evidence against that assumption.
+
+A p-value is often misunderstood. It is not the probability that the null hypothesis is true, and it is not the probability that the result happened by chance in a general sense. It is a statement about the data under an assumed model, not a direct probability about the hypothesis itself.
+
+Many fields use a threshold of 0.05 to decide whether a result is statistically significant. This convention was popularized by the statistician Ronald Fisher, but it is only a convention and not a law of nature. A p-value of 0.04 and a p-value of 0.06 describe very similar amounts of evidence, even though one falls below the threshold and the other does not.
+
+P-values depend on sample size. A very large sample can produce a tiny p-value for an effect that is too small to matter in practice. For this reason, researchers usually report the size of the effect and its confidence interval together with the p-value.

@@ -1,0 +1,11 @@
+How the four color theorem was proved
+
+The four color theorem says that any map on a plane can be colored with four colors so that neighboring regions never share a color. Regions count as neighbors only if they share a boundary line, not just a single point.
+
+The proof strategy starts by considering a graph that represents the map, with one point for each region and an edge between neighbors. The key idea is to show that any map must contain at least one configuration from a fixed list of reducible configurations. A reducible configuration is a small group of regions that can always be handled, so that a coloring of the rest of the map can be extended to the whole map.
+
+Kenneth Appel and Wolfgang Haken worked out a list of well over one thousand configurations in the 1970s. Checking that each one was reducible required long computer calculations. Their proof was announced in 1976 and published in 1977.
+
+Because a person could not easily check the computer work by hand, some mathematicians disliked the proof. Later, Robertson, Sanders, Seymour and Thomas produced a simpler version that used fewer configurations and a more efficient computer check. Independent verification has since made the result widely accepted.
+
+The theorem was the first major problem solved with substantial help from computers.

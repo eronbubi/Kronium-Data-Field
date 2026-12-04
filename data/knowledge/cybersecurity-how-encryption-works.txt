@@ -1,0 +1,11 @@
+How Encryption Works
+
+Encryption is the process of converting readable data, called plaintext, into scrambled data, called ciphertext. Only someone holding the correct key can turn the ciphertext back into readable form. Encryption protects information stored on a device and information sent across networks.
+
+Modern encryption falls into two broad families. Symmetric encryption uses the same key to encrypt and decrypt, and it is fast enough to handle large amounts of data. Asymmetric encryption uses a pair of mathematically linked keys: a public key that anyone may know and a private key that only the owner keeps. Data encrypted with the public key can be read only with the matching private key. This arrangement lets strangers establish secure communication without first sharing a secret.
+
+Most real systems combine both. A secure website connection, for example, typically uses asymmetric methods to agree on a temporary shared key, then uses fast symmetric encryption for the actual data. Digital signatures work in a related way, using a private key to show that a message came from its claimed sender and was not altered.
+
+Encryption is only as strong as its key management. If an attacker obtains the key, the protection is lost, so keys must be stored securely. Full-disk encryption on laptops and phones protects stored data if a device is lost or stolen, provided the device is also locked with a strong passcode.
+
+Encryption has limits. It does not protect data after it has been decrypted on a compromised device, and it does not stop phishing or social engineering. It works best as one layer alongside software updates, strong authentication, and backups.

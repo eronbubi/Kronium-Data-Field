@@ -1,0 +1,9 @@
+End Effectors and Tools
+
+The end effector is the device attached to the last joint of a robot arm. It is the part that interacts with the task, so its design strongly affects what a robot can do. Common end effectors include grippers, suction cups, welding torches, paint sprayers, and screwdrivers. The same arm can perform very different jobs depending on which end effector is mounted.
+
+Grippers are the most common type. Mechanical grippers use fingers or jaws driven by electric motors or pneumatic pistons. They work well for rigid parts with known shapes. Vacuum grippers create suction against a flat surface, which suits boxes, panels, and sheets of material. Soft grippers use flexible materials that conform to an object, helping them handle irregular or delicate items.
+
+Engineers choose an end effector by considering the object's weight, size, shape, and surface, as well as the speed and precision the task requires. A gripper that holds a metal bolt may fail on a plastic bag, so many factories keep several tools and switch between them automatically.
+
+Tool changers make this possible. They are mechanical couplings with electrical and air connections that let a robot detach one tool and attach another in seconds. This flexibility lets a single robot cell handle several steps of a manufacturing process.

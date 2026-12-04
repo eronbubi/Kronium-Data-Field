@@ -1,0 +1,11 @@
+How VPN Tunnels Work
+
+A virtual private network creates a protected path between a user's device and a remote server, often called a tunnel. The tunnel makes it possible for a device on an untrusted network, such as a public Wi-Fi hotspot, to exchange data as if it were connected to a private office network.
+
+The process begins with a connection setup. The device and the VPN server agree on encryption methods and exchange keys, using the same kind of cryptographic handshake that secures a web connection. Once the handshake completes, both sides hold shared keys that only they know.
+
+When the device sends a packet, the VPN software does not send it directly to its destination. Instead, the software encrypts the entire original packet and places it inside a new packet addressed to the VPN server. Networks along the way see only the outer packet and cannot read what is inside it.
+
+The VPN server receives the packet, removes the encryption and forwards the original packet onto the internet. Replies follow the reverse path. The server encrypts each reply, sends it back through the tunnel, and the device decrypts it.
+
+The tunnel changes which network the traffic appears to come from. Websites see the address of the VPN server rather than the address of the device. However, the tunnel is only as trustworthy as the VPN provider, since the server can still see the traffic once it has been decrypted. Users therefore need to consider who operates the server as well as how the connection is protected.

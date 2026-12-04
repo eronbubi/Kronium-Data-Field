@@ -1,0 +1,10 @@
+Lazy Evaluation
+
+Lazy evaluation is a strategy in which a value is computed only when the program actually needs it.
+Under this strategy, an expression can be passed around without being evaluated, which saves work that is never used.
+Lazy evaluation allows a program to describe an infinite sequence and then take only the first few elements that it needs.
+The Haskell programming language evaluates expressions lazily by default.
+Python generators use a related idea, producing each item of a sequence only when the next item is requested.
+Lazy evaluation can make memory use harder to predict, because unevaluated expressions may be stored as pending work.
+Strict evaluation, which computes values as soon as they are bound, is the default in most mainstream languages.
+Some languages let programmers choose between the two strategies for particular expressions or functions.

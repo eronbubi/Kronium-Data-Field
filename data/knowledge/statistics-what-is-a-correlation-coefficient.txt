@@ -1,0 +1,11 @@
+What Is a Correlation Coefficient
+
+A correlation coefficient is a number that summarizes how closely two variables move together in a straight-line pattern. The most common version is the Pearson correlation coefficient, written as r. Its value always lies between negative 1 and positive 1, which makes it easy to compare across different data sets.
+
+A value of positive 1 means the points lie exactly on a line that slopes upward, so that higher values of one variable always go with higher values of the other. A value of negative 1 means the points lie exactly on a line that slopes downward. A value near 0 means there is little or no linear relationship between the two variables.
+
+To calculate r, a statistician standardizes each variable by subtracting its mean and dividing by its standard deviation. The products of these standardized values are then averaged, with a correction that depends on the sample size. This process measures how consistently the two variables deviate from their means in the same direction.
+
+The coefficient only captures linear relationships. Two variables can have a strong curved relationship but a correlation close to zero. For this reason, a scatter plot should always be examined alongside the coefficient.
+
+Correlation also does not reveal the size of the change in one variable for each change in the other. A slope from linear regression provides that information. Finally, a high correlation does not establish causation, because a third factor may influence both variables.

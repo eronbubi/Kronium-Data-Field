@@ -1,0 +1,11 @@
+The Enigma machine concepts
+
+The Enigma machine was an electromechanical cipher device used by several German services during the 1930s and the Second World War. It looked like a typewriter with a keyboard, a set of lamps, and a series of rotating wheels. Pressing a key sent an electrical signal through the rotors, and a lamp lit to show the substituted letter.
+
+The core idea was polyalphabetic substitution. Each rotor provided its own scrambled alphabet, and the rotors advanced with every key press. This meant the same letter was usually encrypted differently each time it appeared. The daily settings, including rotor order, starting positions, and plugboard connections, formed the key.
+
+A plugboard added another layer by swapping pairs of letters before and after the rotors. Because the rotors moved in a stepping pattern, the number of possible settings was very large, which made exhaustive trial impractical in the period.
+
+Enigma was broken in the interwar and wartime years through a combination of mathematical analysis, captured material, and mechanical aids. Polish cryptographers made early progress, and their work was later extended at Bletchley Park in Britain. The methods included exploiting predictable message content and designing machines that tested rotor settings quickly.
+
+The story of Enigma is often used to illustrate a central principle of cryptography. Security should depend on the secrecy of the key, not on the secrecy of the machine design. Even a complex device can be broken if its keys are reused, its operators make habitual errors, or its settings can be inferred.

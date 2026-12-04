@@ -1,0 +1,11 @@
+What Is Regularization?
+
+Regularization is a set of techniques that discourage a machine learning model from becoming too complicated, with the goal of improving its performance on new data. It is one of the main tools for fighting overfitting. A model with very large or very flexible parameters can fit the training data closely while failing to generalize, and regularization limits that behavior.
+
+A common approach adds a penalty term to the loss function. L2 regularization, sometimes called weight decay, adds a penalty proportional to the sum of squared weights, which pushes weights toward small values. L1 regularization adds a penalty based on the sum of absolute weight values, which tends to drive some weights to exactly zero and so produces sparse models.
+
+In neural networks, other methods are also common. Dropout randomly disables units during training so that the network cannot depend too heavily on any single unit. Early stopping ends training when performance on a validation set stops improving. Data augmentation creates modified copies of training examples, such as slightly rotated or cropped images, which expands the effective dataset.
+
+The strength of regularization is controlled by a hyperparameter. A stronger penalty makes the model simpler but may cause underfitting if it is set too high. A weaker penalty allows more flexibility but may increase overfitting. Choosing the right value usually involves a validation set or cross-validation.
+
+Regularization reflects a broader principle: simpler explanations of data are often more likely to generalize than complicated ones that fit every detail.

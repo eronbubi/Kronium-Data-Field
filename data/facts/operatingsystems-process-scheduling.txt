@@ -1,0 +1,10 @@
+Process scheduling
+
+A process is a running instance of a program with its own memory and resources.
+A scheduler decides which ready process runs on a processor core next.
+Preemptive scheduling lets the operating system interrupt a running process and give the processor to another one.
+Time slicing gives each process a short turn, often measured in milliseconds.
+Multitasking creates the impression that many programs run simultaneously on a single core.
+Modern computers with several cores can run several processes at the same time.
+A process that is waiting for input or a disk read is usually moved out of the run queue.
+Priority levels let the scheduler favor important or interactive work.

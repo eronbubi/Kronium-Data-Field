@@ -1,0 +1,11 @@
+How transformers change voltage
+
+A transformer is a device that changes the voltage of an alternating current while keeping the power roughly the same. It has two coils of wire, called the primary and the secondary, wound around a shared iron core. The two coils are not directly connected electrically. The link between them is the magnetic field.
+
+When alternating current flows through the primary coil, it creates a magnetic field that continually changes direction and strength. The iron core guides this field through the secondary coil. The changing field induces an alternating voltage in the secondary coil, a process known as electromagnetic induction.
+
+The ratio of voltages depends on the number of turns in each coil. If the secondary coil has ten times as many turns as the primary, the output voltage is about ten times higher. If it has fewer turns, the voltage is lowered. This is why transformers are described as step-up or step-down devices.
+
+Power is conserved in an ideal transformer, so a higher voltage means a lower current, and a lower voltage means a higher current. Real transformers lose some energy as heat due to resistance in the wires and losses in the core, but they are highly efficient.
+
+Transformers are essential to modern electricity systems. Power stations raise voltage for long-distance transmission, which reduces energy lost in the cables. Smaller transformers on poles and in street boxes lower the voltage to levels safe for homes. Chargers for phones and laptops also contain transformers.

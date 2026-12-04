@@ -1,0 +1,11 @@
+What Is Supervised Learning?
+
+Supervised learning is the most common form of machine learning. In this setting, each training example includes an input and a known correct output, called the label or target. The algorithm studies many such pairs and learns a function that maps new inputs to predicted outputs.
+
+Supervised learning is often divided into two main tasks. In classification, the output is a category, such as spam or not spam, or the type of animal shown in a photograph. In regression, the output is a continuous number, such as the price of a house or the expected temperature tomorrow.
+
+The learning process works by comparing the model's predictions with the known labels. A loss function measures the size of the errors, and an optimization method adjusts the model's parameters to reduce that loss. Over many examples, the model gradually learns the relationship between inputs and outputs.
+
+Labels are the key requirement. Producing them can be expensive, because people often must examine each example and assign the correct answer. Errors in labels also affect the result, since the model learns whatever pattern the labels contain.
+
+Supervised learning works well when the desired output is clearly defined and enough labeled examples are available. Common algorithms include linear regression, logistic regression, decision trees, support vector machines and neural networks.

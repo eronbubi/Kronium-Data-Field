@@ -1,0 +1,13 @@
+How mathematical induction works
+
+Mathematical induction is a method of proof used to show that a statement is true for every whole number from some starting point onward. It is not the same as guessing a pattern from a few examples. Instead it gives a complete logical argument with two parts.
+
+The first part is the base case. The statement is checked for the first number in the list, usually zero or one.
+
+The second part is the inductive step. One assumes that the statement holds for some arbitrary whole number k, which is called the inductive hypothesis. Using this assumption, one proves that the statement also holds for k + 1.
+
+Once both parts are established, the conclusion follows. The statement holds for the starting number, so it holds for the next number. Because it holds for that number, it holds for the one after it, and so on through every whole number.
+
+A simple example is the formula for the sum of the first n whole numbers, which equals n(n + 1)/2. The base case holds when n equals one. The inductive step shows that adding the next term k + 1 to the formula for k produces the formula for k + 1.
+
+Induction is widely used in computer science to prove that recursive algorithms are correct, and in many areas of algebra and number theory.

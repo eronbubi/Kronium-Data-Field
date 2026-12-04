@@ -1,0 +1,9 @@
+Firewalls
+
+A firewall is a security system that monitors network traffic and decides which connections are allowed to pass.
+Early firewalls worked by filtering packets according to their source address, destination address and port number.
+Stateful firewalls remember the connections that are already open and allow replies to those connections.
+Application-layer firewalls can inspect the content of traffic, such as the requests made to a web server.
+Most home routers include a basic firewall that blocks unsolicited incoming connections by default.
+Firewalls can be hardware appliances, software programs running on a computer, or services hosted in the cloud.
+A firewall is one layer of protection and works best combined with updates, strong passwords and encryption.

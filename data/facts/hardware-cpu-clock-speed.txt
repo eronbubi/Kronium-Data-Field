@@ -1,0 +1,10 @@
+CPU Clock Speed and Cycles
+
+A CPU clock generates regular electrical pulses that set the pace of the processor's operations.
+Clock speed is measured in hertz, where one hertz means one cycle per second.
+Modern desktop processors commonly run at several gigahertz, meaning billions of cycles per second.
+A higher clock speed does not always mean faster performance, because the amount of work done per cycle also matters.
+Some processors temporarily raise their clock speed when a workload demands it, a feature often called boost.
+Heat limits how high a processor's clock can be pushed before it becomes unstable or needs better cooling.
+Clock speeds alone cannot fairly compare processors that use different designs or come from different generations.
+Each core in a multi-core processor runs on the same clock, so total throughput depends on both speed and core count.

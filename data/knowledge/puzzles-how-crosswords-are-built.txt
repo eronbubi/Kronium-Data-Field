@@ -1,0 +1,11 @@
+How crosswords are built
+
+A crossword is a grid of white and black squares in which words are written across and down. Each white square holds a single letter, and the words must cross at shared squares. Clues describe each word, and solvers use the clues together with the letters that cross each answer to fill the grid.
+
+Most modern crosswords are made on a grid with rotational symmetry, so that the pattern of black squares looks the same when turned upside down. This keeps the puzzle balanced and makes construction easier to check. Constructors usually aim for a fixed word count and avoid very short words where possible.
+
+Constructors often start by placing long theme entries, which are answers that share a common idea. The remaining space is then filled with words that fit the letters already in place. Software can help find candidate words, but skilled constructors still choose answers that are fresh and interesting.
+
+Clues come in several styles. A straight definition gives a direct synonym. A fill-in-the-blank clue completes a phrase. Cryptic clues go further and combine a wordplay part with a definition, so solvers must read the clue carefully to find the answer.
+
+Good crosswords must follow a strict rule that every answer be a real word or phrase, and that every white square be checked by at least two entries. This ensures the solver can always verify an answer from both directions.

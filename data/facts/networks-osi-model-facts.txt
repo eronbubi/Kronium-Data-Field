@@ -1,0 +1,9 @@
+The OSI Model
+
+The OSI model is a reference framework that divides network communication into seven layers.
+The International Organization for Standardization published the OSI model in 1984.
+The seven layers, from bottom to top, are physical, data link, network, transport, session, presentation and application.
+The physical layer deals with the actual signals, such as electrical pulses, light or radio waves.
+The network layer handles addressing and routing, which is where IP operates.
+The transport layer manages end-to-end delivery, and TCP and UDP work at this level.
+The OSI model is a teaching and design tool, while the TCP/IP model used on the internet has four layers.

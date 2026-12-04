@@ -1,0 +1,10 @@
+File systems
+
+A file system defines how data is organized on a storage device such as a disk or flash drive.
+It keeps track of which storage blocks belong to which file.
+Directories are special files that map human-readable names to file locations.
+File metadata includes details such as size, timestamps and ownership.
+Journaling file systems record planned changes in a log before applying them, which helps recover after a power failure.
+Deleting a file usually removes its directory entry, while the underlying data is marked as free space.
+Different operating systems often support different file systems, which can limit which drives they can read.
+Network file systems let a computer access files stored on another machine as if they were local.

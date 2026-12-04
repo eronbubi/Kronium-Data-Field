@@ -1,0 +1,11 @@
+What Is a Proxy Server
+
+A proxy server is a computer that sits between a client and the servers the client wants to reach. Instead of connecting directly, the client sends its requests to the proxy, and the proxy forwards them on its behalf. When the response arrives, the proxy passes it back to the client. The idea is simple, but it has many practical uses.
+
+Proxies are often used for caching. A proxy that serves many users can keep copies of popular pages and files, so that repeated requests are answered locally without traveling across the internet again. This saves bandwidth and can make browsing faster for everyone on the network.
+
+Organizations also use proxies to control access. A company may route all staff web traffic through a proxy that enforces a policy about which sites can be visited, and that records the activity for security review. Schools and libraries sometimes use similar systems for the same reasons.
+
+Proxies can offer a degree of privacy, because the destination server sees the proxy's address rather than the client's. However, the proxy operator can see the requests it handles. This is why the choice of proxy matters, and why encryption is still important for sensitive activity.
+
+There are also reverse proxies, which sit in front of web servers rather than in front of clients. A reverse proxy receives requests from the internet, distributes them among backend servers, and may provide caching, compression and protection against some kinds of attack.

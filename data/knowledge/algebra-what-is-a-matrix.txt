@@ -1,0 +1,13 @@
+What is a matrix
+
+A matrix is a rectangular arrangement of numbers in rows and columns. Matrices are a compact way to organise data and to represent systems of linear equations. A matrix with 2 rows and 3 columns is called a 2 by 3 matrix, and its size is written with the number of rows first.
+
+Matrices can be added when they have the same size, by adding corresponding entries. Multiplying a matrix by a number multiplies every entry by that number. Matrix multiplication is different: to multiply a matrix A by a matrix B, the number of columns of A must equal the number of rows of B, and each entry of the product is a sum of products of a row of A with a column of B.
+
+Matrix multiplication is generally not commutative, which means that A times B and B times A can give different results. This is an important difference from ordinary multiplication of numbers.
+
+The determinant of a 2 by 2 matrix with entries a, b, c and d, arranged in the top row as a and b and the bottom row as c and d, equals ad minus bc. A determinant of zero means the matrix has no inverse, and the system of equations it represents does not have a unique solution.
+
+A system of linear equations such as 2x plus y equals 5 and x plus 3y equals 10 can be written as a matrix equation. The coefficients form a matrix, and the solution can be found by applying the inverse matrix, or by row reduction, which is the basis of Gaussian elimination.
+
+Matrices are used in computer graphics to rotate, scale and move images, in statistics to organise datasets, and in machine learning to represent weights in neural networks.

@@ -1,0 +1,11 @@
+Komi and fair play in Go
+
+Komi is a fixed number of points added to the score of the player who moves second in the game of Go. The purpose of komi is to balance the advantage of playing first, which is significant on a board where the first move can be placed anywhere.
+
+The most common komi values are close to half a point more than the number of stones that the first player could expect to gain from tempo. Because the total number of points on the board is an odd or even value depending on the territory and captures, komi is often set with a fractional value. This fraction prevents the game from ending in a tie.
+
+Komi is usually decided before the game in tournaments and on online servers. Different rule sets and regions have used different values over time, and the standard has changed as players have studied the game more closely.
+
+Scoring in Go counts territory and captured stones, and the komi is added to the second player's total. The player with the higher final score wins. Because the margins in top-level games can be very small, komi plays an important role in fairness.
+
+Understanding komi helps explain why Go results are often reported with a decimal value, such as a win by half a point.

@@ -1,0 +1,11 @@
+How Traffic Signals Coordinate
+
+Traffic signals control which movements are allowed at a junction at each moment. At a simple intersection, the signal controller cycles through phases, giving green time to one set of approaches and then to another. Each phase has a fixed or adaptive length, and the controller also includes a short yellow and red clearance interval.
+
+A single junction can be timed on its own, but a network of signals works better when they are coordinated. Coordinated signals along a road are often set so that a vehicle traveling at the expected speed reaches each green light in turn. This arrangement is called a green wave. It reduces stopping and starting, which saves fuel and reduces emissions.
+
+Modern systems can adjust timing in response to traffic. Sensors, such as loops buried in the road or cameras, measure the number of vehicles waiting and their arrival rates. The controller can then extend a green phase for a busy approach or shorten it when little traffic is present.
+
+Coordination has limits. Signals that are too close together can cause queues to back up into junctions, and pedestrian crossings require time that reduces green time for vehicles. Engineers balance these needs when they set timing plans.
+
+Signal timing is usually reviewed regularly because traffic patterns change over the day and over the years as roads and land use change.

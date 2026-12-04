@@ -1,0 +1,11 @@
+How Email Is Delivered
+
+When you press send on an email, your program does not deliver it directly to the recipient. Instead, it hands the message to an outgoing mail server, usually operated by your email provider or employer. That server uses the Simple Mail Transfer Protocol, known as SMTP, to pass the message along.
+
+The sending server first looks at the domain after the @ symbol in the recipient's address. It then asks the Domain Name System for the mail exchanger records of that domain. These records name the servers that accept mail for the domain, and they carry a priority value so that backup servers can be ranked behind the primary ones.
+
+The sending server connects to the chosen receiving server and transfers the message in stages. Each step is a short command and reply, such as announcing the sender, naming the recipient and then sending the message content. If the receiving server accepts the message, it stores it in the recipient's mailbox.
+
+If a server cannot deliver a message right away, it normally keeps the message in a queue and retries later over a period of hours or days. After repeated failures, the sender receives a bounce message that explains the problem.
+
+The recipient does not read mail directly from the receiving server in most cases. Email programs fetch messages using protocols such as IMAP, which keeps mail synchronized on the server, or POP3, which usually downloads it to one device. Each delivery step depends on several separate systems, which is why email is reliable even though no single server handles the whole journey.

@@ -1,0 +1,11 @@
+Sources of noise in digital images
+
+Noise is the random variation in brightness and color that appears in digital images, especially in dark areas. It is not a single problem but the result of several sources. Understanding them helps explain why some photos look grainy while others look clean.
+
+Photon noise comes from the nature of light itself. Light arrives in discrete packets, and the number arriving in a given time varies randomly from one moment to the next. When fewer photons reach a pixel, this randomness is more noticeable in relative terms. This is why dim scenes tend to look noisier than bright ones.
+
+Read noise comes from the electronics that measure the charge in each pixel. Amplifiers and converters add small random fluctuations to the signal. Cameras with better electronics can keep this effect low.
+
+Dark current is a small charge that builds up in pixels even without light, caused by heat in the sensor. Cooling the sensor or reducing its temperature lowers dark current, which is why long exposures can show more noise.
+
+Raising the ISO setting amplifies the signal along with the noise. Noise reduction software can smooth the result, but it can also remove fine detail. Good exposure, large pixels, and a cool sensor all help reduce noise at the source.

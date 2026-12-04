@@ -1,0 +1,8 @@
+Reading a histogram
+
+A histogram is a graph that shows how many pixels in an image have each level of brightness.
+The left side of the graph represents dark tones, and the right side represents bright tones.
+A histogram bunched at the left suggests an image that is underexposed.
+A histogram bunched at the right suggests an image that is overexposed.
+Pixels piled against the right edge are considered clipped because their detail is lost.
+A histogram can be shown on the camera screen before or after the picture is taken.

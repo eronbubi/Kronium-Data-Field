@@ -1,0 +1,9 @@
+How a digital camera processes an image
+
+After the sensor records light, the camera must turn the raw electrical signals into a viewable picture. This work is done by an image processor, a specialized chip that performs many steps in a fraction of a second.
+
+The first step is to convert the analog charges from each pixel into digital numbers. The processor then corrects defects in the sensor, such as pixels that respond unevenly or fail to respond at all. It also subtracts the background signal that the sensor produces even without light.
+
+Next, the processor applies white balance, which adjusts colors so neutral objects appear neutral. It performs demosaicing to combine neighboring pixel values into full color at every location. Tone curves then adjust contrast and brightness so the image has a pleasing range of tones.
+
+Finally, the processor may sharpen edges, reduce noise, and correct lens distortion. The image is compressed, often into JPEG format, and written to the memory card. Cameras that record raw files skip most of these steps, leaving the adjustments to be made later on a computer.

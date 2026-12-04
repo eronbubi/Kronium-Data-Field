@@ -1,0 +1,11 @@
+How Least Privilege Limits Damage
+
+The principle of least privilege means that every user, program, or service should have only the access it needs to perform its legitimate tasks, and nothing more. It is one of the oldest and most widely recommended ideas in computer security, because it limits what an attacker can do after gaining a foothold.
+
+Consider a user account with full administrator rights. If that account is compromised, for example through a malicious download, the attacker inherits those rights and can change system settings, install programs, and read protected files. A standard account with limited rights blocks many of those actions, so the same mistake causes less harm.
+
+The principle applies across many areas. A mobile app that only needs the camera should not also request access to contacts. A shared folder should be readable only by the people who use it. A service account running a background task should be allowed only the specific operations that task requires.
+
+Least privilege works in combination with other defenses rather than replacing them. Access rights should be reviewed periodically, because permissions often accumulate over time as people change roles or install new software. Removing unused accounts and revoking access that is no longer needed reduces the number of paths an attacker can use.
+
+For everyday users, applying this principle means using a standard account for daily work, granting apps only the permissions they clearly need, and reviewing those permissions from time to time.

@@ -1,0 +1,11 @@
+What Is a Decision Tree?
+
+A decision tree is a supervised learning model that makes predictions by asking a sequence of questions about the input. Each internal node of the tree tests one feature, such as whether a value is above a certain threshold, and each branch leads to another test. The final nodes, called leaves, hold the predicted output.
+
+Training a decision tree means choosing the questions that best separate the training examples. At each node, the algorithm evaluates possible splits and selects the one that most reduces a measure of impurity, such as Gini impurity or entropy, in the resulting groups. The process repeats on each branch until the groups are pure enough or another stopping rule is met.
+
+Decision trees have several strengths. They are easy to visualize and explain, they can handle both numeric and categorical data, and they usually need little preprocessing, such as scaling of features.
+
+They also have weaknesses. A deep tree can overfit the training data by building many narrow rules that do not generalize. A small change in the training data can produce a noticeably different tree, so individual trees are often unstable.
+
+To address these issues, practitioners often combine many trees. Random forests train numerous trees on random subsets of data and features, then average their predictions. Gradient boosting builds trees one after another, with each new tree correcting the errors of the ones before it. Both methods are widely used on tabular data.

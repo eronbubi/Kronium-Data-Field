@@ -1,0 +1,11 @@
+What Is a Random Variable
+
+A random variable is a numerical quantity whose value is determined by the outcome of a random process. It is not a variable in the ordinary algebra sense, because its value is not fixed in advance. Instead, each possible outcome of the process is assigned a number, and the random variable takes the value associated with the outcome that actually occurs.
+
+For example, when a fair coin is flipped, a random variable might equal 1 for heads and 0 for tails. When two dice are rolled, a random variable might equal the sum of the two faces. In both cases, the random variable converts the outcome into a number that can be analyzed.
+
+Random variables are divided into two main types. A discrete random variable takes countable values, such as the number of heads in ten flips. A continuous random variable can take any value within an interval, such as the height of a person, which is measured on a continuous scale.
+
+Each random variable has a probability distribution that describes how likely each value or range of values is. For a discrete variable, the distribution lists the probability of each value. For a continuous variable, the distribution is described by a density curve, and probabilities correspond to areas under that curve.
+
+The concepts of expected value and variance apply to random variables, and they summarize where the variable tends to be and how much it varies. Many statistical methods are built on these ideas.

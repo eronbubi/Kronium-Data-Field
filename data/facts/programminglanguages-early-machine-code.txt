@@ -1,0 +1,10 @@
+Early Machine Code
+
+Early computers were programmed directly in machine code, sequences of binary numbers the processor could execute.
+Programmers in the 1940s often set up programs by flipping switches or rewiring panels.
+Punched paper tape and punched cards were common ways to load programs into early machines.
+Machine code is specific to one processor design, so a program written for one machine did not run on another.
+Writing in raw numbers was slow and error-prone, which motivated the creation of assembly language.
+Assembly language gave short symbolic names, such as ADD or MOV, to machine instructions.
+A program called an assembler translated these names into machine code.
+Early programmers often kept handwritten tables of instruction codes next to their work.

@@ -1,0 +1,11 @@
+How Prime Numbers Work
+
+A prime number is a whole number greater than 1 whose only positive divisors are 1 and itself. The first few primes are 2, 3, 5, 7, 11, 13, 17 and 19. Numbers greater than 1 that are not prime are called composite, because they can be built by multiplying smaller whole numbers. The number 12 is composite since it equals 3 times 4, while 13 has no divisors other than 1 and 13.
+
+Primes are the building blocks of all whole numbers. The fundamental theorem of arithmetic states that every integer greater than 1 can be written as a product of primes, and that this product is unique apart from the order of the factors. For example, 60 equals 2 times 2 times 3 times 5, and no other set of primes multiplies to 60.
+
+Euclid proved around 300 BC that there are infinitely many primes. His argument shows that for any finite list of primes, multiplying them together and adding one produces a number that has a prime factor not on the list, so no finite list can be complete. The primes never run out, although they become rarer as numbers grow larger.
+
+Primes can be found with the Sieve of Eratosthenes. Write down the whole numbers from 2 up to some limit, then repeatedly cross out the multiples of each prime you find. The numbers left uncrossed are prime. The method is simple and still taught because it shows the structure of the primes clearly.
+
+Prime numbers matter well beyond pure mathematics. Public key encryption systems such as RSA rely on the fact that multiplying two large primes is easy, while recovering those primes from their product is extremely hard for large enough numbers. Other questions remain open, including the twin prime conjecture and Goldbach's conjecture, which are still unproven.

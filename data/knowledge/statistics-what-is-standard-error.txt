@@ -1,0 +1,11 @@
+What Is Standard Error
+
+The standard error is the standard deviation of a sample statistic, most often the sample mean. It measures how much that statistic would vary from one random sample to another if the sampling were repeated many times. A small standard error means the estimate is likely to be close to the true value.
+
+It is important not to confuse standard error with standard deviation. The standard deviation describes how spread out the individual values in a data set are. The standard error describes how spread out the sample averages would be across repeated samples. The standard deviation does not usually shrink as the sample grows, but the standard error does.
+
+For a sample mean, the standard error equals the standard deviation of the data divided by the square root of the sample size. Because of the square root, increasing the sample size by a factor of four only halves the standard error. This means that more and more data brings diminishing returns in precision.
+
+Researchers use the standard error to build confidence intervals and to calculate test statistics. A common approach is to take the estimate and add and subtract about two standard errors to get an approximate 95 percent interval. This shortcut works well for large samples where the sampling distribution is close to normal.
+
+Standard error is therefore a central idea for judging how reliable an average is. A result with a large effect but a huge standard error may be less trustworthy than a smaller effect measured very precisely.

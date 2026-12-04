@@ -1,0 +1,11 @@
+What a limit means in calculus
+
+Calculus studies how quantities change, and its central idea is the limit. A limit describes the value that a function approaches as its input gets closer and closer to some point, even if the function is not defined at that point.
+
+For centuries mathematicians used informal ideas about infinitely small quantities, which made the subject hard to justify. Isaac Newton and Gottfried Leibniz used these ideas with great success, but critics pointed out that the reasoning was not clear.
+
+In the early nineteenth century Augustin-Louis Cauchy gave a clearer definition. He said that a function approaches a limit L as x approaches a point a if the values of the function can be made as close to L as desired by taking x close enough to a, but not equal to a. Later mathematicians sharpened this into the epsilon and delta language, which is still used in university courses today.
+
+The derivative of a function is defined as a limit of the average rate of change over shorter and shorter intervals. The integral is defined through limits of sums of small pieces. Because of this, limits are the foundation on which the whole structure of calculus rests.
+
+The careful definition of a limit allowed mathematicians to prove results that had been assumed without proof for a long time. It turned calculus into a branch of rigorous mathematical analysis.

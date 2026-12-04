@@ -1,0 +1,11 @@
+The scytale and transposition explained
+
+A transposition cipher protects a message by rearranging its letters rather than replacing them. The plaintext remains intact in terms of its characters, but their positions are shuffled according to a rule. Anyone who knows the rule can reverse the shuffle and read the message.
+
+The scytale is often cited as one of the earliest practical tools of this kind. It is traditionally described as a cylinder of a set diameter around which a narrow strip of leather or parchment was wrapped. The writer placed letters along the length of the rod, and when the strip was unwound, the visible text appeared scrambled. Only a second rod of the same diameter could restore the sequence.
+
+The scytale shows that the key in a transposition system can be physical as well as mathematical. The diameter of the rod determined how letters were grouped, so the secret was the size of the tool rather than a word or number. Historians debate the exact details and the extent of its use, so accounts of it should be treated with some caution.
+
+Later transposition methods used grids. In a columnar transposition, text is written row by row into a rectangle, and the columns are then read in an order set by a keyword. The strength of such a system depends on the size of the grid and the complexity of the reading order.
+
+Transposition is often combined with substitution in historical and modern systems. Substitution hides which letters appear, while transposition hides where they appear. Together they make statistical analysis much more difficult, which is why layered designs became central to cryptographic practice.

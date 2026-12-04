@@ -1,0 +1,11 @@
+Probability and Randomness
+
+Probability is a way of measuring how likely an event is. It is expressed as a number from 0 to 1, where 0 means the event cannot happen and 1 means it is certain. For a fair six-sided die, each face has a probability of one sixth. The probabilities of all possible outcomes always add up to 1, because something must happen.
+
+When two events are independent, meaning the outcome of one does not affect the other, the probability that both occur is the product of their individual probabilities. Rolling two sixes with two fair dice has probability one sixth times one sixth, which is one thirty-sixth. Independence is an important assumption, and it is often violated in real situations, which can make predictions far less accurate than they appear.
+
+A common mistake is the gambler's fallacy, the belief that a random outcome becomes more likely because it has not happened recently. A fair coin has no memory. After five heads in a row, the chance of tails on the next flip is still one half. Long runs of the same outcome are normal in random sequences and do not signal that the process is due to change.
+
+The expected value of a random quantity is the average result you would approach over many repetitions. For a fair six-sided die, the expected value is 3.5, even though no single roll can produce 3.5. Expected value is useful for comparing options and forms the basis of many statistical methods.
+
+Probability also surprises people. In a group of just 23 people, the chance that at least two share a birthday is above one half. Monte Carlo methods use randomness deliberately: by running many random simulations, a computer can estimate quantities that are difficult to calculate directly, such as the areas of irregular shapes or the behaviour of complex systems.

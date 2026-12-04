@@ -1,0 +1,11 @@
+The depletion region
+
+When an n-type and a p-type semiconductor are joined, the depletion region is the thin zone at the boundary where free carriers are largely absent. It is the key feature that gives junction devices their useful electrical behavior.
+
+At the moment of contact, electrons from the n-type side diffuse into the p-type side, and holes move in the opposite direction. Each carrier that crosses leaves behind a fixed, charged impurity atom. These exposed charges build up a region of net charge on each side of the boundary.
+
+The fixed charges create an electric field that opposes further diffusion. The field grows until diffusion and the field's pull balance each other. The resulting voltage across the junction is called the built-in potential.
+
+Applying an external voltage changes the width of this region. Forward bias reduces the built-in barrier and lets current flow. Reverse bias increases the barrier and keeps the region wide, so only a very small current flows.
+
+Because the depletion region is nearly free of carriers, it behaves somewhat like an insulator. This property underlies the rectifying action of diodes and the control of current in many transistors.

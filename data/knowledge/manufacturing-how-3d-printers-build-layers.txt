@@ -1,0 +1,11 @@
+How 3D printers build layers
+
+A 3D printer turns a digital design into a physical object by depositing material one thin layer at a time. The process begins with a computer model, usually saved in a file format that describes the surface of the object as a mesh of small triangles.
+
+Slicing software divides the model into horizontal slices. For each slice, the software calculates a path that the print head or light source should follow. It also decides where to place internal support structures for overhangs and how dense the inside of the part should be, which is set as infill.
+
+In a fused deposition printer, a spool of plastic filament is pushed into a heated nozzle that melts it. The head moves across the build platform while extruding a thin line of molten material. When one layer is complete, the platform or the head drops slightly, and the next layer is printed on top.
+
+Each new layer bonds to the one beneath it as the plastic cools and solidifies. Because the bond between layers is usually weaker than the bond within a layer, the part can be more fragile when pulled apart along the layer lines.
+
+Resin printers work differently. They cure each layer of liquid photopolymer with ultraviolet light, then lift the part slightly and repeat. Both methods build objects slowly, but they allow shapes that would be difficult to make with conventional machining.

@@ -1,0 +1,11 @@
+What Is a Hypothesis Test
+
+A hypothesis test is a formal procedure for deciding whether sample data provides enough evidence to reject a specific claim about a population. The claim being tested is the null hypothesis, which usually states that there is no effect or no difference. A competing statement, the alternative hypothesis, describes what the researcher suspects might be true.
+
+The procedure begins by choosing the null hypothesis and the significance level before looking at the data. The significance level, often 0.05, sets the maximum risk the researcher accepts of rejecting a true null hypothesis. Next, a test statistic is calculated from the sample, measuring how far the observed result lies from what the null hypothesis predicts.
+
+The test statistic is then converted into a p-value, which gives the probability of results at least as extreme as the observed ones if the null hypothesis were true. If the p-value is below the significance level, the null hypothesis is rejected. If it is not, the data is not strong enough to reject it.
+
+Failing to reject the null hypothesis does not prove that it is true. It only means that the evidence was insufficient to rule it out, which can happen when the sample is small or the true effect is modest. Hypothesis tests also do not measure the size of an effect, so they are often combined with confidence intervals.
+
+Hypothesis testing is widely used in medicine, psychology, economics and quality control. Its results are only as reliable as the study design and the assumptions behind the test.

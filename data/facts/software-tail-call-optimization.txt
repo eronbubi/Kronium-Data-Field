@@ -1,0 +1,10 @@
+Tail Call Optimization
+
+A tail call is a function call that is the last action performed by a function before it returns.
+When a tail call is optimized, the compiler or runtime reuses the current stack frame for the new call instead of adding another one.
+Tail call optimization allows deeply recursive functions to run in constant stack space when they are written in tail form.
+Scheme is a language whose standard requires proper tail calls to be implemented.
+Many languages, including standard Python, do not perform tail call optimization, so deep recursion can exhaust the stack.
+Some functional languages, such as Haskell, rely on tail calls heavily because loops are expressed through recursion.
+Writing a function in tail form often means passing an accumulator argument that carries the partial result forward.
+Tail call optimization is an optimization only; it does not change the meaning of a correct program.

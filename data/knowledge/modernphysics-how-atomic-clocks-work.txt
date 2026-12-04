@@ -1,0 +1,11 @@
+How Atomic Clocks Work
+
+An atomic clock keeps time by counting the oscillations of electromagnetic radiation that is tuned to a precise atomic transition. Instead of relying on a swinging pendulum or a quartz crystal, it relies on the fixed energy differences between quantum states of atoms, which are the same everywhere in the universe.
+
+Since 1967, the second has been defined using a cesium atom. The definition fixes the frequency of the radiation absorbed or emitted in one particular transition of the cesium-133 atom at exactly 9,192,631,770 cycles per second. A clock must keep the frequency of its microwave oscillator locked to this transition. Feedback electronics measure how well the oscillator matches the atoms and correct it continuously.
+
+In practice, a cesium fountain clock launches a cloud of cold atoms upward, lets gravity bring them back down, and uses microwave pulses on the way up and on the way down to measure the transition. The method allows extremely precise measurements because the atoms are isolated from disturbances while they are in flight.
+
+Atomic clocks are essential for modern technology. The Global Positioning System uses signals from satellites carrying atomic clocks, and the receiver computes its position from the tiny differences in arrival times. Telecommunications networks and financial systems also depend on synchronized time.
+
+Atomic clocks are also used to test relativity. Clocks placed at different heights run at slightly different rates, and clocks moving at high speed run more slowly. These effects have been measured precisely, and they must be corrected for in satellite navigation.

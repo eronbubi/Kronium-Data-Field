@@ -1,0 +1,11 @@
+How DNS Resolves a Name
+
+When you type a web address into a browser, the computer does not yet know where that name lives on the internet. It needs an IP address, which is a numeric label that routers use to deliver data. The process of finding that address is called name resolution, and the Domain Name System carries it out.
+
+The first stop is usually a recursive resolver, a server run by an internet provider or by a public DNS service. If the resolver already holds a fresh copy of the answer in its cache, it returns that answer immediately. If not, it starts a search.
+
+The resolver asks one of the root servers, which knows the servers responsible for each top-level domain such as .com or .org. The root does not hold the final address, so it points the resolver onward. The top-level domain servers then point to the authoritative name servers for the specific domain, which are the servers the domain owner controls.
+
+The authoritative server holds the actual records for the name. An address record maps the name to an IPv4 address, and a different record type provides an IPv6 address. The server sends the answer back to the resolver, which passes it to the computer and stores a copy for as long as the time to live value allows.
+
+Caching is what makes this fast. Most lookups never reach the root servers at all, because a nearby resolver has already seen the name recently. Caching also means that a change to a website's address can take time to appear everywhere, since older answers remain in caches until they expire.

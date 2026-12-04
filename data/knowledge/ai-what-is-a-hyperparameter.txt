@@ -1,0 +1,11 @@
+What Is a Hyperparameter?
+
+A hyperparameter is a setting that is chosen before a machine learning model is trained, rather than being learned from the data during training. Examples include the learning rate, the number of layers in a neural network, the depth of a decision tree, the number of neighbors in a k-nearest neighbors method, and the strength of a regularization penalty.
+
+Model parameters, by contrast, are the values that training adjusts. In a neural network these are the weights and biases. In a linear model they are the coefficients. The distinction matters because parameters are fitted to the training data, while hyperparameters control how that fitting takes place.
+
+Choosing good hyperparameters is important because the right values can make a large difference to performance. A learning rate that is too high can prevent training from converging. A network that is too small may underfit, while one that is too large may overfit.
+
+Common strategies for selecting hyperparameters include grid search, which tries every combination from a predefined set of values, and random search, which samples combinations at random. More advanced methods, such as Bayesian optimization, use the results of earlier trials to decide which settings to try next.
+
+Hyperparameters should be selected using a validation set or cross-validation rather than the test set. Using the test set for tuning would make the final performance estimate overly optimistic.

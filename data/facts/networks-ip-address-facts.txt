@@ -1,0 +1,10 @@
+IP Addresses
+
+An IP address is a numeric label that identifies a device on an Internet Protocol network.
+IPv4 addresses are 32 bits long and are usually written as four decimal numbers separated by dots.
+The 32-bit IPv4 system allows about 4.3 billion unique addresses in total.
+IPv6 addresses are 128 bits long, which provides an enormous number of unique addresses.
+IPv6 addresses are written as groups of hexadecimal digits separated by colons.
+Some address ranges, such as 10.0.0.0 to 10.255.255.255, are reserved for private networks and are not routed on the public internet.
+A home network typically gives each device a private address, while the router shares one public address with the internet.
+Network address translation allows many private devices to share a single public IPv4 address.

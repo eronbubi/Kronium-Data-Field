@@ -1,0 +1,6 @@
+Adam is an optimization algorithm for training neural networks, proposed by Diederik Kingma and Jimmy Ba and presented at a 2015 conference.
+The name Adam comes from adaptive moment estimation.
+Adam keeps running averages of both the gradients and their squared values to set the step size for each parameter.
+Because each parameter gets its own effective step size, Adam is called an adaptive method.
+Plain stochastic gradient descent uses one learning rate for all parameters unless it is extended with extra machinery.
+Adam is widely used in deep learning because it often trains neural networks well with relatively little tuning.

@@ -1,0 +1,13 @@
+How completing the square works
+
+Completing the square is a technique for rewriting a quadratic expression as a perfect square plus a constant. It is useful for solving quadratic equations, for finding the vertex of a parabola, and for deriving the quadratic formula.
+
+The method relies on the pattern for a perfect square: x plus h, squared, equals x squared plus 2hx plus h squared. The coefficient of x in the square is twice h, so to match a quadratic x squared plus bx, the value of h must be half of b, and the constant needed to complete the square is h squared, which is b squared over 4.
+
+Take x squared plus 6x. Half of 6 is 3, and 3 squared is 9. So x squared plus 6x plus 9 equals x plus 3, squared. Adding 9 to the expression is balanced by subtracting 9 elsewhere in an equation, so the expression x squared plus 6x equals (x plus 3) squared minus 9.
+
+To solve x squared plus 6x minus 7 equals 0, rewrite the left side as (x plus 3) squared minus 16, which gives (x plus 3) squared equals 16. Taking square roots gives x plus 3 equals 4 or negative 4, so x equals 1 or x equals negative 7.
+
+For a general quadratic ax squared plus bx plus c, first divide by a, then complete the square on the resulting expression. Carrying out these steps symbolically produces the quadratic formula, which gives the solutions for any quadratic equation.
+
+The vertex of the parabola y equals x squared plus 6x minus 7 is found from the completed form, (x plus 3) squared minus 16, so the vertex is at the point (negative 3, negative 16).

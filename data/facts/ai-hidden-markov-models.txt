@@ -1,0 +1,6 @@
+A hidden Markov model is a statistical model in which a system moves between hidden states according to probabilities, and each hidden state produces observable outputs.
+The hidden states cannot be observed directly, so the model must infer them from the outputs.
+Leonard Baum and his colleagues developed the mathematical foundations of hidden Markov models in the late 1960s and early 1970s.
+The Viterbi algorithm finds the most likely sequence of hidden states for a given sequence of observations.
+Hidden Markov models were widely used in speech recognition from the 1980s into the 2010s.
+Neural network models later replaced hidden Markov models in most state-of-the-art speech systems.

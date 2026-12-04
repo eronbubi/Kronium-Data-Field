@@ -1,0 +1,9 @@
+The boot process
+
+Booting is the sequence of steps that starts a computer and loads the operating system.
+When power is applied, firmware stored on a chip runs first and checks basic hardware.
+The firmware then locates a boot device such as a hard drive or solid-state drive.
+A small boot loader program is read from the boot device and started.
+The boot loader loads the operating system kernel into memory.
+The kernel initializes devices, mounts file systems and starts system services.
+Finally, the system presents a login screen or a desktop environment to the user.

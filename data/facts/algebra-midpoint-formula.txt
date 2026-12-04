@@ -1,0 +1,12 @@
+Midpoint formula
+
+The midpoint of a line segment is the point exactly halfway between its two endpoints.
+The midpoint formula says the midpoint of (x1, y1) and (x2, y2) is the point with coordinates the average of the x values and the average of the y values.
+So the midpoint is (x1 plus x2 over 2, y1 plus y2 over 2).
+For the endpoints (1, 2) and (5, 8), the midpoint is (3, 5).
+The midpoint of (negative 4, 0) and (6, 10) is (1, 5).
+The distance from each endpoint to the midpoint is exactly half the total length of the segment.
+The midpoint formula is a direct result of the fact that the average of two numbers lies halfway between them.
+Midpoints are used to find the centre of a shape, such as the centre of a rectangle, which is where its two diagonals cross.
+Midpoints are also used in surveying and computer graphics to locate points between known positions.
+The midpoint of a segment always lies on the segment itself.

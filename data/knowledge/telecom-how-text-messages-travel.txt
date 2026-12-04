@@ -1,0 +1,9 @@
+How Text Messages Travel
+
+When you send a text message from a mobile phone, the message does not follow the same path as a voice call. Short messages are carried on signaling channels that the network uses to manage connections. Because these channels already exist for control purposes, text messages can use spare capacity without setting up a dedicated call.
+
+The phone sends the message to the network's message center, a server that stores and forwards text messages. The message center looks up the recipient and asks the network where that phone is currently located. If the phone is available, the message is delivered through a signaling channel to the nearest base station and then to the handset. If the phone is switched off or out of coverage, the message center holds the message and tries again later.
+
+Delivery confirmations are sent back through the network in a similar way. The sending phone may show a delivery report after the handset receives the message, so the sender knows the message arrived.
+
+Because messages are stored and forwarded rather than sent in real time, texting works well even when the network is busy or the recipient's phone is briefly out of range. Modern messaging apps often bypass the cellular network entirely and send messages over internet connections, but the basic store and forward idea remains important.

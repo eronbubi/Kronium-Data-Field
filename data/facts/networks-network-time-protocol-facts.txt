@@ -1,0 +1,9 @@
+Network Time Protocol
+
+The Network Time Protocol, or NTP, is used to synchronize the clocks of computers across a network.
+NTP was developed by David L. Mills and has been in use since the 1980s.
+NTP organizes time servers into levels called strata, where stratum 1 servers are connected directly to accurate time sources.
+Computers using NTP can usually keep their clocks accurate to within a few milliseconds over the internet.
+Accurate time matters for security certificates, logging, financial transactions and coordinating distributed systems.
+NTP accounts for the delay of network messages when adjusting clocks, which makes its results more precise.
+Most operating systems include an NTP client that synchronizes the computer's clock automatically.

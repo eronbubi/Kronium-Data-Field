@@ -1,0 +1,9 @@
+What Godel's incompleteness theorems mean
+
+In 1931 the Austrian logician Kurt Godel published two theorems that changed the understanding of mathematical proof. At the time, many mathematicians hoped that a single set of axioms could be used to prove every true statement about arithmetic and that a method could decide the truth of any statement.
+
+Godel's first incompleteness theorem shows that any consistent formal system strong enough to describe basic arithmetic contains true statements that cannot be proved within that system. To establish this, Godel gave each statement and proof a numerical code. He then built a statement that says, in effect, that it cannot be proved in the system.
+
+The second incompleteness theorem shows that such a system cannot prove its own consistency, assuming it is consistent. This result blocked the program that David Hilbert had proposed for securing the foundations of mathematics.
+
+Godel's work does not mean that mathematics is unreliable in everyday use. Mathematicians still prove results with ordinary methods. It does mean that no single fixed set of rules can capture all of mathematical truth. The theorems also had influence in computer science, where similar limits appear in questions about what algorithms can decide.

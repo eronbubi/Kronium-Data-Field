@@ -1,0 +1,9 @@
+How Cell Networks Work
+
+A cellular network divides a region into many small areas called cells. Each cell has a base station with antennas that send and receive radio signals for the phones inside it. The cells are often drawn as hexagons on diagrams, though real coverage areas are irregular and depend on terrain and buildings.
+
+Cellular networks make efficient use of a limited supply of radio frequencies through frequency reuse. Two base stations far enough apart can use the same frequency without interfering with each other. Because of this, the same set of frequencies can serve thousands of separate calls across a city, while a single broadcast transmitter would need the whole band for one area.
+
+When you move, your phone keeps a connection by switching from one base station to another. The network measures signal strength and quality, and when a neighboring cell becomes the better choice, it hands the call over to that cell. Handover happens in a fraction of a second, so most people do not notice it during a conversation.
+
+Each base station connects to a central core network, which handles routing, billing, and locating phones. Smaller cells are added in dense areas to carry more users, and larger cells cover rural roads. Together, these pieces let a phone remain connected while it travels across an entire country.

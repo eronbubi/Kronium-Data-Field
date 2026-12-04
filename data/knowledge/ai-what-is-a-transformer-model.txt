@@ -1,0 +1,11 @@
+What Is a Transformer Model?
+
+A transformer is a neural network architecture designed to process sequences, such as sentences, by relating every element of the sequence to every other element. It was introduced in 2017 and has become the most widely used architecture for language tasks and for many other kinds of data.
+
+The central idea is self-attention. For each position in a sequence, the model computes how strongly that position should draw on each other position when building its representation. Words that depend on one another, such as a pronoun and the noun it refers to, can therefore influence each other directly even when they are far apart in the text.
+
+Earlier sequence models, such as recurrent neural networks, processed the input one step at a time. That order made training slow and made long-range relationships hard to learn. Transformers process all positions together, which allows efficient parallel computation on modern hardware.
+
+A transformer is built from repeated blocks. Each block contains an attention step and a small feed-forward network, along with normalization and residual connections that help information and training gradients flow through many layers.
+
+Transformers are trained on large amounts of text or other data, typically to predict missing or next elements. Large language models use this design, and the same architecture has also been adapted for image and audio processing.

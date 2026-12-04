@@ -1,0 +1,11 @@
+Transistor amplifier basics
+
+An amplifier increases the size of a signal while keeping its shape as close to the original as possible. Transistors make this possible because a small change in the input can produce a larger change in the output.
+
+In a common emitter bipolar amplifier, the input signal drives the base, and the output is taken from the collector. A small variation in base current causes a much larger variation in collector current. Passing that current through a resistor turns it into a voltage that is larger than the input.
+
+To work properly, the transistor must be biased, meaning it is given a steady operating point. Resistors set the base and collector currents so that the device stays in its active region for the full range of the signal. Without proper bias, the signal could be clipped or distorted.
+
+Gain is the measure of how much the amplifier increases the signal. It depends on the transistor properties and the surrounding resistances. Amplifiers often trade gain against bandwidth, since high gain is harder to maintain at high frequencies.
+
+Field effect transistors can also be used as amplifiers, with the gate voltage controlling the output current. Many audio and radio circuits combine several stages to reach the strength needed.

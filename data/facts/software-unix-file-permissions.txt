@@ -1,0 +1,10 @@
+Unix File Permissions
+
+Unix like systems assign every file three sets of permissions, for the owner, the group, and everyone else.
+Each set contains three flags, read, write, and execute, which together control what a user may do with the file.
+For a regular file, the read flag allows reading its contents, the write flag allows changing them, and the execute flag allows running it as a program.
+For a directory, the read flag allows listing its entries and the execute flag allows entering it and accessing its contents.
+Permissions are often written in octal notation, where read is worth 4, write is worth 2, and execute is worth 1.
+The command chmod changes permissions, and a permission value such as 755 gives the owner full access while others may read and run the file.
+The superuser account, called root, can read and write most files regardless of their permission flags.
+Permissions are stored as part of the file's metadata, separate from the file's contents.

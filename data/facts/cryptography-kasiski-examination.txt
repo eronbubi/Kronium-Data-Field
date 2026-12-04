@@ -1,0 +1,8 @@
+Kasiski examination
+
+Kasiski examination is a method for estimating the key length of a polyalphabetic cipher.
+It looks for repeated sequences of letters in the ciphertext.
+The distances between repeated sequences are often multiples of the key length.
+Factoring those distances shows which key lengths are most likely.
+Friedrich Kasiski published the method in 1863.
+Charles Babbage had worked on a similar approach earlier, though he did not publish it.

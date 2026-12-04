@@ -1,0 +1,9 @@
+Lisp and Symbolic Computing
+
+Lisp was created in 1958 by John McCarthy and is one of the oldest high-level programming languages still in use. Its central idea is that programs and data share a common structure, namely nested lists. Because of this, Lisp programs can inspect and generate other programs, a property that made the language attractive to researchers.
+
+The language was closely associated with early artificial intelligence work. Researchers used it for symbolic reasoning, where problems are expressed as manipulations of symbols rather than numbers. Lisp also popularized features such as recursion as a primary way to repeat operations, and automatic memory management through garbage collection.
+
+Over time, several dialects developed. Scheme favored simplicity and was widely used in teaching and language research. Common Lisp aimed to unify many earlier implementations into a large, standardized language. Each dialect reflected different priorities, but all kept the core list-based design.
+
+Many programming ideas that are now routine, including first-class functions and dynamic typing in some languages, were explored in Lisp. Its long history shows how a language built around a small set of principles can influence the design of tools far beyond its original purpose.

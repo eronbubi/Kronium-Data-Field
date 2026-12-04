@@ -1,0 +1,10 @@
+Process Scheduling
+
+A process is a running program with its own memory space and its own state, managed by the operating system.
+A scheduler decides which ready process receives the processor next.
+Preemptive scheduling lets the operating system interrupt a running process when its time slice ends.
+Round robin scheduling gives each ready process a fixed time quantum in turn.
+A context switch saves the state of one process and restores the state of another.
+Context switches cost time, so schedulers try to balance responsiveness against overhead.
+Many general purpose operating systems combine time slicing with priority levels.
+A process that is waiting for input or disk access is not ready to run and receives no processor time.

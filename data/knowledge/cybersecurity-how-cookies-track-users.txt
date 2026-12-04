@@ -1,0 +1,11 @@
+How Cookies Track Users
+
+HTTP is stateless, which means that by default each request a browser makes is independent of the requests that came before it. Cookies were introduced to solve this problem. A website can send a small piece of text to the browser, and the browser returns it with later requests to the same site. This allows the site to recognize a returning visitor, remember that a user is logged in, or keep items in a shopping cart.
+
+Cookies are tied to a domain. A cookie set by one site cannot be read directly by a different site. However, a page can include resources from other domains, such as images, scripts, or frames, and those resources can set their own cookies. When the same third-party provider appears on many websites, it can receive the cookies it set on each of them and build a profile of visits across those sites.
+
+This is the basis of much online tracking. Advertising networks and analytics providers place their code on numerous pages, and their cookies allow them to connect activity from one site to another. Some people find this unwelcome, which has led browsers and privacy regulations to restrict third-party cookies in various ways.
+
+Cookies are not the only tracking method. Some services use device characteristics, such as screen size, installed fonts, and browser settings, to produce an identifier even without cookies. Such methods are harder for users to see and control.
+
+Users can manage cookies through browser settings. Options include blocking third-party cookies, clearing stored cookies, and using privacy tools that limit cross-site tracking. Deleting cookies will generally sign the user out of websites, so the choice involves a balance between convenience and privacy.

@@ -1,0 +1,10 @@
+SQL Joins
+
+A join combines rows from two or more tables based on a condition that relates their columns.
+An inner join returns only the pairs of rows that satisfy the join condition in both tables.
+A left outer join returns every row from the left table, with empty values where the right table has no match.
+A right outer join is the mirror image of a left outer join, keeping every row from the right table.
+A full outer join keeps unmatched rows from both tables, filling in empty values on the side without a match.
+A cross join pairs every row of one table with every row of the other, producing their full product.
+Joins are written in SQL with the keyword JOIN followed by the table name and an ON clause.
+Databases can run joins using several strategies, such as nested loops, hash joins, and merge joins, chosen by the query planner.

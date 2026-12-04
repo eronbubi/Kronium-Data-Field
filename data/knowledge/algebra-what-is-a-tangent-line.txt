@@ -1,0 +1,11 @@
+What is a tangent line
+
+A tangent line to a curve is a straight line that touches the curve at a single point and has the same direction as the curve at that point. It is the best straight-line approximation of the curve near the point of contact. Tangent lines are central to calculus because they give the instantaneous rate of change of a function.
+
+Consider a curve given by y equals f of x. Take a point on the curve and a second point nearby. The line through both points is called a secant line, and its slope is the change in y divided by the change in x. As the second point slides along the curve toward the first, the secant line rotates toward a limiting position. That limiting line is the tangent line, and its slope is the derivative of f at the point.
+
+The equation of a tangent line at a point (a, f of a) is y equals f of a, plus f prime of a times the quantity x minus a. This is the point-slope form of a line, using the derivative as the slope.
+
+For the parabola y equals x squared at the point (1, 1), the derivative is 2x, which equals 2 at x equals 1. The tangent line is therefore y equals 1 plus 2 times (x minus 1), which simplifies to y equals 2x minus 1.
+
+Tangent lines have practical uses. A ball leaving a curved track moves along the tangent to the track at the moment it leaves, and engineers use tangent lines to design smooth road curves and camera paths.

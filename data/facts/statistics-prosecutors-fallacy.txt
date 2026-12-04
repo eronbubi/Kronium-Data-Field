@@ -1,0 +1,10 @@
+The Prosecutor's Fallacy
+
+The prosecutor's fallacy is the mistake of treating the probability of the evidence given innocence as if it were the probability of innocence given the evidence.
+A DNA match with a random match probability of one in a million does not mean there is only a one in a million chance that the suspect is innocent.
+In a city of one million adults, about one other person would be expected to match by chance, so the match alone would not make the suspect's guilt nearly certain.
+The correct answer depends on the prior probability that the suspect is the source of the evidence, which is a base rate.
+Courts have seen this error in cases where expert match probabilities were confused with the probability of guilt.
+Bayes' theorem is the standard tool for combining a match probability with prior information.
+The same confusion appears in medical testing, where the accuracy of a test is mistaken for the chance that a patient has the disease.
+Clear reasoning requires asking how many people could have produced the evidence, not only how rare the evidence is.

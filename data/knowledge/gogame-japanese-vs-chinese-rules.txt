@@ -1,0 +1,11 @@
+Japanese and Chinese rule sets in Go
+
+Go is played under several rule sets, and the two most widely known are the Japanese and Chinese rules.
+Both sets aim to determine which player controls more of the board, but they count the result in different ways.
+Japanese rules count territory and captured stones, so the stones that were taken during play are subtracted from the opponent's total.
+Chinese rules, also called area scoring, count the stones a player has on the board together with the empty points that player surrounds.
+Because area scoring counts stones directly, it is often simpler to apply at the end of a game.
+The two systems usually reach the same winner, although the exact margin can differ.
+Komi values also differ between the two systems, with 6.5 points common under Japanese rules and 7.5 points common under Chinese rules.
+Other variations exist, including rules about passing, seki and repeated positions.
+Players usually agree on a rule set before the game begins so that the final count is clear to both sides.

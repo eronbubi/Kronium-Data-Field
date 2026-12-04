@@ -1,0 +1,11 @@
+What Is a Training Dataset?
+
+A training dataset is the collection of examples that a machine learning model uses to learn. Each example typically consists of an input, such as a photograph, a sentence or a row of sensor readings, and sometimes a label that states the correct output. The quality and size of the dataset strongly influence what a model can learn.
+
+Datasets are usually divided into several parts. The training set is used to adjust the model's parameters. A validation set is used during development to compare design choices, such as the number of layers in a network or the learning rate. A test set is kept aside until the end and used to estimate how the finished model will perform on new data.
+
+Data quality matters as much as data quantity. Labels can contain mistakes, and examples can be biased if they do not represent the situations where the model will be used. A face recognition system trained mostly on one group of people, for example, may perform worse on others. Careful data collection, cleaning and documentation are therefore an important part of machine learning work.
+
+A model can also overfit its dataset. This happens when it memorizes the training examples, including their noise, instead of learning patterns that carry over to new inputs. Overfitting is usually detected by comparing performance on the training set with performance on the validation set. A large gap suggests that the model has memorized rather than generalized.
+
+Public datasets such as MNIST, a collection of handwritten digit images, have been widely used as benchmarks for teaching and research.

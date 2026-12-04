@@ -1,0 +1,11 @@
+What Hilbert's hotel shows about infinity
+
+Hilbert's hotel is a thought experiment that David Hilbert used in lectures to explain some surprising properties of infinite sets. Imagine a hotel with infinitely many rooms, numbered one, two, three and so on. Every room is occupied, and a new guest arrives.
+
+At first this seems to be a problem, because a finite hotel would have no free room. In the infinite hotel the manager asks each current guest to move from room n to room n + 1. Then room one becomes free for the new guest, and every guest still has a room.
+
+The hotel can also accept infinitely many new guests. The manager moves each current guest from room n to room 2n, which leaves all the odd-numbered rooms free. Those rooms can then be given to an infinite group of new arrivals.
+
+These examples show that an infinite set can be put into a one to one matching with a proper part of itself. The whole numbers can be matched with the even numbers in exactly this way. This property does not happen for finite sets, and it is one of the features that makes infinite sets different from finite ones.
+
+The thought experiment prepares the reader for Georg Cantor's work, where some infinite sets turn out to be larger than others.

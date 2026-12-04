@@ -1,0 +1,9 @@
+How DSL Uses Telephone Lines
+
+Digital subscriber line, or DSL, is a technology that sends high-speed data over the same copper telephone wires used for ordinary voice calls. It works because a phone line can carry much more than the narrow band needed for speech. Voice uses only the lower part of the frequency range, so the higher frequencies remain free for data.
+
+At the customer's home, a filter called a splitter separates the two kinds of signal. Voice passes to the telephone, while data frequencies pass to a DSL modem. Without these filters, the high-frequency data could cause noise on ordinary phones, and the voice could interfere with the data.
+
+At the telephone exchange, a device called a DSL access multiplexer connects many customer lines to the internet. It separates the data from each line and passes it into the provider's network. The distance between the customer and the exchange matters greatly, because copper loses high-frequency signals as they travel. Connection speeds generally drop as the line gets longer.
+
+Variants of DSL differ in how they divide the available frequencies between downloads and uploads. Asymmetric versions devote more bandwidth to downloads, which suits typical home use. Newer versions can achieve higher speeds, but they still depend on the quality and length of the copper line.

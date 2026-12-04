@@ -1,0 +1,7 @@
+A random forest is an ensemble learning method that combines the predictions of many decision trees.
+Leo Breiman described the random forest method in a 2001 paper.
+Each tree in a random forest is trained on a bootstrap sample, which is a random sample drawn with replacement from the training data.
+At each split, a random forest considers only a random subset of the features.
+The final prediction of a random forest is a majority vote for classification and an average for regression.
+Averaging many trees reduces the variance that a single deep decision tree would have.
+Random forests are widely used on tabular data because they are robust and need relatively little tuning.

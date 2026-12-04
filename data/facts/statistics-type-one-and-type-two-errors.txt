@@ -1,0 +1,10 @@
+Type I and Type II Errors
+
+A type I error happens when a statistical test rejects a null hypothesis that is actually true. It is also called a false positive.
+A type II error happens when a test fails to reject a null hypothesis that is actually false. It is also called a false negative.
+The significance level, often written as alpha, is the maximum type I error rate a researcher accepts, commonly set at 0.05.
+If alpha is 0.05 and the null hypothesis is true, a test will wrongly reject it about 5 times in 100 repeated studies.
+Reducing the chance of a type I error usually increases the chance of a type II error, unless the sample size is also increased.
+The power of a test is the probability of correctly rejecting a false null hypothesis, and it equals 1 minus the type II error rate.
+A courtroom verdict has a similar structure, where convicting an innocent person is a type I error and acquitting a guilty person is a type II error.
+A smaller significance level reduces type I errors but makes type II errors more likely for a fixed sample size.

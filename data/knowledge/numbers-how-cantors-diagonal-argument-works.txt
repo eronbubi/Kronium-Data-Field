@@ -1,0 +1,11 @@
+How Cantor's diagonal argument works
+
+Georg Cantor's diagonal argument is a method for showing that some infinite sets are larger than others. It applies to the real numbers between 0 and 1, which are written as decimals. The argument shows that these numbers cannot be put into a complete numbered list.
+
+Suppose someone claims to have listed every real number between 0 and 1 in a numbered list. Write each number as an infinite decimal, such as 0.3141592..., 0.5000000..., 0.7182818... and so on. Now look at the first digit after the decimal point in the first number, the second digit of the second number, the third digit of the third number, and so on down the diagonal of the list.
+
+Build a new number by choosing each digit to be different from the digit on the diagonal. For example, change each diagonal digit to a 5 if it is not a 5, and to a 6 if it is a 5. The resulting decimal is a real number between 0 and 1.
+
+This new number cannot be in the list. It differs from the first number in the first digit, from the second number in the second digit, and so on. Every number in the supposed complete list therefore differs from the new number in at least one place, which is a contradiction.
+
+The argument shows that the real numbers cannot be counted, while the natural numbers can. Cantor first proved this result in 1874 using a different method, and the diagonal proof appeared in 1891. Because of this, mathematicians say the real numbers form an uncountable infinity, which is larger than the countable infinity of the natural numbers.

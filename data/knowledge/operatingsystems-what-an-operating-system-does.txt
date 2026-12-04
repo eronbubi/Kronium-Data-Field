@@ -1,0 +1,13 @@
+What an operating system does
+
+An operating system is the layer of software that sits between computer hardware and the applications people use. Without it, every program would need its own detailed instructions for talking to the processor, memory, disks and network devices. The operating system takes on that work and presents simpler, consistent services instead.
+
+Its first job is resource management. A computer has a limited number of processor cores, a fixed amount of memory and a limited number of input and output channels. The operating system decides how these are shared among many running programs so that each gets a fair and useful share. It also keeps programs apart, so that a bug or a malicious program in one application cannot easily corrupt the data of another.
+
+A second job is providing abstractions. Programs work with files rather than with raw disk sectors, and with windows, sockets and threads rather than with raw hardware signals. These abstractions make software easier to write and easier to move between different machines.
+
+A third job is security and access control. The operating system checks who is logged in, which files a user may read or change, and which programs may use sensitive hardware. These checks rely on the kernel being protected from ordinary programs.
+
+Finally, the operating system offers an interface for people. This can be a command line where text commands are typed, or a graphical desktop with windows, icons and menus. Both interfaces depend on the same underlying services.
+
+Popular examples include Windows, macOS, Linux, Android, iOS and various Unix-like systems. Although they differ in design, they all address the same basic problems of sharing hardware safely and efficiently among many programs.

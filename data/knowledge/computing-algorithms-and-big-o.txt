@@ -1,0 +1,11 @@
+Algorithms and Big-O Notation
+
+An algorithm is a finite, precise sequence of steps that solves a problem. Euclid's method for finding the greatest common divisor of two numbers, described more than two thousand years ago, is a classic example. A sound algorithm must eventually stop and must produce a defined result for every valid input.
+
+Two algorithms can solve the same problem with very different efficiency. To compare them, computer scientists look at how the number of steps grows as the input size, usually written n, gets larger. This is described with big-O notation. An algorithm that takes about n steps is O(n), while one that takes about n squared steps is O(n squared). Big-O ignores constant factors and minor terms and focuses on the growth pattern.
+
+Consider searching for a name in a printed phone book. A linear search checks every entry in turn, which can take up to n comparisons. A binary search works only on sorted data: it checks the middle entry, discards the half that cannot contain the target, and repeats. For a sorted list of a million entries, binary search needs at most about 20 comparisons, because 2 to the power of 20 is roughly one million.
+
+Sorting shows the same trade-offs. Bubble sort repeatedly compares neighbouring items and has a worst case of O(n squared), which becomes impractical for large lists. Merge sort splits the list in half, sorts each half and merges the results, guaranteeing O(n log n) in the worst case. Quicksort is also O(n log n) on average, although its worst case is O(n squared).
+
+Good algorithm design often depends on choosing the right data structure. A hash table can look up a key in constant time on average, regardless of how many items it holds, which is why it is so widely used. Understanding complexity lets developers predict how software will behave when its data grows from thousands of items to billions.

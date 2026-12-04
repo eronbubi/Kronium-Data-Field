@@ -1,0 +1,9 @@
+Scytale and transposition
+
+A transposition cipher keeps the letters of a message but changes their order.
+The scytale is an ancient tool often linked to Sparta, where a strip of leather was wrapped around a rod.
+Writing a message along the rod and then unwinding the strip produced scrambled text.
+Only a rod of matching diameter could restore the original message.
+Transposition ciphers can be combined with substitution to make messages harder to read.
+Columnar transposition writes text into a grid and reads the columns in a chosen order.
+The security of a transposition cipher depends on the key that sets the reading order.

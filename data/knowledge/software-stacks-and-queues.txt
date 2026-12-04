@@ -1,0 +1,11 @@
+Stacks and Queues
+
+A stack is a data structure that follows a last in, first out rule. The most recently added item is the first one removed. Its two basic operations are push, which adds an item to the top, and pop, which removes the item at the top.
+
+A stack is a natural fit for tasks that need to return to earlier work. Programming languages use a call stack to remember where each active function should return when it finishes. Undo features in editors often push each change onto a stack, so the latest change is the first one reversed. Parsers and expression evaluators also use stacks to track nested brackets and pending operations.
+
+A queue follows a first in, first out rule. Items join at the back and leave from the front, much like people waiting in a line. Its basic operations are enqueue, which adds an item at the back, and dequeue, which removes the item at the front.
+
+Queues are used whenever work must be handled in arrival order. Print spools, message brokers, and breadth first search in a graph all rely on queues. A variant called a priority queue removes the item with the highest priority rather than the oldest one, and it is often built on a heap.
+
+Both structures can be implemented with an array or with a linked list. An array based stack is simple and fast when its size is known in advance. A naive array based queue can waste space at the front, so practical implementations often use a circular buffer that wraps around.

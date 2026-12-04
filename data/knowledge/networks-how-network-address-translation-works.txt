@@ -1,0 +1,11 @@
+How Network Address Translation Works
+
+Network address translation, usually called NAT, allows many devices on a private network to share a single public IP address when they connect to the internet. It became essential as the supply of IPv4 addresses ran short, because most homes and offices need far more devices than they could receive individual public addresses for.
+
+Inside a home network, devices receive private addresses from ranges reserved for local use. These addresses are not routed on the public internet, so the router must act as a go-between. When a laptop sends a request to a web server, the router replaces the laptop's private source address with its own public address. It also changes the source port number, so that it can remember which device made each request.
+
+The router records this mapping in a translation table. When the reply returns from the web server, it arrives at the router's public address and port. The router looks up the table, finds the device that sent the original request, rewrites the destination address and port, and forwards the reply to the correct laptop.
+
+NAT provides a side effect that many people value. Because the router only forwards replies to connections that a device initiated, unsolicited traffic from outside is usually dropped. This is not a complete security measure, but it works alongside a firewall to limit access to devices behind the router.
+
+NAT can cause complications for some applications, particularly those that expect a device to accept incoming connections. Techniques such as port forwarding and the use of IPv6, which provides enough addresses for every device, have been developed to address these needs.

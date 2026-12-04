@@ -1,0 +1,11 @@
+How magnetic resonance imaging uses magnets
+
+Magnetic resonance imaging, usually called MRI, creates detailed pictures of the inside of the body without using X-rays. Its operation depends on strong magnetic fields and radio waves working together with the magnetic properties of atomic nuclei.
+
+The core of an MRI scanner is a very strong magnet, typically a superconducting solenoid cooled to extremely low temperatures. Its field is commonly between 1.5 and 3 teslas, tens of thousands of times stronger than Earth's magnetic field. This field aligns the spins of hydrogen nuclei in the body, which are abundant in water and fat.
+
+Gradient coils add smaller, controlled variations to the main field. These variations make the strength of the field change from one location to another, so each small region of the body resonates at a slightly different frequency.
+
+A radio-frequency pulse then tilts the aligned nuclei away from the main field. As they return to alignment, they release energy as radio signals. The scanner detects these signals and uses the gradient information to work out where each signal came from.
+
+A computer combines many such measurements into a cross-sectional image. Soft tissues show clear contrast, which makes MRI useful for studying the brain, joints and organs.

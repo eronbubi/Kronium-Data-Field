@@ -1,0 +1,12 @@
+Facts about powers of two
+
+The powers of two are the numbers 2, 4, 8, 16, 32 and so on, where each one is twice the one before.
+The number 2 to the power 10 equals 1024, which is close to 1000 and is why computing uses the prefix kibi for 1024 bytes.
+The number 2 to the power 20 equals 1,048,576.
+An unsigned 8-bit value can store any whole number from 0 to 255, because 2 to the power 8 equals 256.
+The original IPv4 internet addressing scheme uses 32-bit addresses, which means it has 2 to the power 32 possible addresses, about 4.3 billion.
+Every whole number can be written as a sum of distinct powers of two, which is the basis of binary notation.
+The number 1 is 2 to the power 0.
+The powers of two are the only numbers whose only prime factor is 2.
+Doubling a binary number moves all of its digits one place to the left.
+Many computer memory sizes are powers of two because binary addressing naturally counts in those sizes.

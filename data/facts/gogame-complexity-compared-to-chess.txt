@@ -1,0 +1,7 @@
+Complexity of Go compared to chess
+
+Go has far more legal board positions than chess.
+The number of possible moves on an empty 19 by 19 board is much larger than the number of opening moves in chess.
+Go uses simple rules, yet its strategy is very difficult to analyze completely.
+Because of this complexity, computers reached top human level in Go much later than in chess.
+Players often judge positions by recognizing patterns rather than calculating every possible line.

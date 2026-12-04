@@ -1,0 +1,11 @@
+Threads and Concurrency
+
+A thread is an independent sequence of instructions that runs within a process. Threads in the same process share the same memory, which makes communication between them fast but also means they can interfere with each other. Each thread has its own stack and its own set of registers, and the operating system schedules threads onto processor cores.
+
+Concurrency means that several tasks make progress during overlapping periods of time. It does not require that the tasks run at the same instant. Parallelism means that tasks truly run at the same time on different cores. A program can be concurrent on a single core, where the scheduler switches between threads, or parallel on several cores.
+
+Because threads share memory, a program must coordinate access to shared data. Mutual exclusion locks allow only one thread into a critical section at a time. Condition variables let a thread wait until another thread signals that something has changed. Semaphores count available resources and allow a limited number of threads to proceed.
+
+Writing correct concurrent code is difficult. Race conditions, deadlocks, and subtle ordering bugs can appear only under particular timing, which makes them hard to test. Many programmers therefore prefer designs that avoid shared mutable state, such as message passing between threads or immutable data.
+
+Some languages provide higher level tools to simplify this work. Examples include thread pools that reuse a fixed set of threads for many small tasks, futures that represent results not yet computed, and channels that pass values from one thread to another in a controlled way.

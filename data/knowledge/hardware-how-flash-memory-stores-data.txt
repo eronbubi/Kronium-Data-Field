@@ -1,0 +1,9 @@
+How Flash Memory Stores Data
+
+Flash memory is a type of non-volatile storage that keeps its data without electrical power. It is built from transistors whose structure can trap a small amount of electric charge, and each such transistor acts as one memory cell.
+
+In a common design, each cell has an insulated region that can hold electrons. Adding electrons raises the threshold voltage of the transistor, and the chip reads the stored state by measuring that voltage. By distinguishing several different charge levels, a single cell can store more than one bit.
+
+Writing data to flash is more involved than reading it. Electrons must be forced through a thin insulating layer, typically by a quantum effect called Fowler-Nordheim tunneling. Erasing usually happens in large blocks rather than in single cells. Each program and erase cycle causes slight wear to the insulation, which is why flash memory has a limited number of write cycles.
+
+The controller inside a solid-state drive or memory card hides most of these details. It spreads writes across the chip so that no single area wears out early, a technique known as wear leveling. It also keeps spare blocks in reserve to replace any that fail, and it tracks where each piece of logical data is physically stored.

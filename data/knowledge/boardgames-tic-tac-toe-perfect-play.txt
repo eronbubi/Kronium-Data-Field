@@ -1,0 +1,11 @@
+Perfect play in tic-tac-toe
+
+Tic-tac-toe is a simple game for two players who take turns marking cells on a three by three grid. The first player to complete a row, column or diagonal wins. Because the board is small, the full range of possible games can be analyzed completely.
+
+When both players play perfectly, the game always ends in a draw. The first player has several good opening moves, and the center cell is considered strong. The corners are also useful, while the edge cells offer fewer chances to create threats.
+
+A key idea in the game is the fork. A fork occurs when a player creates two separate lines that each need one more mark to win. The opponent can block only one of them, so the forking player wins on the next turn. Preventing a fork requires careful defense early in the game.
+
+Because the game is so easy to analyze, it is often used to demonstrate basic ideas in game theory and artificial intelligence. Simple programs can play it perfectly with a small search of possible moves.
+
+Tic-tac-toe is widely taught to children as an introduction to strategy. It shows that even a short game can contain careful reasoning about threats and defenses.

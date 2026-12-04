@@ -1,0 +1,11 @@
+How Dependency Resolution Works
+
+Most software projects rely on other libraries, and each of those libraries may rely on further libraries. Dependency resolution is the work of choosing one version of each library so that every requirement in the project is satisfied at the same time. A package manager performs this task when a project is installed or updated.
+
+Each package declares its dependencies along with version ranges that it accepts. For example, a package might require any version of a library from 2.0 up to, but not including, 3.0. The resolver builds a graph of these requirements and searches for a combination of concrete versions that fits all of them.
+
+The problem can be hard. When two packages require incompatible versions of the same library, no single version may satisfy both, and the resolver must report a conflict. Some resolvers try different combinations through backtracking, which means they try one choice, and if it leads to a conflict they return and try another. Modern resolvers often use smarter search methods to avoid exploring the same dead ends repeatedly.
+
+Once a solution is found, many tools write it into a lock file. The lock file records the exact version of every package, including indirect ones, along with checksums that verify the downloaded contents. Reinstalling from the lock file reproduces the same environment on another machine or at a later date.
+
+Semantic versioning helps resolvers by signaling which releases are expected to be compatible. Even so, dependency resolution remains a common source of frustration, and careful choice of version ranges is an important habit for maintainers.

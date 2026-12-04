@@ -1,0 +1,13 @@
+Virtual Memory
+
+Virtual memory is a system that gives each running program the impression of its own large, private address space. The addresses a program uses are virtual addresses. The operating system and the processor work together to translate them into physical addresses in RAM.
+
+The address space is divided into fixed size blocks called pages, commonly 4 kilobytes on many systems. Physical memory is divided into frames of the same size. A page table records which frame holds each page, and the processor consults this table during translation.
+
+Translation is accelerated by a small cache called the translation lookaside buffer, which keeps recently used translations. When a translation is missing from this cache, the processor must walk the page table, which takes more time.
+
+If a program accesses a page that is not currently in RAM, a page fault occurs. The operating system then loads the page from storage, possibly after freeing a frame by writing another page out to disk. This process is called paging, and it is much slower than an ordinary memory access.
+
+Virtual memory offers several benefits. Programs are isolated from each other, so one program cannot read another program's memory directly. Programs can use more memory than physically exists, as long as their active pages fit. Memory can also be shared between processes when they map the same frame.
+
+When a system needs more pages than RAM can hold at once, it can slow dramatically because it spends most of its time moving pages in and out of storage. This condition is called thrashing.

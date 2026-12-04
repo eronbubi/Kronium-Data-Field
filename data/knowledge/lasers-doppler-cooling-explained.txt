@@ -1,0 +1,11 @@
+Doppler cooling explained
+
+Doppler cooling is a method for slowing atoms with laser light. It relies on the Doppler effect, the change in observed frequency that occurs when a source moves relative to an observer. An atom moving toward a laser beam sees the light shifted to a higher frequency, while an atom moving away sees a lower frequency.
+
+The laser is tuned slightly below the frequency of an atomic transition. Atoms moving toward the beam see the light shifted up, closer to resonance, so they absorb photons from it more often. Each absorbed photon transfers a small amount of momentum opposite to the atom's motion, slowing it down.
+
+Atoms that are not moving toward the beam absorb less light, so the net effect is a drag that reduces their speed. Beams from opposite directions are often used together so that atoms are slowed along all axes.
+
+After absorption, the atom re-emits light spontaneously in a random direction. Over many cycles these random kicks cancel out on average, so the atom loses kinetic energy without drifting.
+
+Doppler cooling can reach temperatures in the microkelvin range. Further refinements, such as polarization gradient cooling, can go lower still. These techniques are central to research on ultracold atoms.

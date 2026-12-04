@@ -1,0 +1,8 @@
+Lisp and Its Parentheses
+
+Lisp programs are written using many parentheses to group expressions.
+The notation keeps code and data in the same nested list structure.
+This uniform structure makes it easier for programs to manipulate other programs.
+Lisp was among the first languages to rely heavily on recursion.
+Many text editors added special support for matching Lisp parentheses.
+Lisp has been used in computer algebra systems and in some AI research.

@@ -1,0 +1,11 @@
+The Caesar cipher explained
+
+The Caesar cipher is one of the simplest and oldest known methods of encryption. Each letter in a message is replaced by a letter a fixed number of places further along the alphabet. With a shift of three, for example, A becomes D and B becomes E. The receiver reverses the process by shifting the letters back by the same amount.
+
+The cipher is named after Julius Caesar, who is said to have used it in his private correspondence. Ancient sources mention the method, and it was probably used by others as well. Its basic design appears in many early writing systems that needed a simple way to hide meaning from casual readers.
+
+The main weakness of the Caesar cipher is the small number of possible keys. In a standard English alphabet there are only twenty-five useful shifts. An attacker can simply try each one until the text becomes readable. Even without trying every key, letter frequency analysis can reveal the shift quickly, because the most common ciphertext letter usually stands for E.
+
+Despite its weakness, the Caesar cipher remains valuable in education. It introduces ideas such as keys, plaintext, ciphertext, and cryptanalysis in a clear form. It also shows why secure systems need large key spaces and why patterns in the original language must be hidden.
+
+Variations of the shift idea were used for centuries. Later systems combined shifts with keywords or mixed alphabets to reduce the risk of simple attacks. The Caesar cipher therefore marks the starting point of a long development in classical cryptography.

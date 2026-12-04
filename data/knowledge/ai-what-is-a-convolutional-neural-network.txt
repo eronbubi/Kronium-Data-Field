@@ -1,0 +1,11 @@
+What Is a Convolutional Neural Network?
+
+A convolutional neural network, often abbreviated CNN, is a type of neural network designed for data with a grid-like structure, most commonly images. Its architecture takes advantage of the fact that useful visual features are local and can appear at many positions in an image.
+
+The main building block is the convolutional layer. A small filter, sometimes called a kernel, slides across the input and computes a weighted sum at each position. The same filter weights are reused across the whole image, so the network learns a feature detector, such as an edge detector, that works anywhere in the picture. This weight sharing greatly reduces the number of parameters compared with a fully connected network.
+
+Convolutional layers are usually followed by an activation function, commonly ReLU, and by pooling layers. A pooling layer summarizes a small region, for example by keeping the largest value. This reduces the spatial size of the data and makes the detected features less sensitive to small shifts.
+
+Stacking these layers produces a hierarchy. Early layers detect simple patterns such as edges and colors. Deeper layers combine them into shapes and object parts. The final layers typically form a classifier that assigns probabilities to categories.
+
+CNNs were central to the image recognition breakthroughs of the 2010s, including the 2012 ImageNet result. They are also used in medical imaging, video analysis and other tasks involving spatial data.

@@ -1,0 +1,9 @@
+System calls
+
+A system call is a controlled request from a program to the operating system kernel.
+Programs use system calls to open files, create processes, send network data and allocate memory.
+Most programming languages hide system calls behind library functions.
+Switching from user mode to kernel mode has a cost, so frequent system calls can slow a program.
+The kernel checks each request for validity before carrying it out.
+Error codes returned by system calls tell the program when a request fails.
+Different operating systems offer different system call interfaces, which affects portability of software.

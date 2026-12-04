@@ -1,0 +1,11 @@
+How Ransomware Spreads and How to Defend Against It
+
+Ransomware is a type of malicious software that encrypts a victim's files and demands payment in exchange for the decryption key. It is one of the most disruptive forms of malware because it can stop an individual or an organization from working until the problem is resolved. Understanding its general patterns helps users recognize when to take protective steps.
+
+Ransomware usually arrives through an existing weakness. Common routes include malicious email attachments, deceptive downloads, and unpatched software that allows an attacker to run code remotely. Once inside a system, the malware may search for shared drives, cloud sync folders, and attached storage, then encrypt the files it can reach.
+
+Because ransomware targets accessible files, the way backups are stored determines how much damage it causes. Backups that are permanently connected to the computer or network can be encrypted along with the original data. Backups kept offline, or stored in a way that prevents modification for a set period, are much harder to reach.
+
+Prevention relies on several layers. Keeping systems updated closes many of the routes that ransomware uses. Multi-factor authentication limits the spread of stolen credentials. Least-privilege settings prevent a single account from changing large amounts of data. Careful handling of attachments and downloads removes the most common entry point.
+
+If an infection occurs, the recommended response is to disconnect affected devices from networks to stop further spread, avoid paying without considering the available guidance, and restore from clean backups. Official guidance from national cybersecurity agencies and reputable security vendors often includes decryption tools for some known strains.

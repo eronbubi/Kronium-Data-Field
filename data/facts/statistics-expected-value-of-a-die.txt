@@ -1,0 +1,10 @@
+The Expected Value of a Die
+
+The expected value of a random outcome is the long-run average result over many repetitions.
+A fair six-sided die shows each face from 1 to 6 with probability one sixth.
+The expected value is found by multiplying each outcome by its probability and adding the results.
+For a fair die, the calculation is 1 times one sixth, plus 2 times one sixth, and so on up to 6 times one sixth.
+The sum of the faces is 21, so the expected value is 21 divided by 6, which equals 3.5.
+No single roll of a die can ever show 3.5, because the die only shows whole numbers.
+Over many rolls, however, the average of the results tends to approach 3.5.
+Expected value is a property of the random process, not a prediction of the next outcome.

@@ -1,0 +1,13 @@
+What is a complex number
+
+A complex number is a number of the form a plus bi, where a and b are real numbers and i is the imaginary unit. The imaginary unit is defined by the property that i squared equals negative 1. Since no real number squared gives a negative result, i is not a real number, and complex numbers extend the real number line into a plane.
+
+The real number a is called the real part and b is called the imaginary part. The number 3 plus 4i has real part 3 and imaginary part 4. Real numbers are complex numbers whose imaginary part is zero, and purely imaginary numbers have a real part of zero.
+
+Complex numbers can be drawn as points on a two-dimensional plane called the complex plane. The horizontal axis holds the real part and the vertical axis holds the imaginary part. The distance from the origin to the point, called the modulus, is found with the Pythagorean theorem. For 3 plus 4i, the modulus is the square root of 9 plus 16, which equals 5.
+
+Complex numbers can be added by adding their real parts and imaginary parts separately. They can be multiplied using the rule that i squared equals negative 1. For example, (1 plus i) times (1 plus i) equals 2i.
+
+The fundamental theorem of algebra states that every polynomial of positive degree with complex coefficients has at least one complex root. This means complex numbers are enough to solve any polynomial equation, which is one reason they are central in engineering, physics and signal processing.
+
+Complex numbers were first used in the 1500s to solve cubic equations, and they became widely accepted only after mathematicians gave them a clear geometric meaning in the late 1700s and early 1800s.

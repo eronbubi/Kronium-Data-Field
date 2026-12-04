@@ -1,0 +1,10 @@
+Static Versus Dynamic Typing
+
+Static typing means that the types of variables and expressions are checked before the program runs.
+Dynamic typing means that types are checked while the program runs, when each operation is actually performed.
+Languages such as Java, C, and Rust are generally considered statically typed.
+Languages such as Python, Ruby, and JavaScript are generally considered dynamically typed.
+Static type checks can catch some mistakes, such as passing a text value where a number is required, before the program is ever run.
+Dynamic typing often allows faster experimentation and shorter code, but type errors may only appear when a particular path is executed.
+Some languages combine the two approaches, using type inference to deduce types without requiring every declaration to be written out.
+Strong typing refers to how strictly a language refuses implicit conversions, and it is a different idea from whether checking happens statically or dynamically.

@@ -1,0 +1,12 @@
+Multi-Factor Authentication Facts
+
+Multi-factor authentication requires two or more different kinds of proof before an account is opened.
+The three common categories are something you know, something you have, and something you are.
+A password combined with a one-time code from an authenticator app is a common example of multi-factor authentication.
+Something you have can be a phone, a smart card, or a hardware security key.
+Something you are refers to biometric traits such as a fingerprint or a face scan.
+Authenticator apps generate time-based one-time codes that usually change every 30 seconds.
+Text message codes are better than no second factor, but they are weaker than app-based or hardware-key options because phone numbers can be taken over through SIM swapping.
+Hardware security keys that follow the FIDO2 standard check the website address before they respond, which helps defeat many phishing sites.
+Backup codes issued by a service can recover an account if a phone is lost, so they should be stored somewhere safe.
+Email accounts deserve multi-factor protection first, because email is often used to reset passwords for other accounts.

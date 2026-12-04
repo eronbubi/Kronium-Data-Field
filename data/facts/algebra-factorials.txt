@@ -1,0 +1,12 @@
+Factorials
+
+The factorial of a whole number n, written n exclamation mark, is the product of all whole numbers from 1 up to n.
+For example, 5 factorial equals 5 times 4 times 3 times 2 times 1, which equals 120.
+By definition, 0 factorial equals 1.
+The factorial of 1 equals 1.
+The factorial of 4 equals 24.
+Each factorial can be found from the previous one by multiplying by the current number, so n factorial equals n times n minus 1 factorial.
+Factorials grow very quickly, so 10 factorial equals 3628800.
+Factorials count the number of ways to arrange n distinct objects in a line.
+For example, three books can be arranged on a shelf in 3 factorial, which equals 6, different orders.
+Factorials are used in the binomial coefficient, which counts the number of ways to choose items from a larger set.

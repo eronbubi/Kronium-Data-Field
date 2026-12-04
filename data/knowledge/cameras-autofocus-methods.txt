@@ -1,0 +1,9 @@
+How autofocus works
+
+Autofocus is a system that moves the lens elements automatically until the subject appears sharp. Two main methods are used in modern cameras. The first is contrast detection, which examines the image on the sensor itself. The camera adjusts focus while measuring the contrast between neighboring pixels. Contrast peaks when the image is sharpest, so the camera searches for that peak and stops there.
+
+The second method is phase detection. It splits light from the lens into two separate beams and compares the images they form. When the subject is in focus, the two images line up. If they do not line up, the camera can calculate how far and in which direction the lens must move. Because it knows the direction immediately, phase detection is usually faster than contrast detection.
+
+Many current cameras combine both methods. Phase detection quickly moves the lens close to the correct position, and contrast detection fine-tunes the result. Some cameras also use dedicated sensors on the main chip, which place phase detection pixels across the frame.
+
+Autofocus systems often track faces or eyes, and they can follow a moving subject from frame to frame. These features depend on software that recognizes shapes and predicts movement.

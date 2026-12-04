@@ -1,0 +1,12 @@
+Product and chain rules for derivatives
+
+The product rule states that the derivative of a product f times g equals f prime times g, plus f times g prime.
+For example, the derivative of x times sine x equals sine x plus x times cosine x.
+The quotient rule gives the derivative of f over g as, g times f prime minus f times g prime, all divided by g squared.
+The chain rule states that the derivative of a composite function f of g of x equals f prime of g of x, times g prime of x.
+The derivative of sine of x squared equals cosine of x squared, times 2x.
+The chain rule is used whenever one function is placed inside another, such as in the square root of x squared plus 1.
+The derivative of the natural exponential function e to the power of x equals e to the power of x itself.
+The derivative of the natural logarithm of x equals 1 divided by x, for positive values of x.
+A constant factor in front of a function stays in front when the derivative is taken.
+Repeated use of the product and chain rules allows derivatives of complicated expressions to be found step by step.

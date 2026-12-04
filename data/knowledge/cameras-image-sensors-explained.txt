@@ -1,0 +1,9 @@
+How image sensors turn light into signals
+
+A digital camera records an image with a sensor, a flat chip covered by millions of tiny light-sensitive sites called pixels. Each pixel collects photons during the exposure and converts them into an electrical charge. The more light that hits a pixel, the larger the charge it builds up.
+
+Most sensors are either CCD or CMOS types. In a CCD, the charges are shifted across the chip and read out at one corner. In a CMOS sensor, each pixel has its own amplifier and readout circuitry, which allows faster reading and lower power use. Most modern cameras use CMOS technology.
+
+Pixels on their own cannot tell colors apart, because they only measure brightness. To capture color, a filter called a Bayer pattern is placed over the sensor. It covers each pixel with a red, green, or blue filter, and green appears twice as often as the others because the human eye is most sensitive to green. Software then estimates the full color at each location by combining neighboring pixels, a process called demosaicing.
+
+After the charge is read, an analog-to-digital converter turns it into a number. The camera processor then adjusts brightness, color, and sharpness before saving the image as a file.

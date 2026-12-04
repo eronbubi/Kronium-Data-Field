@@ -1,0 +1,13 @@
+What Is Overfitting?
+
+Overfitting occurs when a machine learning model learns the details and noise of its training data so closely that it performs poorly on new data. The model has effectively memorized the examples rather than learning the general patterns behind them. It may score very well during training and then disappoint once it is used in practice.
+
+A simple illustration uses curve fitting. Suppose a set of points follows a roughly straight-line trend with some random scatter. A straight line captures the trend and generalizes well. A very high-degree polynomial can pass exactly through every training point, including the scatter, but it will swing wildly between points and make poor predictions elsewhere.
+
+Overfitting is more likely when a model has many parameters, when the training dataset is small, or when the model is trained for a long time without checks. Noisy or mislabeled data can also encourage a model to memorize errors.
+
+Practitioners detect overfitting by comparing performance on the training set with performance on a separate validation set. If training accuracy keeps improving while validation accuracy stops improving or gets worse, the model is probably overfitting.
+
+Several techniques reduce the problem. These include collecting more data, simplifying the model, using regularization methods that penalize large weights, adding dropout to neural networks, augmenting data with transformed examples, and stopping training early when validation performance peaks.
+
+Overfitting is one of the central challenges of machine learning, because the goal is never to perform well only on examples the model has already seen.

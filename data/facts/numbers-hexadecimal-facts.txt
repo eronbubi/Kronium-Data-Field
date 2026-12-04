@@ -1,0 +1,11 @@
+Facts about hexadecimal numbers
+
+Hexadecimal is a base 16 number system that uses the digits 0 through 9 and the letters A through F.
+The letter A stands for 10, B for 11, C for 12, D for 13, E for 14 and F for 15.
+The hexadecimal number FF equals 255 in decimal, which is the largest value that fits in one byte.
+Each hexadecimal digit represents exactly four binary digits, which is why it is a compact way to write binary values.
+Hexadecimal numbers are often written with a 0x prefix in programming, so 0x1F means 31.
+Web colors are often written as six hexadecimal digits, with pairs of digits for red, green and blue.
+Pure white is written as FFFFFF in hexadecimal color codes.
+The number 16 is a power of two, which is why hexadecimal divides binary numbers neatly.
+Hexadecimal is used to display memory addresses and error codes in computing.

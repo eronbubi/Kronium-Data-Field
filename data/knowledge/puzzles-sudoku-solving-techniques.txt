@@ -1,0 +1,11 @@
+Sudoku solving techniques
+
+Sudoku is solved by logic, and most puzzles can be completed without guessing. The simplest technique is the naked single. It applies when a cell has only one possible digit left after checking its row, column and box. Filling that digit in often reveals new options elsewhere.
+
+Another common method is the hidden single. Here a digit can go in only one cell within a row, column or box, even if that cell has other candidates. Solvers scan each unit for digits that have nowhere else to go.
+
+More advanced techniques involve groups of cells. A naked pair occurs when two cells in the same unit share only the same two candidates. Those two digits can then be removed from the other cells in that unit. Similar patterns exist for triples and quads.
+
+Pencil marks help solvers track candidates. Writing small possible digits in each empty cell makes patterns easier to spot. Many players work through the grid systematically, updating marks after each placement.
+
+Puzzles rated as hard may require specialized patterns such as X-wings or swordfish. These techniques look across rows and columns to eliminate candidates. Learning the patterns gradually is usually more effective than memorizing many names at once.

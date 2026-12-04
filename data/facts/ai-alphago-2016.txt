@@ -1,0 +1,6 @@
+AlphaGo is a Go-playing program developed by DeepMind, a company based in London.
+In March 2016 AlphaGo defeated Lee Sedol, a professional Go player from South Korea, four games to one in Seoul.
+Go has far more possible board positions than chess, which made brute-force search impractical.
+AlphaGo combined deep neural networks with Monte Carlo tree search.
+AlphaGo was trained partly on records of human expert games and partly on games it played against copies of itself.
+The match drew wide public attention to deep reinforcement learning.

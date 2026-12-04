@@ -1,0 +1,6 @@
+Differential drive robots steer by turning their two wheels at different speeds.
+A differential drive robot can turn in place when its wheels spin in opposite directions.
+Omnidirectional wheels let a robot move sideways without turning its body.
+Tracks spread a robot's weight over a larger area, which helps on soft ground.
+Legged robots can step over obstacles that would stop a wheeled machine.
+Wheel encoders estimate how far a robot has traveled by counting wheel rotations.

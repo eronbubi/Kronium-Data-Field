@@ -1,0 +1,11 @@
+What the fundamental theorem of calculus says
+
+The fundamental theorem of calculus connects two main ideas of calculus. One is the derivative, which measures the rate at which a quantity changes. The other is the integral, which measures the total accumulation of a quantity over an interval.
+
+The theorem has two parts. The first part says that if a function is defined as the integral of another function up to a variable endpoint, then its derivative is the original function. In other words, integrating and then differentiating brings you back where you started.
+
+The second part says that the integral of a function over an interval can be computed by finding any antiderivative of that function and subtracting its values at the two endpoints. This is why many area problems can be solved by finding a suitable antiderivative instead of adding up infinitely many tiny pieces.
+
+Isaac Newton and Gottfried Leibniz both recognized this relationship in the late seventeenth century. Their insight made it possible to solve many problems in physics, such as computing the distance traveled from a known speed.
+
+The theorem is the reason calculus is a single subject rather than two separate techniques. It explains why the process of finding areas under curves and the process of finding slopes of tangent lines are inverses of one another.

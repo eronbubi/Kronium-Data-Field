@@ -1,0 +1,6 @@
+In reinforcement learning, an agent learns by interacting with an environment and receiving rewards or penalties.
+The agent's behavior is described by a policy, which maps situations to actions.
+Reinforcement learning differs from supervised learning because the correct action is not given directly and must be discovered through trial and error.
+The exploration versus exploitation trade-off describes the choice between trying new actions and repeating actions that are known to work well.
+Q-learning is a classic reinforcement learning method that estimates the value of taking each action in each state.
+Reinforcement learning has been used to train agents for board games, video games and robotic control.

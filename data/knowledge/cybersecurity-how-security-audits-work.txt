@@ -1,0 +1,11 @@
+How Security Audits Work
+
+A security audit is a structured review of systems, policies, and practices to determine whether they meet defined security requirements. Audits can focus on software, networks, physical facilities, or the procedures that people follow. Their purpose is to find weaknesses before they are exploited and to confirm that controls are working as intended.
+
+A typical audit begins with a defined scope. The reviewers decide which systems, data, and processes will be examined, and they agree on the standards to measure against. These standards may come from internal policy, industry frameworks, or legal obligations. A clear scope keeps the work focused and makes the results easier to compare over time.
+
+The evidence-gathering stage can include reviewing configuration files, checking access logs, interviewing staff, and testing whether controls behave as described. Automated scanning tools can identify known weaknesses quickly, while manual review is often needed to judge whether a control is applied correctly.
+
+Findings are usually ranked by their potential impact and by how easily they could be exploited. A good audit report separates confirmed issues from observations and recommends specific corrective actions. Organizations then track each action until it is verified as complete.
+
+Audits are most useful when they are repeated regularly, since systems change over time. A single review shows the state of security on one day, while periodic reviews show whether the organization is improving and whether new weaknesses have appeared.

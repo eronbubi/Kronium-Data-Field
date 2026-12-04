@@ -1,0 +1,12 @@
+Limits basics
+
+A limit describes the value that a function approaches as its input gets closer and closer to a particular value.
+The limit of x plus 1 as x approaches 2 equals 3, because the output gets closer to 3 as x gets closer to 2.
+If a function is continuous at a point, its limit at that point equals its actual value there.
+Limits are the foundation of derivatives and integrals in calculus.
+The limit of sin x divided by x as x approaches 0 equals 1, when x is measured in radians.
+A limit can exist even when the function is not defined at that point, because only nearby values matter.
+Limits can be approached from the left and from the right, and the two one-sided limits must match for the overall limit to exist.
+The function that equals 1 for positive inputs and negative 1 for negative inputs has no limit at 0, because the left and right values differ.
+The concept of a limit was developed carefully in the 1800s to give calculus a rigorous basis.
+Infinity is not a number, so statements about limits at infinity describe behaviour rather than an actual value.

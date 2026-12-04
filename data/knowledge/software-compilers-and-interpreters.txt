@@ -1,0 +1,11 @@
+Compilers and Interpreters
+
+A compiler translates source code written in a high level language into machine code or another lower level form before the program runs. The output is an executable file that the processor can run directly. Languages such as C, C++, and Rust are commonly compiled this way.
+
+An interpreter executes the program by reading and carrying out its instructions as it goes, without first producing a standalone machine code file. Many early versions of scripting languages worked this way. Interpreted programs are often quick to start and easy to change, but they can run more slowly than compiled code.
+
+The distinction is not always sharp. Many modern systems combine the two approaches. CPython compiles Python source into bytecode, a compact form that a virtual machine executes. Java compiles to bytecode for the Java virtual machine, and a just in time compiler can translate frequently run sections into native machine code while the program is running.
+
+A compiler typically works in several stages. It first reads the source text and splits it into tokens. A parser then builds a tree that represents the structure of the program. Later stages check types, optimize an intermediate representation, and finally generate code for a target processor.
+
+Some mistakes, such as a missing bracket or a type mismatch in a statically typed language, are reported before the program runs. Other mistakes only appear during execution. Languages that check more at compile time can catch more errors early, although the checks can require more effort from the programmer.

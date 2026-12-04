@@ -1,0 +1,7 @@
+The bias-variance tradeoff describes how a model's prediction error splits into bias, variance and irreducible noise.
+Bias is the error that comes from overly simple assumptions a model makes about the data.
+Variance is the error that comes from a model being too sensitive to the particular training sample it was given.
+A model with high bias tends to underfit, missing important patterns in the data.
+A model with high variance tends to overfit, fitting noise in the training data.
+For squared-error loss, the expected prediction error can be decomposed into squared bias, variance and irreducible noise.
+Increasing model complexity usually lowers bias and raises variance, so practitioners look for a balance between the two.

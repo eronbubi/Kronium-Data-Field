@@ -1,0 +1,11 @@
+How circuit breakers trip
+
+A circuit breaker is an automatic switch that interrupts an electrical circuit when the current exceeds a safe level. Unlike a fuse, which must be replaced after it blows, a circuit breaker can be reset by hand once the fault has been fixed. Most homes and buildings rely on breakers to protect their wiring.
+
+Most breakers contain two protective mechanisms. The first is a thermal element, usually a bimetallic strip made of two metals that expand at different rates. A moderate, sustained overload heats the strip, causing it to bend. When it bends far enough, it releases a latch and the switch springs open. This response is slow, which allows brief surges, such as the start-up current of a motor, to pass without tripping the breaker.
+
+The second mechanism is a magnetic element, usually a small electromagnet placed in series with the circuit. A very large current, such as the one caused by a short circuit, produces a strong magnetic field. This field pulls on a plunger or armature that trips the latch almost instantly.
+
+Together these mechanisms give the breaker both a slow response to moderate overloads and a fast response to severe faults. Breakers are rated in amperes, and they must be chosen to match the wiring they protect.
+
+Residual current devices are a related type of protection. They compare the current flowing out of a circuit with the current returning to it. If the difference is large, which suggests current is leaking through an unintended path, the device trips very quickly.

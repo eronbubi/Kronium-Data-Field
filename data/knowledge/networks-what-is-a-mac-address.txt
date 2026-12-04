@@ -1,0 +1,11 @@
+What Is a MAC Address
+
+A MAC address is a hardware identifier assigned to a network interface, such as the Ethernet port or Wi-Fi adapter in a device. The name stands for media access control, which refers to the part of the network system that decides how a device uses the shared link. Unlike an IP address, a MAC address is intended to identify the hardware itself, not the location of the device on the network.
+
+A standard MAC address is 48 bits long and is usually written as six pairs of hexadecimal digits separated by colons or hyphens. The first half of the address normally identifies the manufacturer of the network interface, which is assigned by a standards body. The second half is a serial number chosen by that manufacturer.
+
+MAC addresses are used only on the local network segment. When a computer sends a packet to a device on the same local network, it places the destination MAC address in the Ethernet or Wi-Fi frame. Switches read these frames and send them out the correct port. When a packet must leave the local network, the frame's destination MAC address becomes the address of the local router, while the IP address inside the packet still names the final destination.
+
+Devices find each other's MAC addresses using the Address Resolution Protocol on IPv4 networks, or the Neighbor Discovery Protocol on IPv6 networks. The device asks which hardware address belongs to a given IP address, and the owner of that address replies.
+
+Some devices randomize their MAC addresses when connecting to public Wi-Fi networks. This makes it harder for outside observers to track a device from one network to another, and it is now common in modern phones and computers.

@@ -1,0 +1,10 @@
+Caching Strategies
+
+A cache is a fast storage layer that keeps copies of data so that future requests can be served more quickly.
+A cache hit occurs when the requested data is found in the cache, and a cache miss occurs when it is not.
+A least recently used policy evicts the item that has gone the longest without being accessed.
+A least frequently used policy evicts the item that has been accessed the fewest times.
+A write through cache writes every change to both the cache and the underlying store at the same time.
+A write back cache holds changes in the cache for a while and writes them to the store later.
+Cache invalidation, deciding when stored copies are no longer valid, is often described as one of the hard problems in computing.
+Processor caches, disk caches, and web browser caches all apply the same basic idea at different scales.

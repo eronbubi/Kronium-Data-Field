@@ -1,0 +1,12 @@
+Complex numbers basics
+
+A complex number has the form a plus bi, where a and b are real numbers and i is the imaginary unit.
+The imaginary unit i is defined so that i squared equals negative 1.
+The number 3 plus 2i has a real part of 3 and an imaginary part of 2.
+Complex numbers are added by adding their real parts and their imaginary parts separately.
+So (3 plus 2i) plus (1 plus 4i) equals 4 plus 6i.
+Multiplying complex numbers uses the rule i squared equals negative 1, so (1 plus i) times (1 minus i) equals 2.
+The complex conjugate of a plus bi is a minus bi, and multiplying a number by its conjugate gives a real number.
+Every real number is also a complex number with an imaginary part of zero.
+Complex numbers can be plotted on a plane called the complex plane, with the real part on the horizontal axis.
+The fundamental theorem of algebra states that every nonconstant polynomial with complex coefficients has at least one complex root.

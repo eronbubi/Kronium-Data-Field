@@ -1,0 +1,6 @@
+Dropout is a regularization technique for neural networks in which randomly chosen units are temporarily removed during each training step.
+The technique was described in a 2014 paper by Nitish Srivastava, Geoffrey Hinton and colleagues.
+Dropout reduces overfitting by preventing units from relying too heavily on specific other units.
+Dropout is often described as training a large collection of smaller networks that share their weights.
+During prediction, the full network is used, with the activations adjusted to account for the units that were dropped during training.
+Dropout is one of several regularization methods used in deep learning.

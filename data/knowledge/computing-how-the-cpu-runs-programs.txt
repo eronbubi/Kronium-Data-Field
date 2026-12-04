@@ -1,0 +1,11 @@
+How a CPU Runs a Program
+
+A central processing unit, or CPU, is the part of a computer that carries out instructions. A program is stored in memory as a sequence of binary numbers, and each number encodes a simple operation such as adding two values, copying data from one place to another, or jumping to a different part of the program. The CPU does not understand the program as a whole. It follows a repeating routine for each instruction.
+
+The basic routine is called the fetch-decode-execute cycle. In the fetch step, the CPU reads the next instruction from memory, using a special register called the program counter to remember where it is. In the decode step, circuits work out what the instruction asks for. In the execute step, the operation is performed, often by the arithmetic logic unit, and the program counter moves on to the next instruction unless the instruction told it to jump somewhere else.
+
+Registers are tiny, very fast storage locations inside the processor. Values are moved from main memory into registers before arithmetic is done on them, because reading a register is much quicker than reading RAM. Caches sit between the registers and main memory and hold recently used data, which hides much of the delay of slower memory.
+
+Modern processors speed things up in several ways. Pipelining overlaps the stages of several instructions so that different parts of the chip are busy at the same time. Many processors also have multiple cores, each able to run its own stream of instructions. A clock signal sets the pace of the processor, and clock speed is measured in hertz, meaning cycles per second.
+
+Higher level languages such as Python or C are translated into machine instructions by a compiler or an interpreter. Whatever the source language, the CPU ultimately sees only the binary patterns it was built to recognise. Everything from a web browser to a spreadsheet reduces to a very large number of these small steps every second.

@@ -1,0 +1,11 @@
+Facts About Quantum Computing
+
+Quantum computers store information in quantum bits, usually called qubits.
+A qubit can be in a superposition of the values 0 and 1 until it is measured.
+Quantum entanglement links qubits so that the state of the whole system cannot be described by its parts alone.
+Peter Shor published an algorithm in 1994 that could factor large numbers efficiently on a suitable quantum computer.
+Lov Grover published a search algorithm in 1996 that gives a quadratic speedup for unstructured search problems.
+Quantum computers are not simply faster versions of ordinary computers, and they only help for certain kinds of problems.
+Qubits are very sensitive to noise, which causes errors and loss of quantum information.
+Quantum error correction uses many physical qubits to protect the information stored in one logical qubit.
+Many superconducting quantum computers must operate at temperatures close to absolute zero.

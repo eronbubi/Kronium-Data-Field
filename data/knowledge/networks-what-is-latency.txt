@@ -1,0 +1,11 @@
+What Is Latency
+
+Latency is the time it takes for a piece of data to travel from one point in a network to another. It is usually measured as round-trip time, which is the delay between sending a small request and receiving the reply. Latency is separate from bandwidth, which describes how much data can be moved per second.
+
+Several factors add to latency. The first is propagation delay, which comes from the physical distance a signal must travel. Light in optical fiber moves at roughly two thirds of its speed in a vacuum, so a message crossing an ocean takes a noticeable fraction of a second even on an excellent route.
+
+The second factor is transmission delay, which is the time needed to push all the bits of a packet onto a link. This depends on the packet size and the speed of the link. The third is processing and queuing delay, which occurs when routers and switches examine packets and hold them briefly when links are busy.
+
+Latency matters most for interactive activities. A web page may still load with high latency, but a video call, online game or remote desktop session will feel slow if each message takes too long to arrive. Engineers reduce latency by placing servers closer to users, by using content delivery networks and by improving routing.
+
+Latency is often measured with a tool such as ping, which sends a small echo request and reports how long the reply takes. Results vary from moment to moment, so networks are often judged by the typical value and by how much it fluctuates, which is known as jitter.

@@ -1,0 +1,11 @@
+Why IPv6 Was Created
+
+IPv6 exists because the original addressing system of the internet was running out of room. The first widely used version, IPv4, uses 32-bit addresses. That gives a total of a little over four billion unique addresses. When the internet was designed, this number seemed large enough, since early networks connected a relatively small number of research computers.
+
+As the internet grew into homes, businesses and phones, the pool of available IPv4 addresses shrank. The central pool of unallocated IPv4 blocks was exhausted in 2011, and regional registries soon faced shortages of their own. Engineers responded with several measures, including network address translation, which lets many private devices share a single public address, and the reuse of addresses that were no longer in use.
+
+These measures extended the life of IPv4 but did not solve the underlying problem. Sharing addresses through translation can make some applications harder to run, because connections from outside cannot easily reach a device behind the translator. Reliance on translation also adds complexity to networks.
+
+IPv6 was developed as the long-term solution. Its addresses are 128 bits long, a number so large that every device could receive its own globally unique address many times over. The design also simplified several parts of the protocol, such as how devices discover one another and how they configure their addresses.
+
+Transition has been gradual because IPv4 and IPv6 cannot communicate directly. Networks have used dual-stack designs, which run both protocols at once, and translation methods that allow the two to interact. Adoption continues to grow, but both protocols remain in use side by side.

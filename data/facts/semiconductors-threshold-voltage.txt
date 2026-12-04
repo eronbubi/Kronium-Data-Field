@@ -1,0 +1,7 @@
+Threshold voltage
+
+Threshold voltage is the gate voltage at which a MOSFET begins to form a conducting channel.
+Below the threshold, the transistor is mostly off and only a small leakage current flows.
+Above the threshold, the channel becomes conductive and current flows between source and drain.
+Threshold voltage can be adjusted by changing doping and the gate material.
+Lower threshold voltages allow chips to run on lower supply voltages.

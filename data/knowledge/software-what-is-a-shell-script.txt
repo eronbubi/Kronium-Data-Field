@@ -1,0 +1,11 @@
+What Is a Shell Script
+
+A shell is a program that reads commands typed by a user, or read from a file, and asks the operating system to run them. A shell script is a text file that contains a sequence of these commands, along with control statements, so that a whole task can be run as one unit. Shell scripts are common on Unix like systems, where shells such as bash and zsh are standard.
+
+A script usually begins with a line that names the interpreter that should run it, often called a shebang. The script can then use variables to hold values, conditionals to choose between actions, and loops to repeat work over a list of files or items. Commands can be connected with pipes, which send the output of one program directly into the input of the next.
+
+Shell scripts are well suited to automating routine tasks, such as backing up folders, renaming many files, or starting a set of services. They make the steps of a process explicit and repeatable, and they can be stored in version control like any other code.
+
+Shell scripts also have limits. Their handling of spaces in file names, quoting, and error codes can be error prone, and complex logic becomes hard to maintain. For large programs, developers often move the logic into a general purpose language and keep only the glue commands in the shell.
+
+Because scripts run with the permissions of the user who starts them, a script from an untrusted source should be read before it is run, since it can change or delete any file that its user can access.

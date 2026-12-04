@@ -1,0 +1,11 @@
+The 3-2-1 Backup Rule Facts
+
+The 3-2-1 backup rule recommends keeping three copies of important data, on two different types of storage, with one copy stored offsite.
+A backup kept in the same building as the original can be lost together with it in a fire, flood, or theft.
+Ransomware encrypts files it can reach, and it can also reach backups that stay permanently connected to the computer.
+Offline or disconnected backups are harder for ransomware to reach than backups that are always mounted.
+A backup is only useful if it can be restored, so restore tests should be done from time to time.
+Versioned backups keep several past states of a file, which helps recover from accidental edits or deletions.
+Cloud backup services can serve as an offsite copy when they are configured with encryption and strong account protection.
+Backups do not replace antivirus software or updates, because they limit damage after other defenses fail.
+Backing up phones as well as computers matters, since phones hold photos, messages, and account access.

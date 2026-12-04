@@ -1,0 +1,11 @@
+Laser beam profiles
+
+The beam profile describes how the intensity of a laser beam is distributed across its cross section. Two beams with the same power can behave very differently depending on their profile, so the shape of the beam is an important design consideration.
+
+The most common profile is the Gaussian beam, in which intensity is highest at the center and falls off smoothly toward the edges. Many single-mode lasers produce close to this shape. A Gaussian beam focuses to a small spot and spreads in a predictable way, which makes it well suited to precision work.
+
+Other profiles arise when a laser oscillates in several transverse modes at once. These beams may have a flat-topped intensity distribution or more complicated patterns with several bright regions. Such profiles can be useful for even heating in certain industrial processes, but they focus less tightly than a Gaussian beam.
+
+The profile is shaped by the optical cavity, the gain medium, and any apertures inside the resonator. Engineers can choose cavity designs that favor single transverse modes, producing cleaner beams.
+
+Beam quality is often summarized by a factor that compares a real beam with an ideal Gaussian beam of the same wavelength. Values close to one indicate beams that focus and propagate near the diffraction limit.

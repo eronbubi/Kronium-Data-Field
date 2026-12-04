@@ -1,0 +1,11 @@
+How Wiles proved Fermat's Last Theorem
+
+Fermat's Last Theorem states that the equation a^n + b^n = c^n has no whole number solutions with positive a, b and c when n is greater than 2. For more than 350 years mathematicians could not prove it in general, although they proved it for many individual values of n.
+
+The breakthrough came from an unexpected direction. In the 1980s Gerhard Frey suggested that a hypothetical solution to the equation would produce an elliptic curve with unusual properties. Ken Ribet then showed that such a curve could not be modular, and the modularity theorem for elliptic curves would forbid it. If the modularity theorem was true, Fermat's Last Theorem followed.
+
+Andrew Wiles, working largely in secret, set out to prove a special case of the modularity theorem that was enough for this argument. He spent about seven years on the project. In 1993 he announced a proof, but reviewers found a gap in one step.
+
+Wiles repaired the argument with help from Richard Taylor. The corrected proof was published in 1995. It used powerful tools from the theory of elliptic curves, modular forms and Galois representations, many of which had not existed when Fermat wrote his note.
+
+The proof shows how a problem about whole numbers can be solved using ideas from far away parts of mathematics.

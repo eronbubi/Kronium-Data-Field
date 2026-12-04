@@ -1,0 +1,11 @@
+What Is Object Oriented Programming
+
+Object oriented programming is a style of organizing code around objects, which bundle data together with the functions that operate on that data. An object's data is called its state, and its functions are called methods. A program is built from many objects that send messages to one another by calling each other's methods.
+
+A class is a template that describes the state and methods that objects of its kind will have. Creating an object from a class is called instantiation. Several objects can be created from the same class, and each one holds its own separate state.
+
+Object oriented languages usually support three main ideas. Encapsulation hides an object's internal details behind a public interface, so other code cannot depend on how the object stores its data. Inheritance allows a new class to reuse and extend the behavior of an existing class. Polymorphism allows code to treat objects of different classes through a shared interface, with each object responding in its own way.
+
+Object oriented design has advantages when a program has many related kinds of things that share common operations. It can make code easier to extend, because new classes can be added without changing existing code that uses the shared interface.
+
+It also has drawbacks. Deep inheritance hierarchies can become hard to follow, and objects that hide too much state can make testing and reasoning about behavior more difficult. Many programmers therefore combine object oriented techniques with other styles, such as functional programming, rather than relying on any single approach.

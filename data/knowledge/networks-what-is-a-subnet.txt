@@ -1,0 +1,11 @@
+What Is a Subnet
+
+A subnet is a smaller network created by dividing a larger network into separate parts. Each part has its own range of IP addresses. Subnets make networks easier to manage, can improve performance by keeping local traffic local, and can limit which devices are able to communicate with one another.
+
+Every IP address is made of two parts, a network portion and a host portion. The division between them is described by a subnet mask or a prefix length. For example, the notation /24 means that the first 24 bits of an IPv4 address identify the network, and the remaining 8 bits identify individual devices. A /24 network can therefore hold 256 addresses, although a few are reserved for special purposes.
+
+Devices in the same subnet can reach one another directly. When a device wants to contact an address outside its subnet, it sends the packet to its default gateway, which is usually a router. The router then decides how to forward the packet toward the other subnet.
+
+Subnets are used widely in homes, offices and data centers. A home router often creates a single subnet for all devices. A company may create separate subnets for staff computers, guest devices and servers, and place firewall rules between them to control access.
+
+Calculating subnets requires careful arithmetic, but the basic idea is simple. Each extra bit used for the network portion doubles the number of subnets and halves the number of hosts that each subnet can hold.

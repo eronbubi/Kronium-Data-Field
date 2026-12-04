@@ -1,0 +1,11 @@
+What Is a Histogram
+
+A histogram is a chart that shows how data values are distributed across a range. The horizontal axis is divided into intervals called bins, and the vertical axis shows how many values fall into each bin. The height of each bar therefore reveals where data is concentrated and where it is sparse.
+
+To build a histogram, a statistician first chooses a bin width. Narrow bins show fine detail but can look noisy, while wide bins smooth the pattern but hide detail. Each data value is then placed into the bin that contains it, and the counts are drawn as bars. Unlike a bar chart for categories, the bars in a histogram usually touch, because the horizontal axis represents a continuous quantity.
+
+A histogram can reveal several features of a data set at a glance. It shows the approximate center, the spread, and the shape. A symmetric bell-shaped histogram suggests a normal-like distribution. A long tail on one side indicates skewness, and two separate peaks may suggest that the data comes from two different groups.
+
+Histograms also help identify outliers, which appear as isolated bars far from the rest of the data. Because the shape depends on the choice of bins, it is wise to try several bin widths before drawing firm conclusions.
+
+Histograms are closely related to probability distributions. When the number of observations becomes very large and the bins become very narrow, the histogram approaches a smooth curve that represents the underlying distribution of the data.

@@ -1,0 +1,9 @@
+Degrees of Freedom
+
+The degrees of freedom of a robot are the number of independent ways it can move. Each joint that rotates or slides adds one degree of freedom. A simple hinge has one, while a ball joint in a shoulder can be modeled as several. The count tells engineers how flexible a machine is and how it can reach a position.
+
+A robot needs at least six degrees of freedom to place its tool at any point in space with any orientation. Three of these control position along the x, y, and z axes, and three control rotation around those axes. Many industrial arms have six joints for this reason. Some arms have seven, which gives extra freedom to avoid obstacles while keeping the tool in place.
+
+Fewer degrees of freedom can still be useful. A pick-and-place machine that only moves up, down, left, and right may need just three or four joints. Adding joints increases reach and flexibility but also adds weight, cost, and control complexity.
+
+Mapping joint angles to a tool position is called kinematics. Forward kinematics computes the tool position from known joint angles. Inverse kinematics works the other way and finds the joint angles needed for a desired position, which is often harder because several solutions may exist.

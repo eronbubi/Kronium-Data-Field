@@ -1,0 +1,10 @@
+The Average of Averages Pitfall
+
+The average of several group averages is not the same as the overall average unless the groups are the same size.
+Suppose class A has 10 students with an average score of 80, and class B has 30 students with an average score of 60.
+The simple average of the two class averages is 70, but that answer is wrong for the combined group.
+The correct overall average uses weights based on group size, giving 800 points for class A plus 1,800 points for class B, a total of 2,600 points.
+Dividing 2,600 by the 40 students gives an overall average of 65.
+This error often appears in reports about prices, test scores, and survey results.
+A weighted average multiplies each value by its weight before dividing by the sum of the weights.
+The same mistake appears whenever percentages from groups of different sizes are averaged without weights.

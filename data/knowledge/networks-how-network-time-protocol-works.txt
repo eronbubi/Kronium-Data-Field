@@ -1,0 +1,11 @@
+How Network Time Protocol Works
+
+Computer clocks drift. Even a good quartz oscillator may gain or lose several seconds per day, so a computer that is left alone will slowly fall out of step with the rest of the world. The Network Time Protocol solves this by allowing a computer to measure the difference between its clock and a trusted time server, then adjust itself to match.
+
+NTP organizes time sources into a hierarchy of strata. Stratum 1 servers are attached directly to highly accurate references, such as atomic clocks or satellite-based time signals. Stratum 2 servers synchronize with stratum 1 servers, stratum 3 servers synchronize with stratum 2 servers, and so on. Each level is one step removed from the original reference, and the hierarchy helps the system scale to very large numbers of clients.
+
+To set its clock, a client sends a request to a server and records the time when it sent the request. The server replies with its own timestamps, and the client records when the reply arrives. From these four timestamps, the client can estimate how long the message took to travel in each direction and calculate the offset between its clock and the server's clock.
+
+A single measurement can be affected by a brief spike in network delay, so NTP does not rely on one reply. It collects samples from several servers over time, discards the outliers and selects the most consistent ones. The client then adjusts its clock gradually when the difference is small, which avoids sudden jumps that could confuse programs.
+
+Accurate time is important for many systems. Security certificates depend on the current time to confirm they have not expired, logs need consistent timestamps to be useful, and distributed databases rely on time to order events correctly.

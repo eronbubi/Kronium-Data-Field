@@ -1,0 +1,13 @@
+How satellite positioning works
+
+The Global Positioning System, known as GPS, is a satellite-based navigation system operated by the United States. It allows a receiver on or near Earth to determine its position, speed and time.
+
+The system relies on a constellation of satellites orbiting Earth at about 20,000 kilometers altitude. Each satellite continuously broadcasts a signal that includes its position and the exact time the signal was sent.
+
+A receiver picks up signals from several satellites. By measuring how long each signal took to arrive, it calculates its distance from each satellite. The distances define spheres, and the point where these spheres meet gives the receiver's location.
+
+Because the receiver's clock is not as accurate as the atomic clocks on the satellites, a fourth satellite is needed to correct the time error. This is why at least four satellites must be visible for a full three-dimensional fix.
+
+GPS is not the only system of its kind. Other global navigation systems include Russia's GLONASS, the European Union's Galileo and China's BeiDou. Many devices receive signals from several systems at once to improve accuracy and reliability.
+
+Signals from satellites are weak, so obstacles such as buildings, tunnels and dense foliage can block or distort them. Modern receivers use additional techniques to improve performance in difficult conditions.

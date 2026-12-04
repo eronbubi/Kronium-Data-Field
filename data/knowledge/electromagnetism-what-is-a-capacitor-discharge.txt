@@ -1,0 +1,11 @@
+What happens when a capacitor discharges?
+
+A charged capacitor stores energy in the electric field between its plates. When it is connected to a closed circuit, the stored charge flows back through the circuit, and the voltage across the capacitor falls. This process is called discharging.
+
+At the start of discharge, the voltage is at its highest, so the current is also at its highest. As charge leaves the plates, the voltage drops, and the current becomes smaller. The result is an exponential decay: the voltage and current fall quickly at first and then more slowly, approaching zero but never quite reaching it in theory.
+
+The speed of this decay depends on the product of the resistance and the capacitance. This product is called the time constant, measured in seconds. After one time constant, the voltage has fallen to about 37 percent of its starting value. After about five time constants, the capacitor is considered almost fully discharged.
+
+A small resistance allows a fast discharge with a large peak current. A large resistance slows the process. This principle is used in timing circuits, where the rate of charging or discharging sets the timing of an event.
+
+Care is needed with large capacitors, because they can hold dangerous amounts of energy even after the power is switched off. Camera flashes, for example, can store enough energy to deliver a painful shock, which is why they are designed with safety precautions.

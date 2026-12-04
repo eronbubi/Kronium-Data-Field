@@ -8,7 +8,7 @@
 
 <br>
 
-[![Status](https://img.shields.io/badge/status-first%20release%20coming%20soon-a78bfa?style=for-the-badge)](#-roadmap)
+[![Status](https://img.shields.io/badge/release-v0.5-a78bfa?style=for-the-badge)](#-roadmap)
 [![Language](https://img.shields.io/badge/language-English-7dd3fc?style=for-the-badge)](#-whats-inside)
 [![License](https://img.shields.io/badge/license-Kronium%20Data%20Field%201.0-f0abfc?style=for-the-badge)](LICENSE)
 [![AI Training](https://img.shields.io/badge/AI%20training-allowed%20with%20attribution-34d399?style=for-the-badge)](#-license-at-a-glance)
@@ -34,7 +34,7 @@
 - 🔒 **Protected:** the dataset may not be edited and republished
 
 > [!NOTE]
-> The first release is coming soon. The folders below are already in place, but they do not contain any data yet.
+> **v0.5 is out:** 7,185 facts files and 4,374 knowledge files (11,559 files in total). All v0.5 entries were written by Claude Haiku agents and have not yet been fully fact-checked. Chats are not included yet.
 
 ---
 
@@ -137,7 +137,9 @@ Citation metadata is available in [CITATION.cff](CITATION.cff). GitHub also show
 ## 🗺 Roadmap
 
 - [x] Repository, license and structure
-- [ ] First release: facts, chats and knowledge
+- [x] v0.5: facts and knowledge
+- [ ] Chats
+- [ ] Fact-checking pass
 - [ ] Contribution guidelines for humans and AIs
 
 ---

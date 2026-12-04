@@ -1,0 +1,11 @@
+How microchips are patterned
+
+A microchip is built as a stack of many thin layers, and each layer contains a pattern of tiny structures. Creating these patterns is the job of photolithography, a process that works much like a projector shining an image onto a surface.
+
+The process starts with a silicon wafer coated with a light-sensitive material called photoresist. The wafer is placed in a machine that shines light through a mask, which is a glass plate carrying the circuit design. The optics shrink the image and focus it onto the wafer.
+
+Where light strikes the photoresist, its chemical structure changes. After exposure, the wafer is developed in a chemical bath that removes either the exposed or the unexposed areas, leaving a patterned layer of resist behind.
+
+Next, the exposed parts of the underlying material are etched away, or new material is deposited into the gaps. The remaining resist is then stripped off. This sequence is repeated for each layer, often dozens of times for a modern processor.
+
+Because the features are so small, the wavelength of light limits how fine a pattern can be printed. Newer machines use extreme ultraviolet light to print finer details, and manufacturers often use multiple exposures to reach the smallest sizes.

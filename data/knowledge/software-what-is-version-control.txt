@@ -1,0 +1,11 @@
+What Is Version Control
+
+Version control is a system that records changes to files over time so that specific versions can be recalled later. It is most often used for source code, but it works equally well for documents, configuration files, and other text. Each recorded set of changes is usually called a revision or a commit, and it normally includes a message that describes why the change was made.
+
+Early version control systems worked on a single central server. Developers checked out files, edited them, and checked them back in, and the server kept the one authoritative history. Later systems such as Subversion kept this central model but improved how changes were tracked.
+
+Distributed version control systems, such as Git and Mercurial, give every developer a complete copy of the repository, including its full history. Work can be committed locally without a network connection, and changes are shared by exchanging commits between copies. A central server is still commonly used as a meeting point, but it is no longer the only place where history exists.
+
+Version control also supports parallel work. A branch is an independent line of development that can be created for a new feature or an experiment. When the work is finished, its changes are merged back into the main line. If two people changed the same part of a file, the system reports a conflict that must be resolved by hand.
+
+The main benefits are a reliable history of who changed what and when, the ability to undo mistakes, and a safer way for teams to work on the same code at the same time.

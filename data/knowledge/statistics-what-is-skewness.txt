@@ -1,0 +1,11 @@
+What Is Skewness
+
+Skewness describes how asymmetric a distribution is. A perfectly symmetric distribution, such as the normal distribution, has a skewness of zero because its left and right sides mirror each other. When a distribution has a longer tail on one side than the other, it is called skewed.
+
+A distribution is right-skewed, or positively skewed, when its long tail extends toward larger values. Household income is a common example. Most households earn moderate amounts, but a small number earn very large incomes, which stretches the tail to the right.
+
+A distribution is left-skewed, or negatively skewed, when its long tail extends toward smaller values. An example is the age at which people die in a population with few early deaths, where most values cluster at older ages and a few values are much lower.
+
+Skewness affects the relationship between the mean and the median. In a right-skewed distribution, the large values pull the mean upward, so the mean is usually greater than the median. In a left-skewed distribution, the mean is usually smaller than the median. This pattern is common but not guaranteed for every data set.
+
+Knowing the skewness helps a statistician choose suitable summaries. For skewed data, the median and the interquartile range often describe a typical value and spread better than the mean and standard deviation.

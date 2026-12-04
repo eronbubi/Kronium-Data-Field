@@ -1,0 +1,11 @@
+What Is Bandwidth
+
+Bandwidth is the maximum amount of data a network connection can carry in a given amount of time. It is usually measured in bits per second, with prefixes such as megabits or gigabits. A connection rated at 100 megabits per second can, in principle, move 100 million bits every second. Because a byte contains eight bits, that same connection moves about 12.5 megabytes of data per second.
+
+The term has two related meanings. In radio engineering, bandwidth originally described the width of a range of frequencies. In networking, it describes the data rate that a link can support. The two are connected, since a wider range of radio frequencies can usually carry more information.
+
+Bandwidth is only one part of network performance. A connection can have high bandwidth but still feel slow if it has high latency, which is the delay before data begins to arrive. Packet loss and congestion also reduce the useful speed that a user experiences.
+
+The bandwidth available to a single user is often shared with others. Many home and office connections share a link with neighbors, colleagues or other devices, and the speed each person gets rises and falls with total demand. Internet providers describe the rates they sell as maximum or advertised speeds, and real results depend on the equipment and the path to the destination.
+
+Bandwidth needs depend on the activity. Simple text messages require very little, while high-definition video streaming, large file transfers and video calls require much more, especially when several people use the same connection at once.

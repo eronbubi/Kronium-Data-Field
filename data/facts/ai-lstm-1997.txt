@@ -1,0 +1,6 @@
+The long short-term memory network, usually called LSTM, was introduced by Sepp Hochreiter and Jurgen Schmidhuber in 1997.
+An LSTM unit contains gates that control which information is kept, updated, and passed on at each step of a sequence.
+The LSTM design was created to address the vanishing gradient problem that made it hard for simple recurrent networks to learn long-range dependencies.
+Recurrent neural networks process a sequence one element at a time while maintaining a hidden state.
+LSTM networks were widely used for speech recognition and machine translation before transformer models became common.
+Gated recurrent units, introduced in 2014, are a simpler related design.

@@ -1,0 +1,9 @@
+Encryption at Rest and in Transit Facts
+
+Encryption in transit protects data while it moves between two points, such as between a browser and a web server.
+Encryption at rest protects data that is stored on a device, a server, or a backup medium.
+Full-disk encryption is a common form of encryption at rest, and it protects files on a laptop if the device is stolen.
+Data can be encrypted in transit but still exposed at rest, which is why both forms are usually needed.
+Services that hold data for users often encrypt it on their servers, although the level of protection depends on how keys are managed.
+End-to-end encryption means that only the sender and the intended recipient hold the keys, so the service operator cannot read the content.
+Encryption protects confidentiality, but it does not prevent data loss from a damaged drive without a backup.

@@ -1,0 +1,9 @@
+How the Kepler packing problem was attacked
+
+Imagine filling a large box with identical balls, such as oranges in a crate. The question is how tightly they can be packed, meaning what fraction of the total space they can fill. The Kepler conjecture states that the densest possible arrangement has a density of pi divided by the square root of 18, which is about 74 percent of the space.
+
+Johannes Kepler proposed this in 1611. Many people assumed the answer was true, because a common stacking pattern gives the same density. Proving that no arrangement can do better turned out to be very hard, because the number of possible local arrangements is huge.
+
+Thomas Hales approached the problem by dividing the space around a cluster of spheres into small pieces. He turned each piece into an optimization problem and then reduced the number of cases to a finite list. Many of these cases were checked with computer software that solved linear programming problems.
+
+Hales announced his proof in 1998, and the paper was accepted by the journal Annals of Mathematics after a long review. Because the referees could not verify every computer calculation by hand, Hales led a larger project called Flyspeck. The project used formal proof software to check the argument, and it was completed in 2014.

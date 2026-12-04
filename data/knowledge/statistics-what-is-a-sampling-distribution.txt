@@ -1,0 +1,11 @@
+What Is a Sampling Distribution
+
+A sampling distribution is the distribution of a statistic, such as the sample mean, across all the possible random samples of a fixed size that could be drawn from a population. A single sample gives one value of the statistic, but the sampling distribution describes how that value would vary if the sampling were repeated many times.
+
+Imagine a population of people with heights. If you randomly select 25 people, you can compute their average height. If you did this again with a new random group of 25, the average would probably be slightly different. If you repeated this process thousands of times and plotted all the averages, the resulting histogram would be the sampling distribution of the sample mean for samples of size 25.
+
+Two features of this distribution matter most. Its center is usually at the true population mean, which means the sample mean is an unbiased estimate of that mean. Its spread is measured by the standard error, which decreases as the sample size grows. Larger samples give averages that cluster more tightly around the true value.
+
+The shape of the sampling distribution often becomes normal for large samples, even when the original population is not normal. This result is described by the central limit theorem and is the reason many standard methods work well in practice.
+
+Statisticians rarely repeat sampling thousands of times in real studies. Instead, they use mathematical formulas for the sampling distribution, which allow them to calculate standard errors, confidence intervals and p-values from a single sample.

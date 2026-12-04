@@ -1,0 +1,10 @@
+The Monty Hall Problem
+
+The Monty Hall problem is a probability puzzle based on a television game show format. A contestant picks one of three closed doors, behind one of which is a prize. The host, who knows where the prize is, opens one of the other two doors to reveal a goat and then offers the contestant the chance to switch.
+Switching wins the prize with probability 2 out of 3, while sticking with the first choice wins with probability 1 out of 3.
+The first choice has a one in three chance of being correct from the start, so the other two doors together hold a two in three chance.
+The host's opened door always reveals a goat, so the remaining closed door inherits the full two in three probability.
+Many people find this answer surprising, and it was widely debated after the puzzle was published in a magazine column in 1990.
+Simulating the game a few hundred times usually shows switching winning about two thirds of the time.
+The two-in-three result depends on the host always opening a door that reveals a goat, which is the rule of the game.
+If the host chose the door to open at random and happened to reveal a goat, switching and staying would each win with probability one half.

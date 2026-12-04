@@ -1,0 +1,11 @@
+How chess notation works
+
+Chess notation is a standard way to record moves so that games can be replayed and studied. The most widely used system is algebraic notation. In this system each square is named by its file, a letter from a to h, and its rank, a number from 1 to 8.
+
+Each piece has a letter abbreviation except for pawns. King is K, queen is Q, rook is R, bishop is B, and knight is N. A move is written by naming the piece and then its destination square. For example, Nf3 means a knight moves to the f3 square. Pawn moves omit the piece letter, so e4 means a pawn moves to e4.
+
+A capture is marked with an x. Bxe5 means a bishop captures a piece on e5. Castling is written as O-O for kingside castling and O-O-O for queenside castling. A check is marked with a plus sign, and checkmate is marked with a hash sign.
+
+Older systems existed before algebraic notation became standard. Descriptive notation named squares relative to each side and used different symbols. Many chess books and programs now use algebraic notation because it is compact and unambiguous.
+
+When two identical pieces can reach the same square, the notation adds the starting file or rank to clarify which piece is moving. This keeps every move recorded in a clear and consistent way. Learning notation is useful for reading books, analysing games, and recording your own play.

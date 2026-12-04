@@ -1,0 +1,9 @@
+How quartz watches keep time
+
+A quartz watch relies on a small crystal of quartz to control its timing. Quartz is a mineral that is piezoelectric, meaning it generates a small electrical voltage when it is squeezed and deforms when a voltage is applied. This property allows the crystal to be made to vibrate at a precise frequency.
+
+Inside the watch, a small battery supplies power to an integrated circuit. The circuit applies an electric signal to the crystal, which then vibrates many thousands of times each second. The circuit counts these vibrations and divides them down to one pulse per second, using a series of electronic counters.
+
+Each pulse drives a small stepping motor that moves the hands. Because the frequency of the crystal is very stable, the watch loses only a few seconds in a month under normal conditions. Temperature and aging can still introduce small errors, and some designs include temperature compensation to reduce them.
+
+Quartz technology made accurate watches affordable and widely available. It replaced many mechanical movements in the late twentieth century and remains the most common timing method in wristwatches and wall clocks today.

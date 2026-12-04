@@ -1,0 +1,11 @@
+How Garbage Collection Works
+
+Garbage collection is an automatic memory management technique in which the runtime finds objects that a program can no longer use and frees their memory. Programmers do not have to call a free operation for each object. Languages such as Java, Go, and C# rely heavily on garbage collection, and many scripting languages use it as well.
+
+The most common approach begins with a set of roots. Roots include variables on the stack, global variables, and registers that hold references. The collector follows every reference from the roots and marks each object it reaches. Any object that was not marked is unreachable, and its memory can be reclaimed.
+
+This method is often called mark and sweep. After marking, the sweep phase walks through the heap and returns unmarked memory to the allocator. A related approach, copying collection, moves live objects into a fresh region and treats the old region as empty, which also compacts memory.
+
+Generational collectors take advantage of the observation that most objects die young. They separate new objects from long lived ones and collect the young region frequently and cheaply, while checking the older region less often.
+
+Garbage collection has costs. The collector uses processor time and may pause the program while it works, which can affect responsiveness. It also cannot reclaim memory that a program still references by mistake. Many modern collectors run most of their work concurrently with the program to reduce these pauses.

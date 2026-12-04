@@ -1,0 +1,11 @@
+How DNS Works and Why Spoofing Matters
+
+The Domain Name System, usually called DNS, is the service that translates human-readable names such as example.org into the numeric network addresses that computers use to find each other. When a user types a web address, the device first asks a DNS resolver for the matching address. Without DNS, people would need to memorize the numeric address of every site they visit.
+
+A DNS lookup usually passes through several servers. A local resolver, often run by the internet provider or by a chosen public service, asks other servers in a chain until it reaches the authority responsible for the domain. The answer is then stored temporarily in caches so that repeated lookups are faster.
+
+Because DNS responses guide where traffic goes, they are a valuable target. DNS spoofing, also called cache poisoning, is an attack in which a forged answer is inserted so that a device connects to the wrong server. A user may then see a convincing copy of a real website, even though the address bar appears to show the correct name.
+
+Several protections exist. DNS Security Extensions, or DNSSEC, add digital signatures to DNS records so that resolvers can check whether an answer is authentic. Encrypted DNS protocols such as DNS over HTTPS or DNS over TLS protect the lookup from tampering on the network path. Within HTTPS, the certificate check also helps catch a redirect to the wrong server.
+
+For everyday users, the most useful protections are checking the domain name carefully, relying on HTTPS, and keeping devices and routers updated with current settings from trusted sources.

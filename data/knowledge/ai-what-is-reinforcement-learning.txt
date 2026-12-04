@@ -1,0 +1,11 @@
+What Is Reinforcement Learning?
+
+Reinforcement learning is a branch of machine learning in which an agent learns to make decisions by interacting with an environment. At each step the agent observes the current situation, chooses an action, and receives a reward signal that indicates how good the outcome was. The agent's goal is to learn a strategy that maximizes the total reward it collects over time.
+
+Reinforcement learning differs from supervised learning in an important way. A supervised model is shown the correct answer for each input. A reinforcement learning agent is usually not told which action was best. It must discover good behavior through trial and error, and it often receives feedback only after many steps have passed. This delayed feedback makes the problem harder, because the agent has to work out which earlier actions contributed to a later reward.
+
+The agent's behavior is described by a policy, which maps each situation to an action or to a probability distribution over actions. Many methods also estimate a value function, which predicts the total future reward expected from a given situation. Learning these estimates and improving the policy with them are the two main parts of most algorithms.
+
+A recurring design question is the balance between exploration and exploitation. An agent that only repeats actions it already knows to be good may miss better options. An agent that explores too much wastes effort on poor choices.
+
+Reinforcement learning has been used to train systems for board games, video games and robotic control. Its success in these settings depends heavily on the ability to simulate the environment, since agents often need very large numbers of trial attempts.

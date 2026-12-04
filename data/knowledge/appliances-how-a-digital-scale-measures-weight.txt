@@ -1,0 +1,11 @@
+How a digital scale measures weight
+
+A digital household scale turns a physical force into an electrical signal and then into a number on a display. The key component is a sensor called a load cell, which changes its electrical behavior in response to pressure.
+
+Most kitchen and bathroom scales use a strain gauge load cell. This is a metal beam or structure that deforms very slightly when weight is placed on it. Thin strain gauges bonded to the metal stretch or compress with that deformation, and their electrical resistance changes in proportion.
+
+A small circuit, often called a Wheatstone bridge, measures this resistance change. The signal is very small, so an amplifier boosts it before an analog-to-digital converter turns it into a digital value. A microprocessor then applies a calibration factor and shows the weight on the screen.
+
+The tare function works by storing an offset. When the user presses tare with an empty container on the scale, the current reading is recorded as zero, so that only the added weight is displayed.
+
+Accuracy depends on calibration, the stability of the surface, and temperature. Scales are normally used on flat, firm surfaces so that the load is distributed correctly onto the sensor.

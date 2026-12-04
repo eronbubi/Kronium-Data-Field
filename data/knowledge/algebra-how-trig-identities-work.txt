@@ -1,0 +1,11 @@
+How trigonometric identities work
+
+A trigonometric identity is an equation involving trigonometric functions that is true for every value of the angle where both sides are defined. Identities are useful for simplifying expressions, solving equations and proving other results. They are not facts about one specific angle, but rules that hold for all angles.
+
+The most fundamental identity comes from the Pythagorean theorem applied to the unit circle. For any angle, the square of the sine plus the square of the cosine equals 1. This is written sine squared of x plus cosine squared of x equals 1. Because it holds for every angle, it can be rearranged into other forms, such as 1 plus tangent squared of x equals secant squared of x, where secant is the reciprocal of cosine.
+
+Another basic identity links tangent to sine and cosine. Tangent of x equals sine of x divided by cosine of x, which is true wherever cosine is not zero. This follows directly from the definitions of the three ratios.
+
+The angle addition formulas express the sine and cosine of a sum in terms of the sines and cosines of the parts. For example, sine of (x plus y) equals sine x times cosine y, plus cosine x times sine y. These formulas are used in physics to combine waves and in engineering to analyse rotations.
+
+The double angle formulas are special cases of the addition formulas. Setting both angles equal gives sine of 2x equals 2 sine x cosine x. Such identities allow complicated expressions to be rewritten in simpler forms, which is often the key step when integrating or solving trigonometric equations.

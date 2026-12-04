@@ -1,0 +1,9 @@
+How Time Zones Work
+
+A time zone is a region of the world that observes the same standard clock time. Most time zones are defined as a fixed offset from Coordinated Universal Time, usually written as UTC. The Earth rotates once roughly every 24 hours, so the sun reaches a given meridian at a different moment than it reaches the next one. Time zones are a practical way to keep clock time close to the sun's position while still allowing people across a region to share a common schedule.
+
+Early in history, each town set its clocks by local solar noon. This worked well for a single community but became confusing once railways and telegraph lines connected distant places. In the late nineteenth century, many countries and rail companies agreed to adopt standard time zones. The world was organized around a reference meridian, with Greenwich in England chosen as the zero point for longitude and time.
+
+In practice, time zone boundaries rarely follow straight lines of longitude. Governments often draw them along national, state or provincial borders so that a single region does not have two different clock times. As a result, some large countries use one time zone across several longitudes, while some small islands and border towns sit in unexpected zones.
+
+Many regions also use daylight saving time, which shifts clocks forward in warmer months. This changes the offset from UTC for part of the year. Because not all countries adopt these changes on the same dates, time differences between two cities can vary across the year. Software that handles time must therefore track both the zone and the date to convert times correctly.

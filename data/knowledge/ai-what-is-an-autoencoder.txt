@@ -1,0 +1,11 @@
+What Is an Autoencoder?
+
+An autoencoder is a neural network trained to reproduce its own input. It consists of two parts. The encoder compresses the input into a smaller internal representation, often called the latent code or bottleneck. The decoder attempts to reconstruct the original input from that code.
+
+Because the network must pass information through a narrow bottleneck, it learns a compact representation that keeps the most important structure in the data. Training minimizes a reconstruction loss, which measures how different the output is from the original input. No labels are required, since the input itself serves as the target.
+
+Autoencoders are used for dimensionality reduction, in which the encoder output provides a compressed version of each example. They are also used for denoising, where the network is trained to reconstruct clean data from corrupted versions. They can also support anomaly detection, since examples that reconstruct poorly often differ from the typical data.
+
+A simple autoencoder with a single linear layer behaves much like principal component analysis. Nonlinear autoencoders with several layers can capture more complicated structure.
+
+Variational autoencoders extend the idea by learning a probability distribution in the latent space, which allows the model to generate new examples. Autoencoders are therefore a bridge between unsupervised representation learning and generative modeling.

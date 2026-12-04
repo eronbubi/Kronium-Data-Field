@@ -1,0 +1,11 @@
+What the Riemann hypothesis says
+
+In 1859 the German mathematician Bernhard Riemann published a short paper on the distribution of prime numbers. In it he studied a function now called the Riemann zeta function, defined for complex numbers and related to the sum of the reciprocals of powers of whole numbers.
+
+The zeta function is zero at certain points called zeros. Some zeros are easy to find, such as the negative even whole numbers. The more interesting zeros lie in a region of the complex plane called the critical strip. The Riemann hypothesis claims that all of these nontrivial zeros lie on a single vertical line, where the real part of the number equals one half.
+
+Why does this matter? The positions of the zeros control how evenly the prime numbers are spread along the number line. If the hypothesis is true, the primes are distributed in a very regular way, and the error in many estimates about primes is small.
+
+Many results in number theory have been proved on the assumption that the hypothesis is true. Verified computations show that the first many billions of zeros lie on the line, but a computer check cannot prove a statement about all of them.
+
+The problem is one of the seven Millennium Prize Problems, and a correct proof carries a prize of one million US dollars.

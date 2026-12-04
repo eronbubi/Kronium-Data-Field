@@ -1,0 +1,10 @@
+Race Conditions
+
+A race condition occurs when the result of a program depends on the unpredictable timing of concurrent operations.
+A classic example is two threads incrementing the same counter, where both read the old value before either writes the new one.
+Race conditions can be hard to reproduce because they depend on timing that changes from one run to the next.
+Locks, also called mutexes, prevent two threads from entering the same critical section at the same time.
+Atomic operations are indivisible operations that other threads cannot observe in a half finished state.
+Shared data that is never modified can be read by many threads without causing a race condition.
+Immutable data structures remove many race conditions because no thread can change them after they are created.
+Tools called thread sanitizers can detect many data races while a program runs in a test environment.

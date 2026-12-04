@@ -1,0 +1,7 @@
+Time counted in seconds
+
+The second was historically defined as one part of a day divided into 86,400 equal parts.
+Modern computers often store time as a count of seconds from a fixed starting point.
+The Unix time count began on January 1, 1970.
+Many computer systems count time in milliseconds or nanoseconds for greater precision.
+Timestamps allow software to record and compare the order of events.

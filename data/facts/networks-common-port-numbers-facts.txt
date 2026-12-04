@@ -1,0 +1,10 @@
+Common Network Port Numbers
+
+A port number is a 16-bit value that tells a computer which program should receive incoming network data.
+Port 80 is the standard port for unencrypted HTTP web traffic.
+Port 443 is the standard port for encrypted HTTPS web traffic.
+Port 53 is used by the Domain Name System for name lookups.
+Port 25 is used by SMTP for sending email between mail servers.
+Port 22 is used by SSH for secure remote login to another computer.
+Port numbers from 0 to 1023 are called well-known ports and are assigned to standard services.
+A single computer can run many services at once because each one listens on a different port.

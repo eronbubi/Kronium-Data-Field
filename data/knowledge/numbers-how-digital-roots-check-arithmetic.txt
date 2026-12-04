@@ -1,0 +1,13 @@
+How digital roots check arithmetic
+
+The digital root of a whole number is the single digit obtained by adding its digits again and again until only one digit is left. It is closely connected to the remainder when a number is divided by 9, and that connection makes digital roots a fast way to check arithmetic by hand.
+
+The key fact is that 10 leaves a remainder of 1 when divided by 9. This means each digit of a number contributes its own value to the remainder, so the sum of the digits has the same remainder modulo 9 as the original number. Adding the digits again and again simply keeps the same remainder until a single digit is left. If that remainder is 0, the digital root is written as 9 instead.
+
+Consider the number 9875. Its digits add to 29, and 2 plus 9 equals 11, and 1 plus 1 equals 2. The digital root is therefore 2, and 9875 leaves a remainder of 2 when divided by 9.
+
+This property can check a multiplication. Take 23 times 14, which equals 322. The digital root of 23 is 5, and the digital root of 14 is 5. Their product has digital root 25 reduced to 7. The digital root of 322 is 3 plus 2 plus 2, which is 7. The two results agree, so the answer is consistent.
+
+A mismatch proves that a calculation is wrong, but a match does not prove it is right. Two errors can cancel each other in the check, and transposed digits are also missed, because swapping digits does not change the digit sum.
+
+The same idea was called casting out nines and was widely taught before calculators became common. It is a simple example of how modular arithmetic can be used to test results.

@@ -1,0 +1,9 @@
+Why Cooling Matters for Processors
+
+Every time a transistor switches, it draws a small amount of current and dissipates energy as heat. A modern processor contains billions of transistors, and when many of them switch many times per second, the total power can exceed 100 watts in high-end desktop chips. Nearly all of that energy leaves the chip as heat, and it must be removed to keep the silicon within safe temperatures.
+
+Heat spreads from the small silicon die through a metal cover called the integrated heat spreader and into a cooler. A heatsink conducts this heat into a large array of metal fins, which provide a big surface area for their size. Thermal paste fills the tiny gaps between surfaces, because air is a poor conductor of heat.
+
+A fan moves air across the fins and carries the heat away. Liquid cooling systems instead circulate a fluid through a block mounted on the processor. The warmed fluid travels to a radiator, where fans release the heat into the room.
+
+Processors also protect themselves with thermal limits. When a sensor detects high temperature, the chip reduces its clock speed or voltage, a process called thermal throttling. This keeps the chip safe but lowers performance, so the quality of cooling directly affects how much speed a processor can sustain over time.

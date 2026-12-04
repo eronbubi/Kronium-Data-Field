@@ -1,0 +1,10 @@
+Simpson's Paradox
+
+Simpson's paradox is the situation where a trend that appears in several separate groups reverses or disappears when the groups are combined.
+A well-known example comes from a 1986 study of kidney stone treatments, where treatment A and treatment B were compared.
+For small stones, treatment A succeeded in 81 of 87 cases, about 93 percent, while treatment B succeeded in 234 of 270 cases, about 87 percent.
+For large stones, treatment A succeeded in 192 of 263 cases, about 73 percent, while treatment B succeeded in 55 of 80 cases, about 69 percent.
+Treatment A was better in both groups, yet treatment B had the higher overall success rate of about 83 percent compared with about 78 percent for A.
+The reversal happened because treatment A was more often given to the harder large-stone cases, which lowered its combined rate.
+Simpson's paradox shows why the way data is grouped can change the conclusion drawn from it.
+The same numbers can therefore support opposite conclusions depending on whether the groups are combined.

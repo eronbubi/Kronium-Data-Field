@@ -1,0 +1,9 @@
+Facts about digital roots
+
+The digital root of a whole number is found by repeatedly adding its digits until a single digit remains.
+The digital root of 9875 is 2, because 9 + 8 + 7 + 5 equals 29, and 2 + 9 equals 11, and 1 + 1 equals 2.
+Every whole number greater than 0 has a digital root from 1 to 9.
+A number is divisible by 9 exactly when its digital root is 9.
+The digital root of a number is the same as its remainder when divided by 9, except that a remainder of 0 is written as 9.
+Digital roots can be used to check arithmetic, a method known as casting out nines.
+The digital root of a product is the same as the digital root of the product of the digital roots of its factors.

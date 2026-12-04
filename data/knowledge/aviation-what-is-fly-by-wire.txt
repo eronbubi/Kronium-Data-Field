@@ -1,0 +1,9 @@
+What is fly-by-wire
+
+Fly-by-wire is a flight control system in which the pilot's inputs are sent to a computer as electrical signals, rather than moved directly to the control surfaces by cables and rods. The word wire refers to these electrical connections, which replaced the older mechanical linkages in many modern aircraft.
+
+In a conventional system, moving the control column pulls cables that tilt the elevators, ailerons and rudder. In a fly-by-wire system, the pilot moves a yoke or sidestick, and sensors send the position to flight control computers. The computers decide how much each control surface should move and then send commands to actuators, which are powered by hydraulic or electric systems.
+
+One benefit of this design is that computers can make many small corrections each second. They can also filter inputs and reduce the chance of an aircraft being pushed beyond its safe limits. Many fly-by-wire aircraft include flight envelope protection, which prevents the aircraft from exceeding limits for angle of attack, bank angle or speed unless the pilot takes deliberate action.
+
+Fly-by-wire also reduces weight, because cables and pulleys are replaced by lighter wiring. The system is designed with redundancy, so that if one computer or channel fails, others can take over and keep the aircraft under control. Most modern airliners and many military aircraft use some form of fly-by-wire.

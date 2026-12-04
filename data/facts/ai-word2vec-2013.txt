@@ -1,0 +1,6 @@
+Word2vec is a method for learning vector representations of words, introduced by researchers at Google in 2013.
+The method was developed by a team led by Tomas Mikolov.
+Word2vec learns from large text collections by predicting a word from its surrounding context, or the context from a word.
+The learned vectors place words with similar meanings close together in the vector space.
+Word vectors trained this way can capture some relationships between words, which are often shown with analogy examples.
+Word embeddings of this kind became an important foundation for many later natural language processing systems.

@@ -1,0 +1,11 @@
+What Is Computer Vision?
+
+Computer vision is the field of artificial intelligence that enables computers to interpret images and video. Its tasks include image classification, which labels an entire image; object detection, which finds and labels objects with bounding boxes; and image segmentation, which assigns a category to each pixel.
+
+Images are stored as grids of numbers, typically one value per color channel for every pixel. A computer vision system does not see objects directly. It must learn, from numbers alone, which patterns of brightness and color correspond to edges, textures, shapes and whole objects.
+
+Early computer vision relied on hand-designed feature detectors, such as methods for finding edges or corners. These detectors were combined with classical statistical classifiers. Since the early 2010s, convolutional neural networks have become the dominant approach, because they learn useful features directly from labeled images.
+
+Computer vision has many practical applications. Cameras on phones use it for focusing and face detection, manufacturing lines use it to inspect products, and medical imaging systems use it to help analyze scans. Autonomous vehicles use it to interpret road scenes.
+
+Vision systems can be sensitive to changes in lighting, viewpoint and image quality. They can also fail on examples that differ from their training data, which is why testing across varied conditions is important.

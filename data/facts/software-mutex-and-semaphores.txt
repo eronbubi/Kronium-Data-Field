@@ -1,0 +1,10 @@
+Mutexes and Semaphores
+
+A mutex is a locking primitive that allows only one thread at a time to hold it and enter a protected section of code.
+A thread must release a mutex after it finishes with the protected data so that other threads can acquire it.
+A semaphore is a counter that controls how many threads may access a resource at the same time.
+A binary semaphore has only the values zero and one and behaves much like a mutex, although the two have different ownership rules.
+Acquiring a semaphore decreases its count, and releasing it increases the count again.
+When a thread tries to acquire a lock that is held, it usually blocks, meaning it waits without using processor time.
+Edsger Dijkstra introduced the semaphore concept in the 1960s, along with the operations he named P and V.
+Misusing locks can cause deadlocks, so programmers usually keep each critical section as short as possible.

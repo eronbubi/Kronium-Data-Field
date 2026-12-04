@@ -1,0 +1,8 @@
+The Go board and its intersections
+
+The most common Go board has a grid of 19 horizontal and 19 vertical lines.
+A 19 by 19 board therefore has 361 intersections.
+Smaller boards of 13 by 13 and 9 by 9 are also used, especially for learning.
+Stones are placed on the intersections of the lines, not inside the squares.
+Once placed, a stone normally stays on its intersection until it is captured.
+The board has no fixed starting position, so the game begins on an empty grid.

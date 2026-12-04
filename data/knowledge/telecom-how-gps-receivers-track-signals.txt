@@ -1,0 +1,9 @@
+How GPS Receivers Track Signals
+
+A GPS receiver does more than detect that a satellite is present. It must identify each satellite's signal, lock onto it, and keep following it as the satellite moves across the sky. Every GPS satellite broadcasts its signal on the same frequency, but each uses a unique spreading code. The receiver correlates the incoming signal with copies of these codes, and when the match is strong, it knows which satellite it is hearing.
+
+Once a signal is locked, the receiver tracks its timing and carrier phase. The code tells it when each part of the message was sent, and the navigation message carried in the signal gives the satellite's orbit details and clock corrections. The receiver uses these details to calculate where the satellite was at the moment of transmission.
+
+Signals from satellites are very weak by the time they reach the ground, often weaker than the background noise. The receiver recovers them by spreading its processing across many repetitions of the code and by using signal processing techniques that average out noise over time. This is why a GPS receiver usually needs a short period, sometimes tens of seconds, to get its first accurate fix after being switched on in a new place.
+
+Buildings, trees, and terrain can block or reflect the signals, which may reduce accuracy. Modern receivers combine signals from several navigation systems to remain reliable when some satellites are hidden.

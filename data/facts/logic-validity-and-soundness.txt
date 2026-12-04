@@ -1,0 +1,14 @@
+Validity and soundness
+
+An argument is valid when its conclusion must be true if all its premises are true.
+Validity concerns the logical structure of an argument, not whether its premises are actually true.
+An argument is sound when it is valid and all of its premises are true.
+A sound argument always has a true conclusion.
+An invalid argument can have true premises and a true conclusion by coincidence.
+Logicians often test validity by searching for a counterexample to the argument's form.
+Deductive arguments aim for validity, while inductive arguments aim for strength.
+An inductive argument is strong when its conclusion is likely given its premises.
+Modus ponens is a valid form: if P then Q, P, therefore Q.
+Affirming the consequent is an invalid form: if P then Q, Q, therefore P.
+Denying the antecedent is also invalid: if P then Q, not P, therefore not Q.
+Truth tables can check the validity of propositional arguments.

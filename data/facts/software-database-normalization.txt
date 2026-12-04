@@ -1,0 +1,10 @@
+Database Normalization
+
+Database normalization is the process of organizing tables to reduce redundant data.
+First normal form requires each column to hold single atomic values and each row to be distinct.
+Second normal form removes partial dependencies on only part of a composite key.
+Third normal form removes columns that depend on another non key column rather than on the key itself.
+Normalization reduces update anomalies, where one fact is stored in several places and the copies fall out of sync.
+Denormalization deliberately adds redundancy to speed up certain read heavy queries.
+Edgar F. Codd described the relational model of data in a paper published in 1970.
+Foreign keys link rows in one table to rows in another table and help keep those references valid.

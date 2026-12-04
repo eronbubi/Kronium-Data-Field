@@ -1,0 +1,11 @@
+How a Compiler Optimizes Code
+
+A compiler optimizer rewrites a program's internal representation so that the resulting machine code runs faster or uses less memory, while keeping the observable behavior the same. Optimization is usually performed on an intermediate form that is easier to analyze than the original source text.
+
+One common technique is constant folding. If an expression contains only values known at compile time, the compiler calculates the result once and stores it, so the program no longer performs the arithmetic at run time. Dead code elimination removes instructions whose results are never used.
+
+Another technique is inlining, in which the body of a small function replaces a call to that function. This removes the cost of the call itself and gives later stages more context to optimize. Loop optimizations, such as moving unchanging calculations out of a loop, can save a great deal of time in programs that spend most of their effort in loops.
+
+Register allocation is the task of deciding which variables should be kept in the processor's fast registers and which must be placed in memory. Because registers are limited, the compiler must choose carefully, and it may spill some values to memory when there are too many to hold at once.
+
+Optimizations must respect the rules of the language. A compiler may only reorder operations when the result is guaranteed to be unchanged, and it must take care with memory that other threads or devices might access. Optimization levels in compilers, such as the common options that trade compile time for runtime speed, let developers choose how aggressively these transformations are applied.

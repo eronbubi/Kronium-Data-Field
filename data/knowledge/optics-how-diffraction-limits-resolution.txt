@@ -1,0 +1,11 @@
+How Diffraction Limits Resolution
+
+Diffraction is the spreading of waves as they pass through an opening or around an edge. When light enters a telescope or microscope, even a perfectly made lens or mirror cannot focus a point of light to an infinitely small spot. Instead, the light forms a small pattern of a bright central disk surrounded by faint rings. This pattern is called the Airy disk.
+
+Because each point of an object produces its own spreading pattern, two nearby points can blend together in the image if they are too close. The smallest separation that can still be distinguished is called the resolution limit. A common criterion, named after Lord Rayleigh, says that two points are just resolved when the bright center of one pattern falls on the first dark ring of the other.
+
+The resolution depends on two factors: the wavelength of the light and the size of the aperture. Shorter wavelengths and larger apertures give finer detail. For a telescope, this is why large mirrors reveal closer pairs of stars, and why astronomers use observing wavelengths carefully.
+
+Diffraction also limits microscopes. Visible light has wavelengths of a few hundred nanometers, so structures much smaller than that cannot be resolved by a conventional light microscope, no matter how good the lenses are.
+
+Engineers can work around these limits in several ways. Larger apertures, adaptive optics that correct atmospheric distortion, and techniques that use fluorescence or special illumination can push the observable detail beyond the simple diffraction limit in some situations.

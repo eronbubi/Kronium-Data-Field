@@ -1,0 +1,11 @@
+How the unit circle works
+
+The unit circle is a circle with a radius of exactly 1, centred at the origin of a coordinate plane. It gives a way to define the sine and cosine of any angle, not only the acute angles found in right triangles. Its importance is that it connects angles to coordinates in a simple, consistent way.
+
+To use the unit circle, start at the point (1, 0) on the positive horizontal axis and rotate counterclockwise by the given angle. The point where the rotated ray meets the circle has coordinates (cosine of the angle, sine of the angle). For an angle of 90 degrees, the point is (0, 1), so the cosine is 0 and the sine is 1. For an angle of 180 degrees, the point is (negative 1, 0).
+
+Because the radius is 1, the distance from the origin to any point on the circle is 1. The Pythagorean theorem applied to the coordinates gives the identity that the square of the cosine plus the square of the sine equals 1, for every angle.
+
+The unit circle also explains why sine and cosine repeat. After a full turn of 360 degrees, or 2 pi radians, the point returns to its starting position, so the values repeat. Values for angles beyond 90 degrees can be negative, because the point may be in the left half or lower half of the plane.
+
+The unit circle is therefore the natural setting for trigonometric functions. Plotting the height of the point against the angle produces the familiar sine wave, which describes many periodic phenomena in physics and engineering.

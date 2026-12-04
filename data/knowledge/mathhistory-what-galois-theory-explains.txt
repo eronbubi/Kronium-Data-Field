@@ -1,0 +1,9 @@
+What Galois theory explains
+
+For centuries mathematicians had solved quadratic equations by formula, and in the sixteenth century Italian mathematicians found formulas for cubic and quartic equations. Many expected that a general formula for the quintic, a polynomial equation of degree five, would eventually be found. Paolo Ruffini in 1799 and Niels Henrik Abel in 1824 showed that no such formula can exist using only the usual arithmetic operations and roots.
+
+Evariste Galois, a young French mathematician, took a different route. Before his death in a duel in 1832, at the age of twenty, he developed a new way to study equations. He associated each polynomial with a group of symmetries of its roots. A group is a set of operations that can be combined, such as rotations of a shape.
+
+The key question became how the structure of this symmetry group controls the way the equation can be solved. Galois showed that an equation can be solved by radicals exactly when its symmetry group has a particular simple structure, called solvable. Quintic equations in general have groups that do not have this structure.
+
+Galois theory is now a central part of abstract algebra. The same idea of linking fields and groups is used in many areas of mathematics, including the theory of number fields and cryptography.

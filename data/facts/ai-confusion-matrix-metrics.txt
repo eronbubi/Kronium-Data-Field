@@ -1,0 +1,6 @@
+A confusion matrix is a table that counts how often a classifier's predictions match or differ from the true labels.
+For a binary classifier the confusion matrix has four cells: true positives, true negatives, false positives and false negatives.
+Precision is the fraction of positive predictions that are actually correct.
+Recall is the fraction of actual positive cases that the model successfully finds.
+Accuracy is the fraction of all predictions that are correct.
+Accuracy can be misleading when one class is much rarer than the other, because a model can score well by always predicting the common class.

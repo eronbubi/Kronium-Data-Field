@@ -1,0 +1,11 @@
+What Is Unsupervised Learning?
+
+Unsupervised learning is a family of machine learning methods that work with data that has no labels. Instead of being told the correct answer, the algorithm looks for structure within the data itself. The aim is to discover patterns that may be useful for analysis, for organizing information, or as a starting point for other tasks.
+
+One major task is clustering, which groups examples so that items within a group are more similar to each other than to items in other groups. A retailer might use clustering to find groups of customers with similar purchase habits. Another task is dimensionality reduction, which represents high-dimensional data with fewer variables while keeping as much useful information as possible.
+
+Density estimation is a third task. It aims to model the probability distribution that generated the data, which allows the model to judge how typical a new example is. Generative models, which learn to produce new examples similar to the training data, are also closely related to this idea.
+
+Because no labels are provided, evaluating unsupervised learning can be harder than evaluating supervised learning. There is often no single correct answer, so the usefulness of the results is judged by how well they support the goal of the analysis.
+
+Common methods include k-means clustering, principal component analysis and autoencoders. Unsupervised learning is also used to pretrain large neural networks before they are refined on labeled tasks.

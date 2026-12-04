@@ -1,0 +1,11 @@
+The one-time pad explained
+
+The one-time pad is an encryption method in which each letter of a message is combined with a letter from a random key. For letters, the combination is usually addition modulo twenty-six. The key must be at least as long as the message, must be generated randomly, and must never be reused. Under these conditions, the ciphertext contains no usable information about the plaintext.
+
+The idea is old, and variants were used in telegraph and military systems in the early twentieth century. Its formal security was established in the 1940s when Claude Shannon showed mathematically that a cipher with a truly random key as long as the message provides perfect secrecy. This result is one of the foundations of modern information theory.
+
+The one-time pad is simple to explain but difficult to use in practice. Both the sender and receiver need identical copies of the key, and those copies must be delivered securely. The key cannot be shortened or reused without losing the guarantee. Every message consumes key material, which makes large-scale use costly.
+
+Reusing a key is especially dangerous. If two messages are encrypted with the same pad, combining the two ciphertexts removes the key and leaves a relationship between the two plaintexts. Clever analysts can then recover parts of both messages, which is why strict key management is essential.
+
+Modern encryption systems usually replace the one-time pad with computationally secure ciphers and automated key exchange. The one-time pad remains important because it defines the ideal standard of secrecy and shows what requirements any practical design must approximate.

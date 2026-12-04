@@ -1,0 +1,9 @@
+MIDI and digital control of instruments
+
+By the early 1980s, many manufacturers were making electronic instruments that could be controlled by computers and by each other. Each brand used its own control method, which made it difficult to connect equipment from different makers. A common standard was needed.
+
+MIDI, short for Musical Instrument Digital Interface, was introduced in 1983 as a shared specification. It defines a serial protocol and a standard five-pin connector. MIDI does not carry audio. Instead, it sends messages that describe musical events, such as which note was pressed, how hard it was struck, when it was released, and which controller values changed.
+
+Because MIDI messages are small and simple, they could be sent in real time between a keyboard, a sound module, a sequencer and a computer. A single controller could play many different instruments, and recorded performances could be edited as data rather than as sound.
+
+MIDI remained the dominant control standard for decades and is still widely used with software instruments and hardware controllers. Its design shows how a clear shared standard can connect devices that would otherwise be incompatible.

@@ -1,0 +1,9 @@
+What Is a Sun-Synchronous Orbit
+
+A sun-synchronous orbit is a special kind of orbit in which a satellite passes over any given place on Earth at the same local solar time each time it crosses. Because of this, the lighting conditions in its images stay consistent from one pass to the next. This makes sun-synchronous orbits popular for Earth observation satellites that photograph land, oceans, and weather.
+
+To achieve this behavior, the orbit must be nearly polar, usually tilted at roughly 98 degrees to the equator. Earth is not a perfect sphere, and its slight bulge around the equator causes the orbital plane to slowly rotate over time. In a sun-synchronous orbit, this rotation is set to match the planet's movement around the Sun, which is about one degree per day.
+
+Because the satellite crosses the equator at the same local time on every orbit, it sees the surface under similar sunlight. Engineers can compare images taken days or months apart and detect real changes rather than differences caused by shadows.
+
+Sun-synchronous orbits are generally at altitudes of several hundred kilometers. At that height, the satellite can take detailed images while still remaining above most of the atmosphere, which limits drag and helps the satellite stay in orbit for many years.

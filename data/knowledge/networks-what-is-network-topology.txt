@@ -1,0 +1,11 @@
+What Is Network Topology
+
+Network topology describes the arrangement of the links and devices in a network. It answers questions such as which devices connect directly to one another, where the central points are and how data is expected to flow. Topology affects cost, reliability, performance and how easily a network can grow.
+
+A bus topology connects every device to a single shared cable. It is simple and inexpensive, but a break in the cable can disrupt the whole network, and traffic on the shared line can slow everything down. Early Ethernet networks used this design.
+
+A star topology connects each device to a central switch or hub. If one link fails, only that device loses its connection, which makes star networks easier to troubleshoot. Most modern office and home networks follow this pattern. The central device becomes a point of failure, so it is often built with extra care.
+
+A ring topology connects devices in a closed loop, with data passing from one device to the next. A mesh topology connects devices to several neighbors, creating multiple routes between them. Mesh designs are more resilient but require more cabling and more careful routing.
+
+The internet as a whole has no single topology. It is a combination of many networks that interconnect in complex ways, with large backbone links, regional networks and local access networks meeting at exchange points. Designers of any network choose a topology that balances the expected traffic with the budget and the need for reliability.

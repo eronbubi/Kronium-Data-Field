@@ -1,0 +1,13 @@
+How Gradient Descent Trains a Model
+
+Training a machine learning model means finding weight values that make its predictions as accurate as possible. A common way to do this is gradient descent, which improves the weights step by step.
+
+The process begins with a loss function, a formula that measures how wrong the model's predictions are on a set of examples. A large loss means the predictions are far from the correct answers. The goal of training is to make the loss as small as possible.
+
+To decide how to adjust each weight, the training procedure computes a gradient. The gradient is the set of partial derivatives of the loss with respect to each weight. Each partial derivative indicates how much the loss would change if that single weight were nudged slightly. The gradient points in the direction in which the loss increases fastest, so each weight is moved a small distance in the opposite direction.
+
+The size of each step is controlled by the learning rate. If the learning rate is too large, the updates can overshoot and the loss may bounce around or grow. If it is too small, training becomes slow and may stall.
+
+In practice, the gradients for a neural network are computed with the backpropagation algorithm, which applies the chain rule of calculus to pass error information backward through the layers. The procedure repeats over many batches of training examples and many passes through the dataset, until the loss stops improving in a meaningful way.
+
+Gradient descent does not guarantee the best possible solution. For large neural networks, however, it usually finds weights that perform well in practice.

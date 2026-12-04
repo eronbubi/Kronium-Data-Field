@@ -1,0 +1,9 @@
+How Space Probes Navigate
+
+A space probe is an uncrewed spacecraft sent to explore planets, moons, comets, or other regions of space. Navigating a probe across millions or billions of kilometers requires careful calculation, because small errors in speed or direction grow over long distances. Engineers plan a trajectory in advance and then make corrections along the way.
+
+Most navigation depends on knowing the position and velocity of the spacecraft precisely. Ground stations measure the distance and speed of a probe by sending radio signals and timing how long they take to return. The Doppler shift of the returning signal reveals how fast the probe is moving toward or away from Earth. Combining many such measurements allows navigators to estimate the probe's path accurately.
+
+Probes often use gravity assists to change speed without burning much fuel. As a spacecraft flies past a planet, it can gain or lose speed relative to the Sun depending on how it approaches the planet's motion. The Voyager missions used planetary flybys in this way to reach the outer planets efficiently.
+
+Course corrections are made using small thrusters. Engineers schedule these burns carefully because they must account for the exact direction and duration of each thrust. Probes are designed to operate with long delays in communication, so much of their behavior is controlled by onboard software that can respond to problems without waiting for instructions from Earth.

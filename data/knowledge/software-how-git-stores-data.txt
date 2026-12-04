@@ -1,0 +1,11 @@
+How Git Stores Data
+
+Git records a project's history as a set of objects stored in a hidden folder inside the repository. The main kinds of objects are blobs, trees, commits, and tags. Each object is identified by a hash computed from its contents, so identical content always receives the same identifier.
+
+A blob stores the contents of a file but not its name. A tree stores a list of names together with references to blobs or to other trees, which together represent a directory. A commit points to one root tree that captures the whole project at that moment. It also points to its parent commits and records the author, the committer, and a message.
+
+Because each commit refers to a complete snapshot through its tree, Git does not need to think of history as a list of patches. When a file has not changed, the new tree simply reuses the same blob. Git does compress stored data, and it can pack objects together to save space, but conceptually each commit is a snapshot.
+
+Branches and tags are names that point to commits. Moving a branch means updating one small reference rather than copying project data, which is why creating and switching branches is fast.
+
+The chain of commits, each pointing to its parents, forms the history graph. Because every object is addressed by its hash, changing any past object would change its identifier and everything that depends on it. This makes tampering with history easy to detect, although it does not prevent someone from rewriting history in a copy of the repository.

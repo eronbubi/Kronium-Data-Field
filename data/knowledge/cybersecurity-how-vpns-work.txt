@@ -1,0 +1,9 @@
+How VPNs Work
+
+A virtual private network, usually called a VPN, creates an encrypted tunnel between a device and a server operated by the VPN provider or an organization. Traffic from the device travels through this tunnel before it reaches the wider internet, so anyone observing the local network sees only encrypted data passing to the VPN server.
+
+The process begins with the device establishing a secure connection to the VPN server. The two sides authenticate each other and agree on encryption keys, using methods similar to those used by secure websites. After this setup, the device wraps its outgoing packets in encryption and sends them through the tunnel. The VPN server decrypts the packets and forwards them to their destinations, and it sends replies back through the tunnel in the same way.
+
+A VPN is useful in several situations. On an untrusted public network, it hides the content of traffic from other users of that network. Organizations use VPNs to give remote employees a protected path to internal systems. Some people also use them to reduce tracking by local network operators.
+
+A VPN does not make a user anonymous, and it does not protect against malware or phishing. The VPN provider can see the destinations of the traffic it carries, so trust in that provider matters. Websites can still identify a user through logins, cookies, and browser settings. A VPN is one tool among several, and its benefits depend on how it is configured and who operates it.

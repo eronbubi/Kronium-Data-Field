@@ -1,0 +1,8 @@
+Early History of Compilers
+
+A compiler translates source code written in a high-level language into machine code.
+The first FORTRAN compiler was a major milestone in showing that automatic translation could be efficient.
+Early compilers had to work within very small amounts of memory.
+Compilers typically perform several stages, including lexical analysis and parsing.
+Writing a compiler was once considered a large and difficult project.
+Modern compilers often apply many optimizations to make programs run faster.

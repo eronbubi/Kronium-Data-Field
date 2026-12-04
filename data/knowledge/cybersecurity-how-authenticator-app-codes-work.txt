@@ -1,0 +1,11 @@
+How Authenticator App Codes Work
+
+Authenticator apps generate the short numeric codes used in many two-step login systems. Most of them rely on a standard called time-based one-time password, usually abbreviated as TOTP. The method is widely used and does not require a phone network connection to work.
+
+During setup, the service creates a shared secret and displays it, often as a QR code. The authenticator app stores this secret. From that point on, the app and the service each take the current time, divide it into intervals of usually 30 seconds, and run the same mathematical function on the secret and the interval number. The result is a code of typically six digits.
+
+Because both sides compute the code from the same secret and the same time, they produce matching values without sending the code over the network. The service accepts the code only for a short window around the current time, so a code that was captured and used later will usually be rejected.
+
+The security of this method depends on keeping the shared secret private. Anyone who obtains the secret can generate valid codes, so QR codes and setup keys should not be shared or posted. Backup codes and a second device or secure export feature help prevent lockout when a phone is lost or replaced.
+
+TOTP codes can still be entered into a fake website by a determined phisher, because the code is not tied to a particular web address. Hardware security keys that check the site address provide stronger protection against that threat.

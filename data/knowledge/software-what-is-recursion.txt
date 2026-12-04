@@ -1,0 +1,11 @@
+What Is Recursion
+
+Recursion is a technique in which a function solves a problem by calling itself on a smaller version of the same problem. Each call handles one step and delegates the rest to another call. The process continues until the problem becomes simple enough to answer directly.
+
+Every recursive solution needs two parts. The base case is a condition under which the function returns an answer without calling itself. The recursive case reduces the problem and calls the function again. If the base case is missing or the steps never get closer to it, the calls continue without end and the program fails with a stack overflow.
+
+A classic example is computing a factorial. The factorial of zero is defined as one, which serves as the base case. The factorial of any larger number n is n multiplied by the factorial of n minus one, which is the recursive case. Each call waits for the answer to the smaller problem before it can finish.
+
+Recursion fits problems that naturally divide into smaller parts of the same shape. Tree traversal, the merge sort algorithm, and the exploration of mazes are common examples. Recursive definitions also match many mathematical structures, such as sequences defined from earlier terms.
+
+Each recursive call usually adds a frame to the call stack, so deep recursion uses more memory than a simple loop. Some languages can optimize tail calls, where the recursive call is the final action of the function, so that the stack does not grow. Programmers often rewrite recursion as iteration when the depth could become very large.

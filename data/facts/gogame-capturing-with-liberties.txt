@@ -1,0 +1,8 @@
+Capturing stones with liberties
+
+A liberty is an empty intersection directly next to a stone or a connected group of stones.
+A group of stones that loses all of its liberties is captured and removed from the board.
+Stones that are connected along a line share their liberties with each other.
+A player can capture opposing stones by surrounding them until they have no liberties left.
+Placing a stone that has no liberties is usually illegal unless it captures opposing stones.
+Captured stones are often kept by the capturing player and counted at the end of the game.

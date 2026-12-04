@@ -1,0 +1,11 @@
+History of frequency analysis
+
+Frequency analysis is a method for breaking substitution ciphers by studying how often symbols appear. In most languages some letters occur far more often than others. In English, for example, the letter E is usually the most common, while letters such as Q and Z are rare.
+
+The earliest known written description of the technique comes from the Arab scholar Al-Kindi, who worked in the ninth century. In a manuscript on deciphering messages, he explained that a cipher could be solved by counting letters and comparing the counts with the expected pattern of the language. This insight showed that simple substitution offered limited protection.
+
+For centuries, frequency analysis remained a powerful tool for cryptanalysts working on simple ciphers. European scholars and government codebreakers later refined it, building letter frequency tables for many languages. These tables helped solvers guess which ciphertext symbol stood for which plaintext letter.
+
+The method also prompted cryptographers to invent new defenses. Polyalphabetic ciphers spread different letters across several substitution alphabets, which flattened the frequency pattern. Homophonic substitution gave common letters several possible replacements, which also made counting less useful.
+
+Frequency analysis does not work well against every cipher. Modern ciphers mix many operations and produce output that looks statistically random, so simple counting reveals little. The technique remains important, however, as a teaching tool and as a reminder that a secure system must hide patterns, not only letters.

@@ -1,0 +1,11 @@
+What is an irrational number
+
+An irrational number is a real number that cannot be written as a fraction of two whole numbers, where the bottom number is not zero. Its decimal expansion neither terminates nor repeats. Examples include the square root of 2, the number pi, and the number e.
+
+The square root of 2 is the classic example. Its value is about 1.41421356 and continues forever without a pattern. Its irrationality can be proven by contradiction. Suppose the square root of 2 could be written as a fraction p over q in lowest terms, where p and q have no common factor. Squaring both sides gives p squared equal to 2 times q squared. The right side is even, so p squared is even, which means p itself must be even. Writing p as 2 times k and substituting gives 4k squared equal to 2q squared, so q squared equals 2k squared, and q must also be even. But then p and q share the factor 2, which contradicts the assumption that the fraction was in lowest terms. Therefore no such fraction exists.
+
+The same reasoning shows that the square root of any whole number which is not a perfect square is irrational. The square root of 4 is 2, which is rational, but the square root of 5 is not.
+
+Irrational numbers fill the gaps between rational numbers on the number line. Between any two rational numbers there are infinitely many irrational numbers, and together the rational and irrational numbers form the real numbers.
+
+The ancient Greeks discovered that the diagonal of a unit square cannot be measured as a ratio of whole numbers, which is the same as saying the square root of 2 is irrational. This discovery was surprising to the mathematicians of their time.

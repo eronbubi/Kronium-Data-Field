@@ -1,0 +1,10 @@
+B Trees
+
+A B tree is a self balancing search tree in which each node can hold many keys and many children.
+All leaf nodes of a B tree sit at the same depth, so every lookup takes about the same number of steps.
+A B tree node is usually sized to match a disk block or a memory page, so that one read fetches many keys at once.
+Because nodes have high branching factors, a B tree of millions of entries often has only three or four levels.
+Insertion may split a full node into two, and the middle key moves up into the parent node.
+Deletion may merge or redistribute keys between neighboring nodes so that no node becomes too empty.
+B trees support efficient range queries, because keys are stored in sorted order across the leaves.
+Many database and file systems store their indexes in B tree or B plus tree form.

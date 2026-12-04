@@ -1,0 +1,11 @@
+How current flows through a wire
+
+When people say electricity flows through a wire, the picture in their minds is often of electrons racing from one end to the other. The reality is more subtle. The electrons inside a metal wire drift only slowly, often at a fraction of a millimetre per second, yet the effect of a current is felt almost instantly across the whole circuit.
+
+The explanation lies in the electric field. When a voltage is applied across a wire, an electric field is established throughout the conductor. This field acts on the free electrons in the metal, pushing them in one direction at the same moment all along the wire. The electrical signal propagates through the field at a large fraction of the speed of light, even though each individual electron moves slowly.
+
+Electrons in a metal are constantly moving in random directions because of thermal energy. The applied field adds a small net drift on top of this random motion. The average drift velocity is what defines the current. Collisions with the metal's atoms interrupt the drift, transferring energy to the lattice as heat. This is the origin of resistance.
+
+The amount of current depends on how many free electrons there are, how much charge each carries, how fast they drift, and the cross-sectional area of the wire. A thicker wire carries more current for the same drift speed because it contains more electrons per unit length.
+
+Understanding this picture helps explain why wires heat up during use, why thicker cables are needed for high currents, and why electrical signals can travel so quickly through a circuit.

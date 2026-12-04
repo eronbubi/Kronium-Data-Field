@@ -1,0 +1,11 @@
+Early substitution ciphers
+
+Substitution ciphers replace each letter of a message with another letter or symbol.
+The Caesar cipher shifts every letter by a fixed number of positions in the alphabet.
+Julius Caesar is traditionally credited with using a shift cipher for private messages.
+A simple shift cipher has only as many keys as there are letters in the alphabet.
+Because each letter keeps its frequency pattern, shift ciphers are easy to break by letter counting.
+Monoalphabetic substitution uses one fixed replacement table for the whole message.
+Frequency analysis compares letter counts in a ciphertext with typical counts in a language.
+Arab scholars in the medieval period described frequency analysis as a method for breaking ciphers.
+Polyalphabetic ciphers use several substitution tables and switch between them during a message.

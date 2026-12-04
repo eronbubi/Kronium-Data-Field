@@ -1,0 +1,11 @@
+Semiconductor solar energy conversion
+
+A solar cell converts sunlight directly into electricity using a semiconductor junction. Most commercial cells are built from crystalline silicon, though thin film materials and other compounds are also used.
+
+When a photon with enough energy strikes the cell, it can excite an electron across the band gap, leaving behind a hole. Electrons and holes created this way are separated by the built-in electric field of the p-n junction. Electrons collect on one side and holes on the other, which creates a voltage.
+
+Connecting an external load allows current to flow through the cell and do useful work. The power delivered depends on both the current and the voltage at the operating point.
+
+Not every photon is useful. Photons with energy below the band gap pass through without being absorbed, and photons with much higher energy release the extra energy as heat. This sets a natural limit on the efficiency of single junction cells.
+
+Solar cells are usually grouped into modules, wired in series and parallel to reach practical voltages and currents. Their performance is affected by temperature, shading and the angle of incoming light.

@@ -1,0 +1,10 @@
+Git Branches and Merging
+
+A branch in Git is a movable pointer to a commit.
+Creating a branch in Git is cheap because it only creates a new pointer rather than copying the project files.
+The HEAD pointer in Git usually refers to the branch that is currently checked out.
+A fast forward merge simply moves a branch pointer forward when the target branch has no new commits.
+A three way merge combines two branches by comparing both of them with their common ancestor commit.
+When two branches change the same lines of a file, Git reports a merge conflict that a person must resolve.
+Rebasing replays the commits of one branch on top of another, which produces a straight line history.
+Each commit in Git has a unique identifier computed from its contents and its parent commits.

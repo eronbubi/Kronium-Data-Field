@@ -1,0 +1,9 @@
+How Hangul syllable blocks work
+
+Hangul is an alphabet, but its letters are not written one after another in a straight line. Instead, they are combined into syllable blocks. Each block represents one spoken syllable, and the letters inside it are arranged in a fixed pattern. This makes a line of Korean text look more like a row of squares than a row of separate letters.
+
+A basic syllable block has an initial consonant, a vowel, and optionally a final consonant. The initial consonant is placed at the top left, the vowel is placed to its right or below it, and the final consonant, when present, sits at the bottom of the block. The position of the vowel depends on its shape. Vowels that are tall are written to the right of the initial consonant, while vowels that are wide are written underneath it.
+
+Some syllables have no initial consonant. In that case, a placeholder character is used so the block still has a starting position. The placeholder is a silent letter, which keeps the spacing consistent for every syllable.
+
+This structure is one reason Korean is often praised for being compact. Because every syllable fits in the same square space, the writing looks orderly on the page. Readers learn to recognize the blocks as units, which helps with reading speed once the basic letters are familiar.

@@ -1,0 +1,11 @@
+How Hash Functions Spread Keys
+
+A hash function takes an input of any size and produces a fixed size number, often called a hash code. In data structures such as hash tables, the goal is to map keys to positions as evenly as possible, so that no single position collects a large share of the entries.
+
+A simple approach is to combine the numeric values of a key's parts, then reduce the result to the size of the table. This works for basic cases, but it can perform poorly when many keys share the same pattern. For example, if keys are all multiples of a power of two and the table size is a power of two, many keys may land on the same few positions.
+
+Better hash functions mix the bits of the input thoroughly. A small change in the key, such as changing one character, should change many bits of the result. This avalanche effect helps keep keys spread across the table even when they are similar to one another.
+
+Many languages apply a randomized seed to their hash functions. The seed is chosen when a program starts, so an attacker cannot easily predict which keys will collide. Without this protection, a malicious user could send keys designed to collide, slowing a server that stores them in a hash table to a crawl.
+
+For cryptographic purposes, a different class of hash functions is used. These are designed so that finding two inputs with the same output, or recovering an input from its output, is computationally infeasible. Those properties are not required for ordinary hash tables, which prioritize speed.

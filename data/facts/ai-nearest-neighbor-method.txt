@@ -1,0 +1,6 @@
+The k-nearest neighbors method predicts the label of a new example from the labels of the k training examples closest to it.
+The method was first described in a 1951 technical report by Evelyn Fix and Joseph Hodges.
+K-nearest neighbors needs no separate training phase, because it stores the training examples and does its work at prediction time.
+The distance measure used to find neighbors, such as Euclidean distance, strongly affects the results.
+Features are usually scaled to comparable ranges before distances are computed.
+The method becomes slow on very large datasets, because each prediction compares the new example with many stored examples.

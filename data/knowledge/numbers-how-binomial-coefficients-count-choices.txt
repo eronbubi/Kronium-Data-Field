@@ -1,0 +1,13 @@
+How binomial coefficients count choices
+
+A binomial coefficient counts how many ways a group of items can be chosen from a larger set when the order of choice does not matter. It is written as n choose k, or with the notation C(n, k), and it equals the number of ways to pick k items out of n.
+
+For example, suppose five friends are in a group and two of them must be chosen to represent it. The number of possible pairs is 10. This is written C(5, 2) and can be calculated as 5 times 4 divided by 2 times 1, which equals 10.
+
+The general formula is n factorial divided by k factorial times (n minus k) factorial. A factorial is the product of all whole numbers from 1 up to a given value. In the example above, 5 factorial is 120, 2 factorial is 2 and 3 factorial is 6, so the calculation gives 120 divided by 12, which is 10.
+
+Binomial coefficients are the entries of Pascal's triangle. The entry in row n and position k of the triangle equals C(n, k). This connection makes the triangle a convenient way to look up the values without doing any multiplication.
+
+Binomial coefficients also appear when expanding expressions such as (a plus b) raised to a power. The coefficients of the expansion of (a plus b) cubed are 1, 3, 3 and 1, which are the entries of row 3 of Pascal's triangle.
+
+They are widely used in probability. For example, the chance of getting exactly 3 heads in 5 fair coin flips depends on the number of ways those heads can be arranged, which is C(5, 3) equals 10 out of the 32 total outcomes.

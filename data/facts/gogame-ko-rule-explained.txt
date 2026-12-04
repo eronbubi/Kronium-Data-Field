@@ -1,0 +1,8 @@
+The ko rule in Go
+
+The ko rule prevents an immediate recapture that would repeat an earlier board position.
+A ko situation often arises when one stone can be captured and then recaptured back and forth.
+Players usually respond to a ko by making a threat elsewhere on the board.
+The rule keeps the game from repeating forever.
+Some rule sets also restrict repeated positions over a longer period, called the superko rule.
+Ko fights can decide the outcome of local battles and sometimes influence the whole game.

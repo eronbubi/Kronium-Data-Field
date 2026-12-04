@@ -1,0 +1,11 @@
+How magnetic domains work
+
+Magnetism in materials such as iron comes from the spin and orbital motion of electrons inside atoms. In most materials, the magnetic fields of individual atoms point in random directions and cancel out. In ferromagnetic materials, however, groups of atoms can align their magnetic fields with one another, forming small regions called magnetic domains.
+
+Each domain is a region where the atomic magnetic moments point in the same direction, and it is typically a fraction of a millimeter across. Neighboring domains are separated by thin transition zones called domain walls. In an unmagnetized piece of iron, the domains point in many different directions, so their fields cancel out overall.
+
+When an external magnetic field is applied, domains that line up with it grow at the expense of others. Domain walls move through the material, and the net magnetization increases. A strong enough field can align nearly all domains in one direction, producing a strongly magnetized piece of material. This is how soft iron cores become temporary magnets when placed inside a coil.
+
+Some materials keep their domains aligned after the external field is removed. These materials become permanent magnets. Hard magnetic materials resist domain-wall motion, which keeps the magnetization stable. Soft magnetic materials, by contrast, allow domain walls to move easily, which makes them ideal for transformer and motor cores.
+
+Heating a ferromagnetic material above a critical temperature, called the Curie temperature, disrupts the alignment of the domains. Above this temperature, the material loses its ferromagnetism and behaves as a paramagnet.

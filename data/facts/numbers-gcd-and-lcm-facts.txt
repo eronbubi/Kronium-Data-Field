@@ -1,0 +1,13 @@
+Facts about the greatest common divisor and least common multiple
+
+The greatest common divisor of two whole numbers is the largest whole number that divides both of them evenly.
+The greatest common divisor of 12 and 18 is 6.
+The least common multiple of two whole numbers is the smallest positive whole number that both of them divide into evenly.
+The least common multiple of 4 and 6 is 12.
+For any two positive whole numbers, their product equals their greatest common divisor multiplied by their least common multiple.
+Two numbers are called coprime when their greatest common divisor is 1, such as 8 and 15.
+Any two consecutive whole numbers are coprime, because they never share a factor greater than 1.
+The greatest common divisor of any whole number and 0 is that whole number itself.
+The least common multiple of the numbers 1 through 10 is 2520.
+The Euclidean algorithm finds the greatest common divisor quickly, even for very large numbers.
+Least common multiples are used to find when repeating events line up, such as two lights that flash every 4 and 6 seconds flashing together every 12 seconds.

@@ -1,0 +1,11 @@
+How Hard Disk Drives Store Data
+
+A hard disk drive stores information as magnetic patterns on the surface of rotating platters. Each platter is coated with a thin layer of magnetic material, and it spins at a steady speed. Consumer drives commonly spin at 5,400 or 7,200 revolutions per minute.
+
+A write head works like a tiny electromagnet. It changes the direction of magnetization in very small regions of the surface, and each region represents one bit. The drive packs these regions tightly into concentric circular tracks. Each track is divided into sectors, which are the units the operating system usually reads and writes.
+
+To read data, a read head senses the magnetic orientation beneath it. Many modern heads use a magnetoresistive element, whose electrical resistance changes with the magnetic field. An actuator arm swings the heads across the platter to reach the correct track, and the platter's rotation brings the target sector under the head.
+
+Because the head must physically move and then wait for the disk to rotate, access time is dominated by mechanical delays. The seek time to move between tracks and the rotational latency for a sector to arrive each typically amount to milliseconds, which is far slower than electronic memory.
+
+Modern drives fly their heads a few nanometers above the surface and rely on error correction codes to recover data from weak signals. The sealed enclosure keeps dust away from this precise mechanism.

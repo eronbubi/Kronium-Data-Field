@@ -1,0 +1,7 @@
+Komi in Go
+
+Komi is a number of points given to White to compensate for Black moving first.
+Common komi values are 6.5 points under Japanese rules and 7.5 points under Chinese rules.
+The half point ensures that a game cannot end in a tie.
+Komi is added to White's score during the final count.
+Some tournaments and servers choose the komi value to suit the rule set in use.

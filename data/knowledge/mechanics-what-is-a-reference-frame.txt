@@ -1,0 +1,11 @@
+What Is a Reference Frame?
+
+A reference frame is a set of coordinates and a clock used to describe the position and motion of objects. Every statement about motion depends on the reference frame chosen. A passenger sitting in a moving train is at rest relative to the train, but moving relative to the ground outside. Both descriptions are correct, because they use different reference frames.
+
+Physicists distinguish between inertial and noninertial reference frames. An inertial frame is one that moves at constant velocity, with no acceleration. In an inertial frame, Newton's first law holds without modification: an object with no net force keeps its velocity. A reference frame fixed to the ground is usually treated as inertial for everyday problems, although Earth's rotation makes it only approximately so.
+
+A noninertial frame is one that accelerates or rotates. In such a frame, objects can appear to accelerate even when no net force acts on them. A person in a car that suddenly brakes feels pushed forward. In the car's frame, a fictitious inertial force seems to act. In the ground frame, no such force exists, and the passenger simply continues moving forward because of inertia.
+
+Choosing a good reference frame can make a problem much simpler. Analysts studying a satellite orbit often use a frame centered on Earth. Engineers analyzing a rotating machine may use a frame attached to the rotating part.
+
+The principle that physical laws take the same form in all inertial frames is called the principle of relativity. It was central to the development of both Galilean and Einstein's theories of motion.

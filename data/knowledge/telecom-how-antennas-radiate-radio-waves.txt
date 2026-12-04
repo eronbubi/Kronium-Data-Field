@@ -1,0 +1,9 @@
+How Antennas Radiate Radio Waves
+
+An antenna is a device that converts electrical energy in a conductor into radio waves that travel through space, and the reverse when it receives. A simple antenna is a metal rod or wire whose length is related to the wavelength it is designed for. When an alternating current flows through the wire, the charges in it accelerate back and forth, and this motion produces an electromagnetic wave that moves away from the antenna at the speed of light.
+
+The shape of the antenna controls where its energy goes. A short vertical rod radiates equally in all horizontal directions, which suits broadcasting to a wide area. A dish reflects the wave into a narrow beam, concentrating energy in one direction for long-distance links. Engineers choose the shape based on whether the system needs coverage in all directions or a precise path to a distant receiver.
+
+An antenna works best when it is matched to the transmitter. If the electrical impedance of the antenna differs from that of the transmitter line, part of the power is reflected back and wasted. Matching networks adjust this balance so most of the power is transferred into radio waves.
+
+The same design works in reverse for receiving. An incoming wave induces a small current in the antenna, which a receiver then amplifies and decodes. Antenna height and placement strongly affect performance, because obstacles and the curvature of the Earth limit how far a signal can travel in a straight path.

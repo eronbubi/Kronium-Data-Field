@@ -1,0 +1,11 @@
+Text Encoding and Unicode
+
+Computers store text as numbers. A character encoding is an agreed mapping between characters and numeric codes. The earliest widely used standard, ASCII, assigned numbers from 0 to 127 to English letters, digits, punctuation and control characters. Because ASCII uses seven bits, each character fits comfortably in one byte, and it became the foundation for many later systems.
+
+ASCII cannot represent the alphabets, symbols and scripts used around the world. Many regional encodings appeared, which caused confusion because the same number could mean different characters depending on the encoding used. Unicode was created to solve this problem by giving every character a unique code point, a number that is usually written as U+ followed by hexadecimal digits. The current standard defines more than 150,000 characters covering many writing systems, mathematical symbols and emoji.
+
+A code point is an abstract number, and an encoding decides how that number is stored as bytes. UTF-8 is the most common encoding on the web. It uses one byte for ASCII characters and between two and four bytes for other characters, so English text stays compact while the full Unicode range remains available. Because ASCII is a subset of UTF-8, older plain text files often remain valid.
+
+Mistakes in encoding cause familiar problems. If a file encoded in UTF-8 is read as if it were in another encoding, accented letters may appear as strange sequences of symbols. Programmers meet this when moving data between systems, and the remedy is to declare and check the encoding consistently from the start.
+
+Sorting and comparing text are also less simple than they look. Languages order letters differently, and some characters can be written in more than one way, such as an accented letter built from a base letter plus a combining mark. Unicode defines normalization forms so that equivalent strings can be compared reliably. Careful handling of text is therefore a basic part of dependable software.

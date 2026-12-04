@@ -1,0 +1,11 @@
+How resistors are used in circuits
+
+A resistor is an electrical component designed to provide a specific amount of resistance. It is one of the most common parts in electronics. Resistors do not store energy in the way capacitors or inductors do. Instead, they convert electrical energy into heat at a rate that depends on the current and the resistance.
+
+One important use of resistors is to limit current. Many electronic components, such as light-emitting diodes, are damaged if too much current passes through them. A resistor placed in series with the component restricts the current to a safe value, based on Ohm's law. The resistor value is chosen according to the supply voltage and the component's requirements.
+
+Resistors are also used to divide voltage. When two resistors are connected in series across a supply, the voltage between their junction and one end depends on the ratio of their resistances. This simple arrangement, called a voltage divider, is used to produce reference voltages for sensors and control circuits.
+
+Resistors can be used to set the operating point of transistors, to dampen oscillations in circuits, and to measure current by producing a small voltage that can be read. Each application uses the same basic law but in a different way.
+
+Resistors are made in many forms, from thick carbon films to precision metal foils. They are labeled with color bands or printed codes that show their value and tolerance, which tells how closely the actual resistance matches the marked value.

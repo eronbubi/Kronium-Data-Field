@@ -1,0 +1,11 @@
+How Binary Search Works
+
+Binary search is a method for finding a target value in a sorted list. It works by repeatedly dividing the search range in half. Because the list is sorted, one comparison with the middle element reveals which half could contain the target, and the other half can be discarded.
+
+The procedure starts with two markers, one at the beginning and one at the end of the range. It computes the middle position and compares the item there with the target. If they match, the search is finished. If the target is smaller, the upper marker moves to just below the middle. If the target is larger, the lower marker moves to just above the middle. The process repeats until the target is found or the range is empty.
+
+The key requirement is that the data must already be sorted in the order used by the comparison. Searching an unsorted list this way gives wrong answers, and sorting the list first takes extra work that is worthwhile only when many searches will follow.
+
+Binary search is very efficient. Each step halves the remaining range, so a list of one million items needs at most about twenty comparisons. Doubling the size of the list adds only one extra step.
+
+The same idea appears in many places. Libraries provide binary search for sorted arrays, and it can also be used to find a boundary in a monotonic condition, such as the first version of a program that contains a particular bug. Programmers must take care with the middle calculation, because a careless formula can overflow when the indexes are very large.

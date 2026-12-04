@@ -1,0 +1,10 @@
+Processes Versus Threads
+
+A process has its own private address space, so one process normally cannot read the memory of another.
+A thread runs inside a process and shares that process's address space with the other threads it contains.
+Creating a new thread is usually faster than creating a new process, because the new thread reuses the existing memory mappings.
+Communication between threads is fast because they can share data in memory directly.
+A crash in one thread can bring down the entire process, which is one reason some systems prefer separate processes for isolation.
+Each thread has its own stack and its own register state, even though the memory outside the stacks is shared.
+Web browsers often use separate processes for different tabs so that one misbehaving page cannot take down the others.
+The operating system schedules both processes and threads, and on modern systems the scheduling unit is usually the thread.

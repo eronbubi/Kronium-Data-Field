@@ -1,0 +1,11 @@
+How Cloud Data Centers Work
+
+A data center is a large building designed to house computer servers, storage systems and networking equipment. Cloud providers operate many data centers in different regions so that customers can run applications close to their users and keep services available if one site fails.
+
+Inside a data center, servers are mounted in tall racks and connected by high-speed switches. Each rack typically has a power supply and cooling arrangement of its own. The servers themselves are grouped into clusters, and a layer of management software decides where each new workload should run based on available processor, memory and storage.
+
+Virtualization is the key technology that makes cloud computing practical. A single physical server can run several virtual machines, each acting like a separate computer with its own operating system. Customers rent these virtual machines and can start, stop or resize them through a web interface, while the provider moves them between physical machines as needed.
+
+Storage is spread across many drives and often copied to more than one location. If a disk fails, the system uses the copies to keep the data available, and it replaces the failed hardware in the background.
+
+Power and cooling are major concerns. Servers produce a large amount of heat, so data centers use air conditioning, liquid cooling or other methods to keep equipment within safe temperatures. Providers also install backup generators and battery systems so that operations continue during power outages.

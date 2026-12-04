@@ -1,0 +1,9 @@
+How Satellite Uplinks and Downlinks Work
+
+A communication satellite relays signals between points on the ground that are too far apart, or too difficult to connect by cable. The process has two main parts. The uplink carries a signal from a ground station up to the satellite, and the downlink carries it back down to receiving stations. Each link uses a separate radio frequency, so the outgoing and returning signals do not interfere with each other.
+
+On the ground, a large dish antenna points at the satellite and transmits the uplink signal with enough power to reach orbit. Because the signal spreads out over a very long distance, only a small fraction of its energy arrives at the satellite. The satellite's receiver is therefore designed to be very sensitive, and its amplifiers boost the signal before sending it back to Earth.
+
+The satellite contains one or more transponders, each handling a band of frequencies. A transponder receives the uplink, shifts the signal to a different downlink frequency, amplifies it, and transmits it. The shift is necessary so that the satellite's own transmitter does not overwhelm its receiver.
+
+On the downlink, receiving dishes collect the weakened signal and pass it to decoders. Satellite television, internet links, and telephone trunk routes all use this structure. Geostationary satellites keep the dishes fixed in place, while lower-orbit systems require tracking or many satellites working together.

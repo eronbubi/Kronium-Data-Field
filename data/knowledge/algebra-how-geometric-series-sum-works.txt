@@ -1,0 +1,11 @@
+How geometric series sums work
+
+A geometric series is the sum of the terms of a geometric sequence. A geometric sequence multiplies by a fixed ratio r at each step, so the terms are a, a times r, a times r squared, and so on. Adding the first n terms gives a geometric series, and it has a closed-form formula that avoids adding every term by hand.
+
+The formula for the sum of the first n terms is a times the quantity one minus r to the power of n, divided by one minus r, provided r is not equal to 1. To see why it works, call the sum S. Multiply S by r and subtract the result from S. Almost all the terms cancel, leaving S minus rS equals a minus a times r to the power of n. Factoring out S and dividing gives the formula.
+
+Suppose the first term is 3 and the ratio is 2, and you want the sum of the first four terms, which are 3, 6, 12 and 24. The formula gives 3 times the quantity 1 minus 2 to the power of 4, divided by 1 minus 2. This equals 3 times negative 15 divided by negative 1, which is 45. Adding the terms directly confirms that 3 plus 6 plus 12 plus 24 equals 45.
+
+If the absolute value of r is less than 1, the terms shrink, and the infinite sum converges to a divided by one minus r. For example, the series 1 plus one half plus one quarter and so on has the sum 1 divided by one half, which equals 2.
+
+Geometric series appear in finance, where they describe the total value of repeated payments with interest, and in physics, where repeated reflections or decays add up to a finite total.

@@ -1,0 +1,9 @@
+Reading a histogram
+
+A histogram is a graph that shows the distribution of brightness values in a digital image. The horizontal axis runs from the darkest tones on the left to the brightest tones on the right. The vertical height at each point shows how many pixels in the image have that brightness. Histograms help photographers judge exposure without relying only on the preview on the camera screen.
+
+A histogram that is bunched toward the left suggests that the image may be underexposed, with many dark tones and little detail in the shadows. A histogram bunched toward the right suggests overexposure, where bright areas may lose detail. The overall shape is not a rule, since some scenes, such as a dark night or a bright snowfield, naturally have a skewed distribution.
+
+Peaks at the far edges of the graph can indicate clipping, which means that some tones are lost completely. Shadows clipped to black or highlights clipped to white contain no recoverable detail in the image file. Checking for clipping is a common reason to review the histogram after a shot.
+
+Histograms can also show contrast. A wide spread across the graph indicates a broad range of tones, while a narrow spread indicates a flatter image. Many cameras and editing programs display separate histograms for each color channel as well as a combined luminance histogram.

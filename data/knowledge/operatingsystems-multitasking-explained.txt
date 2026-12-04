@@ -1,0 +1,13 @@
+Multitasking explained
+
+Multitasking is the ability of an operating system to keep several programs in progress at the same time. A typical desktop might run a web browser, a music player, a word processor and several background services together. Most users never think about how this is arranged, but the scheduler inside the kernel is constantly making decisions about which work deserves the processor next.
+
+On a single processor core, true simultaneous execution is impossible. Instead, the system rapidly switches between tasks. Each task receives a short slice of processor time, after which its state is saved and another task is resumed. Because these switches happen many times per second, the programs appear to run together.
+
+Switching tasks is not free. The operating system must save registers, update bookkeeping data and sometimes flush parts of the processor's cache. Designers therefore balance slice length against responsiveness. Very short slices make the system feel quick but waste effort on switching, while very long slices can make interactive programs feel sluggish.
+
+Modern processors have several cores, so several tasks can truly run at once. The scheduler must then decide which core each task uses and try to keep related work close together for better cache performance.
+
+Tasks can also be given priorities. A video call or an audio stream usually needs steady timing, so it may be favored over a background file indexing job. Background work still runs, but it yields when more urgent work is ready.
+
+Multitasking depends on programs cooperating with the scheduler. A program that waits for data without yielding can hold resources that others need. Good operating systems therefore combine preemption, which forces switches when needed, with clear rules for blocking and waiting.

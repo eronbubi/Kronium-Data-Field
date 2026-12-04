@@ -1,0 +1,11 @@
+How Binary Numbers Work
+
+Binary is a number system that uses only two digits, 0 and 1. Our everyday decimal system uses ten digits, and each position in a decimal number stands for a power of ten. Binary works the same way, except each position stands for a power of two. The rightmost position is worth 1, the next is worth 2, then 4, 8, 16, and so on. To read the binary number 1011, you add the values of the positions that contain a 1: 8 plus 2 plus 1, which gives 11 in decimal.
+
+Each binary digit is called a bit. A group of eight bits is called a byte, and a byte can hold 256 different patterns, from 00000000 to 11111111. Because long binary numbers are hard to read, programmers often use hexadecimal, a base-16 system, as a shorter way to write the same patterns. One hexadecimal digit represents exactly four bits.
+
+Computers use binary because their circuits are built from transistors that act as switches. A switch has two reliable states, on and off, which map neatly onto 1 and 0. Telling apart only two voltage levels is much more robust against electrical noise than telling apart ten levels, which is why the digital world rests on this foundation.
+
+Arithmetic works in binary just as it does in decimal, with simpler rules. Adding 1 and 1 gives 10, meaning 0 with a carry of 1 into the next position. Processors contain adder circuits that perform these steps in hardware. Subtraction is usually carried out by adding a negative number, and most computers represent negative integers using a scheme called two's complement.
+
+Text, images, sound and programs are all stored as patterns of bits. The meaning of a pattern depends on how software interprets it. The same byte, 01000001, can be the number 65 or the letter A in the ASCII standard. Bits have no inherent meaning of their own; they mean whatever the system reading them assigns to them, and that idea is one of the central ideas in computing.

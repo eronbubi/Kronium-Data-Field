@@ -1,0 +1,11 @@
+How Stereo Vision Gives Depth
+
+Most people have two eyes spaced about six centimeters apart. Because each eye sees the world from a slightly different position, the two images are not identical. Objects at different distances shift relative to one another between the two views. This difference is called binocular disparity, and it is one of the main cues the brain uses to perceive depth.
+
+The brain fuses the two images into a single scene. When it matches corresponding features in the left and right views, it measures how far apart they are. Large disparity usually means an object is close, while small disparity means it is far away. This process gives a strong impression of three-dimensional space.
+
+Stereo vision is most useful for judging distances within a few meters. Beyond that, the disparity between the two eyes becomes too small to measure precisely, and the brain relies more on other clues. These include the relative size of familiar objects, shading, the overlap of one object in front of another, and the way objects move as the viewer moves.
+
+Three-dimensional movies and virtual reality headsets exploit binocular disparity by showing each eye a slightly different image. The brain interprets the difference as depth, even though the screen itself is flat.
+
+Some people have reduced stereo vision because of a condition that prevents the two eyes from working together. They can still judge depth using the other visual cues, although the sense of depth is weaker.

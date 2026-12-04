@@ -1,0 +1,10 @@
+Bitwise Operators
+
+Bitwise operators act directly on the individual bits that make up an integer, rather than on its numeric value as a whole.
+The AND operator produces a one only in positions where both input bits are one.
+The OR operator produces a one in positions where at least one of the input bits is one.
+The XOR operator produces a one in positions where exactly one of the input bits is one.
+The NOT operator flips every bit of its input, changing each zero to one and each one to zero.
+A left shift moves the bits of a number toward the more significant positions, and for whole numbers each one bit shift roughly doubles the value.
+A right shift moves bits toward the less significant positions, and for whole numbers each shift roughly halves the value.
+Programmers use bit masks with AND and OR to test, set, or clear individual flags packed into a single integer.

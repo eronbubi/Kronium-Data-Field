@@ -1,0 +1,9 @@
+How a Telephone Carries Voice
+
+A telephone turns sound into an electrical signal, sends that signal along a wire or radio link, and turns it back into sound at the other end. Sound is a pressure wave moving through the air. When you speak into the handset, the wave pushes on a thin diaphragm inside the microphone. The diaphragm moves in step with the wave, and that movement changes an electrical property of the microphone, so the current flowing through it rises and falls in the same shape as your voice.
+
+Early telephone lines carried this varying current directly over copper wire as an analog signal. Analog signals weaken and pick up noise as they travel, so long lines needed amplifiers. Later networks converted voice into digital form instead. The voice is sampled thousands of times every second, and each sample is stored as a number. Numbers can be carried with very little degradation, checked for errors, and combined with many other calls on shared links.
+
+At the receiving end, the signal is decoded back into a varying current. That current drives a small speaker or earpiece, which moves a diaphragm and recreates the pressure waves that reach your ear.
+
+Modern calls may also be compressed to save capacity, and they may travel over fiber, microwave, or cellular links before reaching the listener's phone. Whatever the route, the basic job stays the same: capture the pressure pattern of speech, represent it as a signal that can be transported, and rebuild it faithfully at the far end.

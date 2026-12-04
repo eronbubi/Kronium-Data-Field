@@ -1,0 +1,7 @@
+An activation function is a nonlinear function applied to the output of a neuron in a neural network.
+Without nonlinear activation functions, a stack of layers would collapse into a single linear transformation.
+The sigmoid function squashes any input into a value between 0 and 1.
+The hyperbolic tangent function squashes its input into a value between minus 1 and 1.
+The rectified linear unit, usually called ReLU, outputs zero for negative inputs and the input itself for positive inputs.
+ReLU became widely used in deep networks partly because it is cheap to compute and helps reduce vanishing gradients.
+The softmax function is often used in the output layer to turn a set of scores into probabilities that sum to one.

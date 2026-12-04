@@ -1,0 +1,12 @@
+Character Encoding Facts
+
+ASCII defines 128 characters using 7 bits.
+Unicode assigns a unique code point to each character it covers.
+The Unicode standard defines more than 150,000 characters.
+UTF-8 uses a single byte for each ASCII character.
+UTF-8 is the most common character encoding on the World Wide Web.
+A UTF-8 encoded character takes between one and four bytes.
+The letter A has the code point 65 in both ASCII and Unicode.
+Emoji are encoded as Unicode characters.
+Unicode code points are usually written as U+ followed by hexadecimal digits.
+The same bytes can display as different text if they are decoded with the wrong encoding.
